@@ -4,12 +4,17 @@ import type { ChallengePlayDetails } from './scoring.ts'
 import { CreateProfile } from './CreateProfile.tsx'
 import { IslandMap } from './IslandMap.tsx'
 import { KeepersBook } from './KeepersBook.tsx'
+import { KeepersBookPages } from './KeepersBookPages.tsx'
 import {
   challengeById,
   islandById,
   type ContentPack,
 } from './content.ts'
 import { loadContentPack } from './loadContent.ts'
+import { makeGateChallenge, type GateChallenge } from './parentGate.ts'
+import { ParentGate } from './ParentGate.tsx'
+import { ParentView } from './ParentView.tsx'
+import { emptyEarnedRewards, type EarnedRewards } from './rewards.ts'
 import { SessionResult } from './SessionResult.tsx'
 import { SessionStop } from './SessionStop.tsx'
 import {
@@ -40,10 +45,12 @@ import {
 import { WorldMap } from './WorldMap.tsx'
 import './App.css'
 
-type Screen = 'loading' | 'pick' | 'create' | 'play'
+type Screen = 'loading' | 'pick' | 'create' | 'play' | 'parent-gate' | 'parent-view'
+type ParentReturn = 'pick' | 'play'
 
 type PlayView =
   | { kind: 'keepers-book' }
+  | { kind: 'book-pages' }
   | { kind: 'world' }
   | { kind: 'island'; islandId: string }
   | { kind: 'harbor' }
@@ -84,6 +91,9 @@ function App() {
   const [playView, setPlayView] = useState<PlayView>({ kind: 'world' })
   const [pipLine, setPipLine] = useState<string | null>(null)
   const [sessionPageIds, setSessionPageIds] = useState<string[]>([])
+  const [earnedRewards, setEarnedRewards] = useState<EarnedRewards>(emptyEarnedRewards())
+  const [gateChallenge, setGateChallenge] = useState<GateChallenge | null>(null)
+  const [parentReturn, setParentReturn] = useState<ParentReturn>('pick')
 
   useEffect(() => {
     let cancelled = false
@@ -321,6 +331,7 @@ function App() {
       details,
     )
     await persistChild(applied.child)
+    setEarnedRewards(applied.earned)
 
     if (applied.restoredPageId) {
       const restoredPageId = applied.restoredPageId
@@ -344,6 +355,21 @@ function App() {
       returnTo: playView.returnTo,
     })
     setPipLine(null)
+  }
+
+  function openParentGate(from: ParentReturn) {
+    setParentReturn(from)
+    setGateChallenge(makeGateChallenge())
+    setScreen('parent-gate')
+  }
+
+  function closeParentFlow() {
+    setGateChallenge(null)
+    setScreen(parentReturn)
+  }
+
+  async function handleOpenBookPages() {
+    setPlayView({ kind: 'book-pages' })
   }
 
   async function handleReturnFromResult() {
@@ -376,7 +402,7 @@ function App() {
   }
 
   return (
-    <main className={screen === 'play' ? 'shell play-shell' : 'shell'}>
+    <main className={screen === 'play' || screen === 'parent-view' ? 'shell play-shell' : 'shell'}>
       {screen === 'loading' ? (
         <p className="status" role="status">
           Opening the Keeper’s Book…
@@ -390,6 +416,7 @@ function App() {
           onPickChild={(childId) => {
             void handlePick(childId)
           }}
+          onOpenParentView={() => openParentGate('pick')}
         />
       ) : null}
 
@@ -404,6 +431,14 @@ function App() {
         <KeepersBook child={activeChild} onContinue={() => void handleOpenBook()} />
       ) : null}
 
+      {screen === 'play' && pack && activeChild && playView.kind === 'book-pages' ? (
+        <KeepersBookPages
+          pack={pack}
+          child={activeChild}
+          onBack={() => setPlayView({ kind: 'world' })}
+        />
+      ) : null}
+
       {screen === 'play' && pack && activeChild && playView.kind === 'world' ? (
         <WorldMap
           pack={pack}
@@ -415,6 +450,10 @@ function App() {
           onOpenHarbor={() => {
             void handleOpenHarbor()
           }}
+          onOpenBookPages={() => {
+            void handleOpenBookPages()
+          }}
+          onOpenParentView={() => openParentGate('play')}
           onSwitchChild={handleSwitchChild}
         />
       ) : null}
@@ -471,7 +510,9 @@ function App() {
       {screen === 'play' && playView.kind === 'result' ? (
         <SessionResult
           message={playView.message}
+          pack={pack}
           progress={activeChild?.progress ?? null}
+          earned={earnedRewards}
           showGlowNote={
             pack ? challengeById(pack, playView.challengeId)?.challengeType === 'glow-read' : false
           }
@@ -497,6 +538,18 @@ function App() {
           onKeepGoing={() => setPlayView(playView.returnTo)}
           onStop={handleSwitchChild}
         />
+      ) : null}
+
+      {screen === 'parent-gate' && gateChallenge ? (
+        <ParentGate
+          challenge={gateChallenge}
+          onCancel={closeParentFlow}
+          onPassed={() => setScreen('parent-view')}
+        />
+      ) : null}
+
+      {screen === 'parent-view' && pack ? (
+        <ParentView pack={pack} childrenSaves={childrenSaves} onClose={closeParentFlow} />
       ) : null}
 
       {storeError || loadError ? (

@@ -678,10 +678,7 @@ function ReviewGatePlay({
             skillIds: challenge.skillIds,
             wordsRecognized: recognized,
             comprehension: score,
-            creatureId:
-              allQuestionsCorrect(score) && challenge.payload.revealsCreature
-                ? `${challenge.id}-creature`
-                : null,
+            creatureId: null,
           }
           if (allQuestionsCorrect(score)) {
             onFinish(details)

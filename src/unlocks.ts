@@ -14,6 +14,13 @@ import {
   type SkillStatus,
 } from './profile.ts'
 import {
+  creatureForLibrary,
+  creatureForReviewGate,
+  earnedRewardsFrom,
+  emptyEarnedRewards,
+  type EarnedRewards,
+} from './rewards.ts'
+import {
   mergeWordLists,
   removeWords,
   rollingAccuracy,
@@ -307,6 +314,7 @@ export type ChallengeApplyResult = {
   restoredPageId: string | null
   offerStop: boolean
   retryChallengeId: string | null
+  earned: EarnedRewards
 }
 
 function withPracticingSkills(
@@ -349,9 +357,15 @@ function withRecordedDetails(
     ...(details.comprehension?.answers.flatMap((answer) => answer.skillIds) ?? []),
   ]
   if (skillIds.length > 0) {
+    const practicedAt = new Date().toISOString()
+    const skillPracticedAt = { ...next.skillPracticedAt }
+    for (const skillId of skillIds) {
+      skillPracticedAt[skillId] = practicedAt
+    }
     next = {
       ...next,
       skills: withPracticingSkills(next.skills, skillIds),
+      skillPracticedAt,
     }
   }
 
@@ -452,6 +466,7 @@ export function applyChallengeOutcome(
       restoredPageId: null,
       offerStop: false,
       retryChallengeId: null,
+      earned: emptyEarnedRewards(),
     }
   }
 
@@ -473,6 +488,7 @@ export function applyChallengeOutcome(
       restoredPageId: null,
       offerStop: false,
       retryChallengeId: null,
+      earned: emptyEarnedRewards(),
     }
   }
 
@@ -496,6 +512,7 @@ export function applyChallengeOutcome(
       restoredPageId: null,
       offerStop: false,
       retryChallengeId: challenge.unlock.retryChallengeId,
+      earned: emptyEarnedRewards(),
     }
   }
 
@@ -542,6 +559,21 @@ export function applyChallengeOutcome(
       ],
     }
 
+    const creature = creatureForReviewGate(challenge)
+    if (creature && !alreadyDone) {
+      progress = {
+        ...progress,
+        habit: {
+          ...progress.habit,
+          creaturesFound: mergeWordLists(progress.habit.creaturesFound, [creature.id]),
+        },
+        rewards: {
+          ...progress.rewards,
+          creatures: mergeWordLists(progress.rewards.creatures, [creature.id]),
+        },
+      }
+    }
+
     const lastGate = lastReviewGate(pack, challenge.island)
     if (lastGate?.id === challenge.id && !progress.lanternsLit.includes(challenge.island)) {
       const island = islandById(pack, challenge.island)
@@ -556,12 +588,28 @@ export function applyChallengeOutcome(
   }
 
   if (challenge.challengeType === 'library-page') {
+    const libraryCreature = creatureForLibrary()
     progress = {
       ...progress,
       habit: {
         ...progress.habit,
         libraryPagesRead: progress.habit.libraryPagesRead + 1,
+        creaturesFound: alreadyDone
+          ? progress.habit.creaturesFound
+          : mergeWordLists(progress.habit.creaturesFound, [libraryCreature.id]),
       },
+      rewards: {
+        ...progress.rewards,
+        creatures: alreadyDone
+          ? progress.rewards.creatures
+          : mergeWordLists(progress.rewards.creatures, [libraryCreature.id]),
+      },
+    }
+  }
+
+  if (!alreadyDone) {
+    progress = {
+      ...progress,
       rewards: {
         ...progress.rewards,
         stars: progress.rewards.stars + 1,
@@ -576,5 +624,6 @@ export function applyChallengeOutcome(
     restoredPageId,
     offerStop: challenge.challengeType === 'review-gate',
     retryChallengeId: null,
+    earned: earnedRewardsFrom(child.progress, nextChild.progress, restoredPageId),
   }
 }

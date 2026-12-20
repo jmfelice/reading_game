@@ -4,12 +4,14 @@ type ProfilePickerProps = {
   childrenSaves: ChildSave[]
   onAddChild: () => void
   onPickChild: (childId: string) => void
+  onOpenParentView: () => void
 }
 
 export function ProfilePicker({
   childrenSaves,
   onAddChild,
   onPickChild,
+  onOpenParentView,
 }: ProfilePickerProps) {
   return (
     <section className="panel" aria-labelledby="picker-heading">
@@ -49,6 +51,14 @@ export function ProfilePicker({
       <div className="actions">
         <button className="primary" type="button" onClick={onAddChild}>
           Add a child
+        </button>
+        <button
+          className="secondary"
+          type="button"
+          data-testid="open-parent-view"
+          onClick={onOpenParentView}
+        >
+          Family reading
         </button>
       </div>
     </section>

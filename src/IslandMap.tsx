@@ -12,6 +12,7 @@ import { avatarById, type ChildSave } from './profile.ts'
 import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
 import { ReadingGrowth } from './ReadingGrowth.tsx'
+import { RewardShelf } from './RewardShelf.tsx'
 import { speakText } from './speech.ts'
 
 type IslandMapProps = {
@@ -120,6 +121,7 @@ export function IslandMap({
       ) : null}
 
       <ReadingGrowth progress={child.progress} />
+      <RewardShelf progress={child.progress} />
 
       {nodes.length === 0 ? (
         <p className="empty-note">This path has no sample challenges yet.</p>

@@ -4,6 +4,7 @@ import { pipWorldLine } from './story.ts'
 import { useEffect } from 'react'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
 import { ReadingGrowth } from './ReadingGrowth.tsx'
+import { RewardShelf } from './RewardShelf.tsx'
 import { speakText } from './speech.ts'
 
 type WorldMapProps = {
@@ -12,6 +13,8 @@ type WorldMapProps = {
   pipLine: string | null
   onOpenIsland: (islandId: string) => void
   onOpenHarbor: () => void
+  onOpenBookPages: () => void
+  onOpenParentView: () => void
   onSwitchChild: () => void
 }
 
@@ -21,6 +24,8 @@ export function WorldMap({
   pipLine,
   onOpenIsland,
   onOpenHarbor,
+  onOpenBookPages,
+  onOpenParentView,
   onSwitchChild,
 }: WorldMapProps) {
   const avatar = avatarById(child.avatar)
@@ -43,9 +48,17 @@ export function WorldMap({
             {avatar.glyph} {child.nickname} · {GRADE_LABELS[child.grade]}
           </p>
         </div>
-        <button className="secondary" type="button" onClick={onSwitchChild}>
-          Switch child
-        </button>
+        <div className="header-actions">
+          <button className="secondary" type="button" data-testid="open-book-pages" onClick={onOpenBookPages}>
+            Keeper’s Book
+          </button>
+          <button className="secondary" type="button" data-testid="open-parent-view" onClick={onOpenParentView}>
+            Family reading
+          </button>
+          <button className="secondary" type="button" onClick={onSwitchChild}>
+            Switch child
+          </button>
+        </div>
       </header>
 
       <p className="pip-line" data-testid="pip-line" role="status">
@@ -58,6 +71,7 @@ export function WorldMap({
       ) : null}
 
       <ReadingGrowth progress={child.progress} />
+      <RewardShelf progress={child.progress} />
 
       <div className="world-grid">
         <button

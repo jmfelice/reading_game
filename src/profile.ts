@@ -72,6 +72,7 @@ export type ChildProgress = {
   reviewGateResults: ReviewGateResult[]
   unlockedNodes: string[]
   skills: Record<string, SkillStatus>
+  skillPracticedAt: Record<string, string>
   comprehension: {
     recentAccuracy: number | null
     literalAccuracy: number | null
@@ -141,6 +142,7 @@ export function emptyProgress(grade: Grade): ChildProgress {
     reviewGateResults: [],
     unlockedNodes: [],
     skills: {},
+    skillPracticedAt: {},
     comprehension: {
       recentAccuracy: null,
       literalAccuracy: null,
@@ -270,6 +272,20 @@ function asNullableNumber(value: unknown): number | null {
   return typeof value === 'number' && Number.isFinite(value) ? value : null
 }
 
+function asSkillPracticeDates(value: unknown): Record<string, string> {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    return {}
+  }
+
+  const dates: Record<string, string> = {}
+  for (const [skillId, stamped] of Object.entries(value as Record<string, unknown>)) {
+    if (typeof stamped === 'string' && stamped) {
+      dates[skillId] = stamped
+    }
+  }
+  return dates
+}
+
 export function hydrateProgress(grade: Grade, stored: unknown): ChildProgress {
   const empty = emptyProgress(grade)
   if (!stored || typeof stored !== 'object') {
@@ -307,6 +323,7 @@ export function hydrateProgress(grade: Grade, stored: unknown): ChildProgress {
     unlockedNodes: asStringArray(progress.unlockedNodes),
     skills:
       progress.skills && typeof progress.skills === 'object' ? progress.skills : empty.skills,
+    skillPracticedAt: asSkillPracticeDates(progress.skillPracticedAt),
     comprehension: {
       ...empty.comprehension,
       ...(progress.comprehension ?? {}),

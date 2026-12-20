@@ -263,6 +263,13 @@ h1 {
   margin-bottom: 1rem;
 }
 
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.55rem;
+}
+
 .map-lede {
   margin-bottom: 0;
 }
@@ -276,13 +283,130 @@ h1 {
   font-size: 1.1rem;
 }
 
-.reading-growth {
+.reading-growth,
+.reward-shelf {
   display: grid;
   gap: 0.75rem;
   margin: 0 0 1.25rem;
   padding: 1rem 1.1rem;
   border-radius: 1rem;
   background: rgba(255, 248, 234, 0.16);
+}
+
+.reward-shelf h2 {
+  margin: 0;
+  color: #fff8ea;
+  font-size: 1.15rem;
+}
+
+.reward-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.reward-facts div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.reward-facts dt {
+  color: #f4c56a;
+  font-size: 0.9rem;
+}
+
+.reward-facts dd {
+  margin: 0;
+  color: #fff8ea;
+  font-size: 1.2rem;
+}
+
+.creature-list,
+.reward-earned,
+.restored-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.2rem;
+  color: #fff8ea;
+  font-size: 1.15rem;
+}
+
+.creature-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.1rem;
+  padding-left: 0;
+  list-style: none;
+  margin-bottom: 0.4rem;
+}
+
+.creature-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.reward-earned {
+  padding: 1rem 1.1rem 1rem 2rem;
+  border-radius: 1rem;
+  background: rgba(255, 231, 168, 0.22);
+}
+
+.gate-word {
+  margin: 0 0 1.25rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #fff8ea;
+  text-transform: lowercase;
+}
+
+.parent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.parent-card {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.1rem 1.15rem;
+  border-radius: 1.1rem;
+  background: #fff8ea;
+  color: #1c5e68;
+}
+
+.parent-card h2,
+.parent-card h3,
+.parent-card p {
+  margin: 0;
+}
+
+.parent-card ul {
+  margin: 0.45rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.practice-meter {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.practice-meter-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.practice-track {
+  height: 0.7rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #d7ebe8;
+}
+
+.practice-track span {
+  display: block;
+  height: 100%;
+  background: #2f8f96;
 }
 
 .reading-growth h2 {
@@ -322,8 +446,14 @@ h1 {
 }
 
 @media (max-width: 36rem) {
-  .growth-facts {
+  .growth-facts,
+  .reward-facts,
+  .parent-grid {
     grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .header-actions {
+    justify-content: flex-start;
   }
 }
 
@@ -396,13 +526,6 @@ h1 {
 .path-node {
   background: rgba(255, 248, 234, 0.92);
   color: #1c5e68;
-}
-
-.restored-list {
-  margin: 0 0 1.5rem;
-  padding-left: 1.2rem;
-  color: #fff8ea;
-  font-size: 1.15rem;
 }
 
 .challenge-tools {
