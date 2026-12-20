@@ -124,195 +124,123 @@
       }
     },
     {
-      "id": "challenge-3-p1-meaning-check",
+      "id": "challenge-3-library-grove-read",
       "kind": "challenge",
-      "challengeType": "meaning-check",
+      "challengeType": "library-page",
       "grade": "3",
-      "island": "story-grove",
-      "storyId": "story-3-p1-tangled-tale",
-      "storyBeat": "story-grove-tangled-tales",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-3-p1-meaning-check",
+      "island": "home-harbor",
+      "storyId": "story-3-library-grove-read",
+      "storyBeat": "harbor-library-free-page",
+      "pageNumber": null,
+      "cluster": null,
+      "mapNodeId": "node-harbor-library-3",
       "orderOnPath": 1,
-      "prompt": "Say what the tale is about.",
-      "required": true,
-      "passCondition": "comprehension",
+      "prompt": "Read this free page if you want.",
+      "required": false,
+      "passCondition": "completion",
       "learningGoals": [
+        "fun",
         "comprehension"
       ],
       "solCodes": [
-        "3.RL.1",
-        "3.DSR"
+        "3.DSR",
+        "3.RL.3"
       ],
       "skillIds": [
-        "skill-3-rl-1",
-        "skill-3-dsr"
+        "skill-3-dsr",
+        "skill-3-rl-3"
       ],
       "records": [
-        "literal-accuracy",
-        "inferential-accuracy"
+        "library-pages-read"
       ],
       "unlock": {
-        "opensAfter": []
+        "opensAfter": [],
+        "notes": "Opens for the day after one required page is restored. It does not skip required island nodes."
       },
-      "questions": [
-        {
-          "id": "g3-p1-what-happened",
-          "solCodes": [
-            "3.RL.1"
-          ],
-          "skillIds": [
-            "skill-3-rl-1"
-          ],
-          "kind": "literal",
-          "prompt": "What does Pip do after reading the faded sign?",
-          "responseType": "text-choice",
-          "choices": [
-            {
-              "id": "dim-lantern",
-              "label": "Chooses the path back to the dim lantern.",
-              "correct": true
-            },
-            {
-              "id": "leaves-grove",
-              "label": "Leaves the grove without reading.",
-              "correct": false
-            }
-          ]
-        }
-      ],
       "payload": {
-        "focus": "summary"
+        "opensAfterPagesRestoredToday": 1,
+        "skipsRequiredNodes": false,
+        "reward": "star-or-creature"
       }
     },
     {
-      "id": "challenge-4-p1-meaning-check",
+      "id": "challenge-4-library-ridge-read",
       "kind": "challenge",
-      "challengeType": "meaning-check",
+      "challengeType": "library-page",
       "grade": "4",
-      "island": "evidence-ridge",
-      "storyId": "story-4-p1-two-accounts",
-      "storyBeat": "evidence-ridge-two-accounts",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-4-p1-meaning-check",
+      "island": "home-harbor",
+      "storyId": "story-4-library-ridge-read",
+      "storyBeat": "harbor-library-free-page",
+      "pageNumber": null,
+      "cluster": null,
+      "mapNodeId": "node-harbor-library-4",
       "orderOnPath": 1,
-      "prompt": "Tap the line that shows what is true in note A.",
-      "required": true,
-      "passCondition": "comprehension",
+      "prompt": "Read this free page if you want.",
+      "required": false,
+      "passCondition": "completion",
       "learningGoals": [
+        "fun",
         "comprehension"
       ],
       "solCodes": [
         "4.DSR",
-        "4.RI.3"
+        "4.RL.3"
       ],
       "skillIds": [
         "skill-4-dsr",
-        "skill-4-ri-3"
+        "skill-4-rl-3"
       ],
       "records": [
-        "evidence-taps",
-        "literal-accuracy"
+        "library-pages-read"
       ],
       "unlock": {
-        "opensAfter": []
+        "opensAfter": [],
+        "notes": "Opens for the day after one required page is restored. It does not skip required island nodes."
       },
-      "questions": [
-        {
-          "id": "g4-p1-evidence-glass",
-          "solCodes": [
-            "4.DSR",
-            "4.RI.3"
-          ],
-          "skillIds": [
-            "skill-4-dsr",
-            "skill-4-ri-3"
-          ],
-          "kind": "evidence",
-          "prompt": "Which line from note A shows why that lookout says the lantern went dark?",
-          "responseType": "evidence-tap",
-          "evidenceSpan": "The ridge lantern went dark after the wind cracked the glass.",
-          "choices": [
-            {
-              "id": "cracked-glass",
-              "label": "The ridge lantern went dark after the wind cracked the glass.",
-              "correct": true
-            },
-            {
-              "id": "empty-bowl",
-              "label": "The oil bowl was empty.",
-              "correct": false
-            }
-          ]
-        }
-      ],
       "payload": {
-        "focus": "compare-texts"
+        "opensAfterPagesRestoredToday": 1,
+        "skipsRequiredNodes": false,
+        "reward": "star-or-creature"
       }
     },
     {
-      "id": "challenge-5-p1-meaning-check",
+      "id": "challenge-5-library-peak-read",
       "kind": "challenge",
-      "challengeType": "meaning-check",
+      "challengeType": "library-page",
       "grade": "5",
-      "island": "theme-peak",
-      "storyId": "story-5-p1-why-keepers",
-      "storyBeat": "theme-peak-why-keepers",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-5-p1-meaning-check",
+      "island": "home-harbor",
+      "storyId": "story-5-library-peak-read",
+      "storyBeat": "harbor-library-free-page",
+      "pageNumber": null,
+      "cluster": null,
+      "mapNodeId": "node-harbor-library-5",
       "orderOnPath": 1,
-      "prompt": "Trace the theme of this page.",
-      "required": true,
-      "passCondition": "comprehension",
+      "prompt": "Read this free page if you want.",
+      "required": false,
+      "passCondition": "completion",
       "learningGoals": [
+        "fun",
         "comprehension"
       ],
       "solCodes": [
-        "5.RL.1",
-        "5.DSR"
+        "5.DSR",
+        "5.RL.3"
       ],
       "skillIds": [
-        "skill-5-rl-1",
-        "skill-5-dsr"
+        "skill-5-dsr",
+        "skill-5-rl-3"
       ],
       "records": [
-        "inferential-accuracy",
-        "evidence-taps"
+        "library-pages-read"
       ],
       "unlock": {
-        "opensAfter": []
+        "opensAfter": [],
+        "notes": "Opens for the day after one required page is restored. It does not skip required island nodes."
       },
-      "questions": [
-        {
-          "id": "g5-p1-theme",
-          "solCodes": [
-            "5.RL.1"
-          ],
-          "skillIds": [
-            "skill-5-rl-1"
-          ],
-          "kind": "inferential",
-          "prompt": "What is this page mostly about?",
-          "responseType": "text-choice",
-          "choices": [
-            {
-              "id": "read-for-meaning",
-              "label": "Keepers must read for meaning, not just speed.",
-              "correct": true
-            },
-            {
-              "id": "fast-words",
-              "label": "The fastest reader always lights the harbor.",
-              "correct": false
-            }
-          ]
-        }
-      ],
       "payload": {
-        "focus": "theme"
+        "opensAfterPagesRestoredToday": 1,
+        "skipsRequiredNodes": false,
+        "reward": "star-or-creature"
       }
     }
   ]

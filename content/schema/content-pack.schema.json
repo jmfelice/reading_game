@@ -63,6 +63,12 @@
         "letterLagoonChallenges": { "type": "string" },
         "soundShoreStories": { "type": "string" },
         "soundShoreChallenges": { "type": "string" },
+        "storyGroveStories": { "type": "string" },
+        "storyGroveChallenges": { "type": "string" },
+        "evidenceRidgeStories": { "type": "string" },
+        "evidenceRidgeChallenges": { "type": "string" },
+        "themePeakStories": { "type": "string" },
+        "themePeakChallenges": { "type": "string" },
         "phonicsScope": { "type": "string" }
       }
     }

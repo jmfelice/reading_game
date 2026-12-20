@@ -177,19 +177,27 @@ Every question needs at least one `solCodes` entry. Meaning Check and Review Gat
 - `schema/content-pack.schema.json` pack index
 - `skills.json` K-5 skill catalog
 - `phonics-scope.json` posted K-2 patterns and word lists
-- `examples/stories.json` sample pages for grades 3-5, plus kindergarten, grade 1, and grade 2 library pages
-- `examples/challenges.json` sample nodes for grades 3-5 and the library pages
+- `examples/stories.json` library pages for grades K-5
+- `examples/challenges.json` library nodes for grades K-5
 - `letter-lagoon/stories.json` the 12-page kindergarten Letter Lagoon chapter
 - `letter-lagoon/challenges.json` Letter Lagoon Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
 - `sound-shore/stories.json` the 12-page grade 1 Sound Shore chapter
 - `sound-shore/challenges.json` Sound Shore Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
 - `blend-bay/stories.json` the 12-page grade 2 Blend Bay chapter
 - `blend-bay/challenges.json` Blend Bay Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
+- `story-grove/stories.json` the 12-page grade 3 Story Grove chapter
+- `story-grove/challenges.json` Story Grove Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
+- `evidence-ridge/stories.json` the 12-page grade 4 Evidence Ridge chapter
+- `evidence-ridge/challenges.json` Evidence Ridge Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
+- `theme-peak/stories.json` the 12-page grade 5 Theme Peak chapter
+- `theme-peak/challenges.json` Theme Peak Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
 - `k2-phonics.mjs` kindergarten and grade 1 pattern and posted-word check
 - `grade2-phonics.mjs` grade 2 pattern and posted-word check
 - `build-foundations.mjs` writes the Letter Lagoon and Sound Shore records
 - `build-blend-bay.mjs` writes the Blend Bay records
+- `story-grove-pages.mjs`, `evidence-ridge-pages.mjs`, and `theme-peak-pages.mjs` hold the grades 3-5 page drafts
+- `build-grades-3-5.mjs` writes the Story Grove, Evidence Ridge, and Theme Peak records
 - `index.json` pack index
 - `check-content.mjs` content check
 
-Letter Lagoon, Sound Shore, and Blend Bay are full grade chapters. Grades 3-5 still use sample pages until their islands are filled. Kindergarten, grade 1, and grade 2 pages and Review Gate pages must stay inside the posted taught patterns plus the posted irregular and high-frequency words. Kindergarten and grade 1 questions use spoken prompts and picture answers.
+Letter Lagoon, Sound Shore, Blend Bay, Story Grove, Evidence Ridge, and Theme Peak are full grade chapters. Kindergarten, grade 1, and grade 2 pages and Review Gate pages must stay inside the posted taught patterns plus the posted irregular and high-frequency words. Kindergarten and grade 1 questions use spoken prompts and picture answers. Grades 3-5 pages use longer texts, tappable vocabulary, and evidence questions tagged with 2024 SOL codes.

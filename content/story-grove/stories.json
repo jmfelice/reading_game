@@ -1,0 +1,1428 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "story-3-p1-tangled-path",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "The grove's paths twist together, and the child must say what happened and what the tale is about.",
+      "title": "The Tangled Path",
+      "textType": "literary",
+      "genre": "folklore",
+      "passage": {
+        "heading": null,
+        "text": "In Story Grove the paths twist together like yarn that no one has wound. Pip wants the lantern trail, but a fallen sign points both ways. The faded words are hard to see, so the child rereads the sign until the letters grow clear. One arrow leads toward a dark hollow. The other leads back to the dim grove lantern. The fox chooses the path that returns to the lantern, because a keeper reads before choosing. Behind them the tangled vines loosen a little, as if the grove remembered its own story.",
+        "sentences": [
+          "In Story Grove the paths twist together like yarn that no one has wound.",
+          "Pip wants the lantern trail, but a fallen sign points both ways.",
+          "The faded words are hard to see, so the child rereads the sign until the letters grow clear.",
+          "One arrow leads toward a dark hollow. The other leads back to the dim grove lantern.",
+          "The fox chooses the path that returns to the lantern, because a keeper reads before choosing.",
+          "Behind them the tangled vines loosen a little, as if the grove remembered its own story."
+        ],
+        "tappableWords": [
+          {
+            "word": "faded",
+            "kidMeaning": "Faded means the color or writing has grown weak.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "tangled",
+            "kidMeaning": "Tangled means twisted together so it is hard to follow.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "rereads",
+            "kidMeaning": "Rereads means reads the same words again.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "faded",
+          "kidMeaning": "Faded means the color or writing has grown weak.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "tangled",
+          "kidMeaning": "Tangled means twisted together so it is hard to follow.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "trail",
+          "kidMeaning": "A trail is a path through the woods.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "rereads",
+          "kidMeaning": "Rereads means reads the same words again.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RL.1",
+        "3.RL.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-rl-1",
+        "skill-3-rl-2"
+      ]
+    },
+    {
+      "id": "story-3-p2-how-a-grove-sign-helps",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 2,
+      "cluster": 1,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "An informational page uses a heading to explain how a grove sign helps a keeper.",
+      "title": "How a Grove Sign Helps",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Sign Shows the Way",
+        "text": "A Sign Shows the Way A grove sign is a wooden board with words and arrows. Keepers read the heading first, then the lines under it. The heading tells the topic. The lines give details that support the topic. If fog covers a word, a keeper can use the other words in the sentence to guess the meaning. A clear sign helps a keeper choose the lantern trail and leave the hollow path alone. Reading the sign is the first job, because a wrong path can leave a lantern dim.",
+        "sentences": [
+          "A Sign Shows the Way",
+          "A grove sign is a wooden board with words and arrows.",
+          "Keepers read the heading first, then the lines under it.",
+          "The heading tells the topic. The lines give details that support the topic.",
+          "If fog covers a word, a keeper can use the other words in the sentence to guess the meaning.",
+          "A clear sign helps a keeper choose the lantern trail and leave the hollow path alone.",
+          "Reading the sign is the first job, because a wrong path can leave a lantern dim."
+        ],
+        "tappableWords": [
+          {
+            "word": "heading",
+            "kidMeaning": "A heading is the title line at the top of a page.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "details",
+            "kidMeaning": "Details are the facts that support a main idea.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "topic",
+            "kidMeaning": "A topic is what a page is about.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "heading",
+          "kidMeaning": "A heading is the title line at the top of a page.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "details",
+          "kidMeaning": "Details are the facts that support a main idea.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "topic",
+          "kidMeaning": "A topic is what a page is about.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "keepers",
+          "kidMeaning": "Keepers are people who care for lanterns and stories.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RI.1",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-ri-2"
+      ]
+    },
+    {
+      "id": "story-3-p3-the-dim-grove-lantern",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 3,
+      "cluster": 1,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "The grove lantern is dim because the tale around it has gone unread.",
+      "title": "The Dim Grove Lantern",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The grove lantern hangs from a low branch, but its glass looks gray. Pip lifts the lantern and finds the wick still whole. The problem is not the oil. A page from the Keeper's Book lies under the roots, and the letters have gone dim. The child reads the first lines aloud. The tale is about a bird who would not share a song. When the bird finally sang for the grove, the lantern in the story glowed. As the child finishes that last line, a small gold spark returns to the real lantern glass. Pip says the lantern waits for the meaning of the tale, not only for the last word.",
+        "sentences": [
+          "The grove lantern hangs from a low branch, but its glass looks gray.",
+          "Pip lifts the lantern and finds the wick still whole. The problem is not the oil.",
+          "A page from the Keeper's Book lies under the roots, and the letters have gone dim.",
+          "The child reads the first lines aloud. The tale is about a bird who would not share a song.",
+          "When the bird finally sang for the grove, the lantern in the story glowed.",
+          "As the child finishes that last line, a small gold spark returns to the real lantern glass.",
+          "Pip says the lantern waits for the meaning of the tale, not only for the last word."
+        ],
+        "tappableWords": [
+          {
+            "word": "wick",
+            "kidMeaning": "A wick is the string inside a lantern that can burn.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "spark",
+            "kidMeaning": "A spark is a tiny bit of light or fire.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "meaning",
+            "kidMeaning": "Meaning is what a story is really saying.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wick",
+          "kidMeaning": "A wick is the string inside a lantern that can burn.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "spark",
+          "kidMeaning": "A spark is a tiny bit of light or fire.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "meaning",
+          "kidMeaning": "Meaning is what a story is really saying.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "dim",
+          "kidMeaning": "Dim means not bright.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RL.1",
+        "3.RL.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-rl-1",
+        "skill-3-rl-2"
+      ]
+    },
+    {
+      "id": "story-3-p4-leaves-that-hide-a-trail",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 4,
+      "cluster": 1,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "A confusing paragraph about hidden trails asks the child to use a fix-up strategy.",
+      "title": "Leaves That Hide a Trail",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "When a Paragraph Feels Confusing",
+        "text": "When a Paragraph Feels Confusing Some grove trails disappear under fallen leaves. A keeper who loses the trail can stop and use a fix-up strategy. First, reread the confusing sentence slowly. Next, look back at the heading and the sentence before it. Then ask, What is this part trying to tell me? If a hard word blocks the meaning, use the words around it, or tap the word for help. These steps help a keeper rebuild the trail in the mind before walking on. A careful reread is stronger than a fast guess.",
+        "sentences": [
+          "When a Paragraph Feels Confusing",
+          "Some grove trails disappear under fallen leaves.",
+          "A keeper who loses the trail can stop and use a fix-up strategy.",
+          "First, reread the confusing sentence slowly.",
+          "Next, look back at the heading and the sentence before it.",
+          "Then ask, What is this part trying to tell me?",
+          "If a hard word blocks the meaning, use the words around it, or tap the word for help.",
+          "These steps help a keeper rebuild the trail in the mind before walking on.",
+          "A careful reread is stronger than a fast guess."
+        ],
+        "tappableWords": [
+          {
+            "word": "confusing",
+            "kidMeaning": "Confusing means hard to understand.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "strategy",
+            "kidMeaning": "A strategy is a plan for solving a problem.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "reread",
+            "kidMeaning": "Reread means to read again.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "confusing",
+          "kidMeaning": "Confusing means hard to understand.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "strategy",
+          "kidMeaning": "A strategy is a plan for solving a problem.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "reread",
+          "kidMeaning": "Reread means to read again.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "trail",
+          "kidMeaning": "A trail is a path through the woods.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RI.1",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-ri-2"
+      ]
+    },
+    {
+      "id": "story-3-p5-the-owls-tale",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 5,
+      "cluster": 2,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "An owl tells a grove tale, and the child names the theme of listening.",
+      "title": "The Owl's Tale",
+      "textType": "literary",
+      "genre": "folklore",
+      "passage": {
+        "heading": null,
+        "text": "At dusk an owl settled on the lantern branch and asked the child to listen. The owl's tale told of two keepers who argued about the shortest path. One keeper talked and never heard the other. Their lantern stayed dim. The second night they took turns speaking and then repeated what they had heard. Only then did they notice that both paths met at the same lantern. The owl closed the tale and waited. The child said the tale was about listening, not about winning an argument. The owl nodded, and the lantern branch felt warmer under its claws.",
+        "sentences": [
+          "At dusk an owl settled on the lantern branch and asked the child to listen.",
+          "The owl's tale told of two keepers who argued about the shortest path.",
+          "One keeper talked and never heard the other. Their lantern stayed dim.",
+          "The second night they took turns speaking and then repeated what they had heard.",
+          "Only then did they notice that both paths met at the same lantern.",
+          "The owl closed the tale and waited. The child said the tale was about listening, not about winning an argument.",
+          "The owl nodded, and the lantern branch felt warmer under its claws."
+        ],
+        "tappableWords": [
+          {
+            "word": "dusk",
+            "kidMeaning": "Dusk is the time when day turns to night.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "argued",
+            "kidMeaning": "Argued means talked in a fight with words.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "listening",
+            "kidMeaning": "Listening means paying attention to what someone says.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "dusk",
+          "kidMeaning": "Dusk is the time when day turns to night.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "argued",
+          "kidMeaning": "Argued means talked in a fight with words.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "listening",
+          "kidMeaning": "Listening means paying attention to what someone says.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "theme",
+          "kidMeaning": "A theme is the big idea a tale is about.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RL.1",
+        "3.RL.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-rl-1",
+        "skill-3-rl-2"
+      ]
+    },
+    {
+      "id": "story-3-p6-context-clues-in-the-grove",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 6,
+      "cluster": 2,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "An informational page teaches using nearby words to find a hard word's meaning.",
+      "title": "Context Clues in the Grove",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Words Around a Hard Word",
+        "text": "Words Around a Hard Word A keeper will meet hard words on grove pages. Context means the words and sentences around a hard word. If a sentence says the lantern grew luminous, and the next sentence says the path became easy to see, luminous means giving light. A prefix or suffix can help too. Unclear means not clear, because un- means not. The keeper can test the meaning by reading the sentence again with the new meaning in place. If the sentence still feels wrong, the keeper looks back or asks for the posted meaning. Context clues turn a stuck moment into a readable one.",
+        "sentences": [
+          "Words Around a Hard Word",
+          "A keeper will meet hard words on grove pages.",
+          "Context means the words and sentences around a hard word.",
+          "If a sentence says the lantern grew luminous, and the next sentence says the path became easy to see, luminous means giving light.",
+          "A prefix or suffix can help too. Unclear means not clear, because un- means not.",
+          "The keeper can test the meaning by reading the sentence again with the new meaning in place.",
+          "If the sentence still feels wrong, the keeper looks back or asks for the posted meaning.",
+          "Context clues turn a stuck moment into a readable one."
+        ],
+        "tappableWords": [
+          {
+            "word": "context",
+            "kidMeaning": "Context is the words around a word that help show its meaning.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "luminous",
+            "kidMeaning": "Luminous means giving light.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "prefix",
+            "kidMeaning": "A prefix is a word part added to the beginning of a word.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "context",
+          "kidMeaning": "Context is the words around a word that help show its meaning.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "luminous",
+          "kidMeaning": "Luminous means giving light.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "prefix",
+          "kidMeaning": "A prefix is a word part added to the beginning of a word.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "unclear",
+          "kidMeaning": "Unclear means not clear.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RI.1",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-ri-2"
+      ]
+    },
+    {
+      "id": "story-3-p7-knotted-roots",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 7,
+      "cluster": 2,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "Knotted roots block the trail, and the tale shows a character solving the problem by reading.",
+      "title": "The Fox and the Knotted Roots",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The lantern trail ended at a wall of knotted roots. The fox pushed, but the roots only tightened. Pip found a carved line on the oldest root: Read the grain, then follow the pale ring. The child traced the pale ring with a finger and found a narrow gap the pushing had hidden. They stepped through one at a time. On the far side, the next path lantern waited, still dim. The fox looked back at the roots and said, The page told us what force could not. That night the child summarized the tale: a blocked trail opened when they read the clue.",
+        "sentences": [
+          "The lantern trail ended at a wall of knotted roots.",
+          "The fox pushed, but the roots only tightened.",
+          "Pip found a carved line on the oldest root: Read the grain, then follow the pale ring.",
+          "The child traced the pale ring with a finger and found a narrow gap the pushing had hidden.",
+          "They stepped through one at a time. On the far side, the next path lantern waited, still dim.",
+          "The fox looked back at the roots and said, The page told us what force could not.",
+          "That night the child summarized the tale: a blocked trail opened when they read the clue."
+        ],
+        "tappableWords": [
+          {
+            "word": "knotted",
+            "kidMeaning": "Knotted means tied or twisted into lumps.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "grain",
+            "kidMeaning": "Grain is the line pattern in wood.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "summarized",
+            "kidMeaning": "Summarized means told the most important parts in a short way.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "knotted",
+          "kidMeaning": "Knotted means tied or twisted into lumps.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "grain",
+          "kidMeaning": "Grain is the line pattern in wood.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "summarized",
+          "kidMeaning": "Summarized means told the most important parts in a short way.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "clue",
+          "kidMeaning": "A clue is a hint that helps solve a problem.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RL.1",
+        "3.RL.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-rl-1",
+        "skill-3-rl-2"
+      ]
+    },
+    {
+      "id": "story-3-p8-cause-of-the-hush",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 8,
+      "cluster": 2,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "An informational page explains cause and effect: unread pages let the Hush settle.",
+      "title": "Cause of the Hush",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Why the Hush Settled",
+        "text": "Why the Hush Settled The Hush is the soft fog that covers unread water and unread pages. When keepers stop reading a grove tale, the lantern that holds that tale grows dim. A dim lantern cannot push the fog back, so the Hush settles over the path. The cause is the unread page. The effect is a dim lantern and a foggy trail. When a keeper reads the tale and can say what it is about, the lantern brightens. Then the Hush thins, and the next sign is easier to see. This is why Story Grove asks for meaning, not only for finished words.",
+        "sentences": [
+          "Why the Hush Settled",
+          "The Hush is the soft fog that covers unread water and unread pages.",
+          "When keepers stop reading a grove tale, the lantern that holds that tale grows dim.",
+          "A dim lantern cannot push the fog back, so the Hush settles over the path.",
+          "The cause is the unread page. The effect is a dim lantern and a foggy trail.",
+          "When a keeper reads the tale and can say what it is about, the lantern brightens.",
+          "Then the Hush thins, and the next sign is easier to see.",
+          "This is why Story Grove asks for meaning, not only for finished words."
+        ],
+        "tappableWords": [
+          {
+            "word": "cause",
+            "kidMeaning": "A cause is why something happens.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "effect",
+            "kidMeaning": "An effect is what happens because of a cause.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "thins",
+            "kidMeaning": "Thins means becomes less thick.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "cause",
+          "kidMeaning": "A cause is why something happens.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "effect",
+          "kidMeaning": "An effect is what happens because of a cause.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "thins",
+          "kidMeaning": "Thins means becomes less thick.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "unread",
+          "kidMeaning": "Unread means not yet read.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RI.1",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-ri-2"
+      ]
+    },
+    {
+      "id": "story-3-p9-untangling-the-last-tale",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 9,
+      "cluster": 3,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "The last tangled tale mixes two endings, and the child must choose the ending that fits the events.",
+      "title": "Untangling the Last Tale",
+      "textType": "literary",
+      "genre": "folklore",
+      "passage": {
+        "heading": null,
+        "text": "The last grove tale had been copied twice, and the copies did not match. In both copies a young keeper finds a lost page under moss. In the first copy the keeper hides the page so no one else can read it. In the second copy the keeper reads the page aloud and carries its light to the lantern. The child compares the endings with the earlier grove tales. Hiding a page leaves a lantern dim. Reading and sharing the meaning brings a spark back. The child chooses the second ending and says the tale is about restoring a story, not keeping it secret. The first copy fades, and only the true tale remains in the Keeper's Book.",
+        "sentences": [
+          "The last grove tale had been copied twice, and the copies did not match.",
+          "In both copies a young keeper finds a lost page under moss.",
+          "In the first copy the keeper hides the page so no one else can read it.",
+          "In the second copy the keeper reads the page aloud and carries its light to the lantern.",
+          "The child compares the endings with the earlier grove tales.",
+          "Hiding a page leaves a lantern dim. Reading and sharing the meaning brings a spark back.",
+          "The child chooses the second ending and says the tale is about restoring a story, not keeping it secret.",
+          "The first copy fades, and only the true tale remains in the Keeper's Book."
+        ],
+        "tappableWords": [
+          {
+            "word": "copies",
+            "kidMeaning": "Copies are extra writings of the same text.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "moss",
+            "kidMeaning": "Moss is a soft green plant that grows on damp ground.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "restoring",
+            "kidMeaning": "Restoring means bringing something back to the way it should be.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "copies",
+          "kidMeaning": "Copies are extra writings of the same text.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "moss",
+          "kidMeaning": "Moss is a soft green plant that grows on damp ground.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "restoring",
+          "kidMeaning": "Restoring means bringing something back to the way it should be.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "compares",
+          "kidMeaning": "Compares means looks at how two things are alike or different.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RL.1",
+        "3.RL.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-rl-1",
+        "skill-3-rl-2"
+      ]
+    },
+    {
+      "id": "story-3-p10-sequence-of-restoring",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 10,
+      "cluster": 3,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "An informational page lists the sequence a keeper follows to restore a grove page.",
+      "title": "Sequence of Restoring a Page",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Steps to Restore a Page",
+        "text": "Steps to Restore a Page Restoring a grove page follows a sequence, which means a set order. First, the keeper reads the page from beginning to end. Second, the keeper uses context or a word part if a hard word appears. Third, the keeper summarizes what happened in a few sentences. Fourth, the keeper says what the tale is about, using a line from the page as proof. Last, the keeper rereads for a clear voice, because meaning is already in place. If the summary does not match the page, the keeper returns to step one. This sequence keeps speed from replacing understanding.",
+        "sentences": [
+          "Steps to Restore a Page",
+          "Restoring a grove page follows a sequence, which means a set order.",
+          "First, the keeper reads the page from beginning to end.",
+          "Second, the keeper uses context or a word part if a hard word appears.",
+          "Third, the keeper summarizes what happened in a few sentences.",
+          "Fourth, the keeper says what the tale is about, using a line from the page as proof.",
+          "Last, the keeper rereads for a clear voice, because meaning is already in place.",
+          "If the summary does not match the page, the keeper returns to step one.",
+          "This sequence keeps speed from replacing understanding."
+        ],
+        "tappableWords": [
+          {
+            "word": "sequence",
+            "kidMeaning": "A sequence is a set order of steps.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "summarizes",
+            "kidMeaning": "Summarizes means tells the most important parts in a short way.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "proof",
+            "kidMeaning": "Proof is evidence that shows an answer is true.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "sequence",
+          "kidMeaning": "A sequence is a set order of steps.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "summarizes",
+          "kidMeaning": "Summarizes means tells the most important parts in a short way.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "proof",
+          "kidMeaning": "Proof is evidence that shows an answer is true.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "rereads",
+          "kidMeaning": "Rereads means reads again.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RI.1",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-ri-2"
+      ]
+    },
+    {
+      "id": "story-3-p11-what-the-tale-is-about",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 11,
+      "cluster": 3,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "Pip asks the child to name the theme of the grove chapter after the tales are untangled.",
+      "title": "What the Tale Is About",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "When the last tale was untangled, Pip sat beside the grove lantern and asked one question. What are these tales about, if you put them together? The child thought of the faded sign, the owl's listening, and the roots that opened after a clue was read. Each tale had a problem, and each problem changed when someone read with care. The child said, These tales are about reading until the meaning is clear, then carrying that meaning to the lantern. Pip's ears lifted. That theme fit every page they had restored. The grove lantern brightened from gray to gold, though one more informational page still waited on the path.",
+        "sentences": [
+          "When the last tale was untangled, Pip sat beside the grove lantern and asked one question.",
+          "What are these tales about, if you put them together?",
+          "The child thought of the faded sign, the owl's listening, and the roots that opened after a clue was read.",
+          "Each tale had a problem, and each problem changed when someone read with care.",
+          "The child said, These tales are about reading until the meaning is clear, then carrying that meaning to the lantern.",
+          "Pip's ears lifted. That theme fit every page they had restored.",
+          "The grove lantern brightened from gray to gold, though one more informational page still waited on the path."
+        ],
+        "tappableWords": [
+          {
+            "word": "theme",
+            "kidMeaning": "A theme is the big idea a story or a set of stories is about.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "untangled",
+            "kidMeaning": "Untangled means no longer twisted together.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "restored",
+            "kidMeaning": "Restored means brought back.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "theme",
+          "kidMeaning": "A theme is the big idea a story or a set of stories is about.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "untangled",
+          "kidMeaning": "Untangled means no longer twisted together.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "restored",
+          "kidMeaning": "Restored means brought back.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "meaning",
+          "kidMeaning": "Meaning is what a story is really saying.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RL.1",
+        "3.RL.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-rl-1",
+        "skill-3-rl-2"
+      ]
+    },
+    {
+      "id": "story-3-p12-lighting-story-grove",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 12,
+      "cluster": 3,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "The last informational page tells how a restored tale lights Story Grove.",
+      "title": "Lighting Story Grove",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Lighting Story Grove",
+        "text": "Lighting Story Grove A grove lantern lights when its chapter page is restored in the Keeper's Book. Restored means the tales were read, summarized, and understood. The light does not come from speed. It comes from meaning that a keeper can explain. When Story Grove is bright, a beam of light points toward Evidence Ridge. On that ridge, two accounts of one event may disagree, and a keeper must find the lines that show what is true. The child can return to any lit grove page and read it again. A bright grove is proof that tangled tales can be understood.",
+        "sentences": [
+          "Lighting Story Grove",
+          "A grove lantern lights when its chapter page is restored in the Keeper's Book.",
+          "Restored means the tales were read, summarized, and understood.",
+          "The light does not come from speed. It comes from meaning that a keeper can explain.",
+          "When Story Grove is bright, a beam of light points toward Evidence Ridge.",
+          "On that ridge, two accounts of one event may disagree, and a keeper must find the lines that show what is true.",
+          "The child can return to any lit grove page and read it again.",
+          "A bright grove is proof that tangled tales can be understood."
+        ],
+        "tappableWords": [
+          {
+            "word": "restored",
+            "kidMeaning": "Restored means brought back.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "accounts",
+            "kidMeaning": "Accounts are tellings of what happened.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          },
+          {
+            "word": "proof",
+            "kidMeaning": "Proof is evidence that something is true.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "restored",
+          "kidMeaning": "Restored means brought back.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "accounts",
+          "kidMeaning": "Accounts are tellings of what happened.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "proof",
+          "kidMeaning": "Proof is evidence that something is true.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "summarized",
+          "kidMeaning": "Summarized means told the important parts in a short way.",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "3.FFR.3",
+        "3.DSR",
+        "3.RV.1",
+        "3.RI.1",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3",
+        "skill-3-dsr",
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-ri-2"
+      ]
+    }
+  ]
+}

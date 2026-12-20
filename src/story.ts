@@ -24,6 +24,17 @@ export function pipWorldLine(pack: ContentPack, child: ChildSave): string {
   const beat = island ? storyBeatSummary(pack, island.storyBeat) : ''
   const islandName = islandLabel(child.progress.currentIsland)
 
+  if (island && child.progress.lanternsLit.includes(island.id)) {
+    const index = pack.islands.findIndex((item) => item.id === island.id)
+    const nextIsland = index >= 0 ? pack.islands[index + 1] : undefined
+    if (nextIsland) {
+      const nextBeat = storyBeatSummary(pack, nextIsland.storyBeat)
+      return `${child.nickname}, the ${island.name} lantern is lit. ${nextIsland.name} is ready. ${nextBeat}`
+    }
+
+    return `${child.nickname}, the ${island.name} lantern is lit. The harbor can rest in the restored light.`
+  }
+
   if (beat) {
     return `${child.nickname}, ${islandName} is waiting. ${beat}`
   }

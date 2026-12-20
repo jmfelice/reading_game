@@ -342,12 +342,13 @@ function PageReadPlay({
 
   return (
     <div data-testid="page-read-check">
-      <PassageView
-        story={story}
-        text={passage}
-        highlightWords={false}
-        tappableVocabulary={false}
-      />
+        <PassageView
+          story={story}
+          text={passage}
+          pairedText={story?.pairedText}
+          highlightWords={false}
+          tappableVocabulary={false}
+        />
       <SpokenQuestion
         question={question}
         grade={grade}
@@ -380,7 +381,7 @@ function GlowReadPlay({
   const passage =
     challenge.payload.passageSource === 'twin-passage' && challenge.payload.twinPassage
       ? challenge.payload.twinPassage
-      : (story?.passageText ?? '')
+      : [story?.passageText ?? '', story?.pairedText ?? ''].filter(Boolean).join(' ')
   const displayPassage =
     story?.heading && passage.startsWith(story.heading)
       ? passage.slice(story.heading.length).trim()

@@ -1,0 +1,1428 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "story-4-p1-two-notes-from-the-lookout",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "Two lookout notes disagree about why the ridge lantern went dark.",
+      "title": "Two Notes from the Lookout",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Lookout Notes",
+        "text": "Lookout Notes Lookout note A: The ridge lantern went dark after the wind cracked the glass. Oil still sat in the bowl, and the wick was wet but whole. The lookout wrote that rain hissed when it hit the broken pane, so the flame could not stay lit. A keeper who reads only note A would repair the glass first.",
+        "pairedText": "Lookout note B: The ridge lantern went dark because the oil bowl was empty. The glass was still whole. The lookout wrote that the wick scratched the dry bowl and made no flame. A keeper who reads only note B would refill the oil first. The two accounts cannot both be fully true, so a keeper must find which lines match the lantern itself.",
+        "sentences": [
+          "Lookout Notes",
+          "Lookout note A: The ridge lantern went dark after the wind cracked the glass.",
+          "Oil still sat in the bowl, and the wick was wet but whole.",
+          "The lookout wrote that rain hissed when it hit the broken pane, so the flame could not stay lit.",
+          "A keeper who reads only note A would repair the glass first."
+        ],
+        "tappableWords": [
+          {
+            "word": "lookout",
+            "kidMeaning": "A lookout is a high place where someone watches.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "cracked",
+            "kidMeaning": "Cracked means broken with a thin split.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "accounts",
+            "kidMeaning": "Accounts are tellings of what happened.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lookout",
+          "kidMeaning": "A lookout is a high place where someone watches.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "cracked",
+          "kidMeaning": "Cracked means broken with a thin split.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "accounts",
+          "kidMeaning": "Accounts are tellings of what happened.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is a fact or line that supports an answer.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RI.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-ri-3"
+      ]
+    },
+    {
+      "id": "story-4-p2-the-keeper-who-compared",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 2,
+      "cluster": 1,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "A young keeper compares the two notes with what the lantern shows.",
+      "title": "The Keeper Who Compared",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "heading": null,
+        "text": "Mira climbed Evidence Ridge with Pip and the two lookout notes. She did not pick a favorite note. She set both pages beside the dark lantern. The glass was cracked, just as note A had said, and rain had dried on the inner pane. The oil bowl was not empty. A thin gold layer still shone at the bottom. Mira quoted note A aloud: The wind cracked the glass. Then she pointed to the split pane. Note B had the oil wrong, she said, so its reason could not be the true cause. Pip nodded. On this ridge, a keeper believes the account that matches the evidence.",
+        "sentences": [
+          "Mira climbed Evidence Ridge with Pip and the two lookout notes.",
+          "She did not pick a favorite note. She set both pages beside the dark lantern.",
+          "The glass was cracked, just as note A had said, and rain had dried on the inner pane.",
+          "The oil bowl was not empty. A thin gold layer still shone at the bottom.",
+          "Mira quoted note A aloud: The wind cracked the glass. Then she pointed to the split pane.",
+          "Note B had the oil wrong, she said, so its reason could not be the true cause.",
+          "Pip nodded. On this ridge, a keeper believes the account that matches the evidence."
+        ],
+        "tappableWords": [
+          {
+            "word": "quoted",
+            "kidMeaning": "Quoted means said the exact words from a text.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "evidence",
+            "kidMeaning": "Evidence is a fact that supports an answer.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "cause",
+            "kidMeaning": "A cause is why something happens.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "quoted",
+          "kidMeaning": "Quoted means said the exact words from a text.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is a fact that supports an answer.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "compared",
+          "kidMeaning": "Compared means looked at how two things are alike or different.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "cause",
+          "kidMeaning": "A cause is why something happens.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RL.1",
+        "4.RL.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-rl-1",
+        "skill-4-rl-2"
+      ]
+    },
+    {
+      "id": "story-4-p3-details-that-support-an-idea",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 3,
+      "cluster": 1,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "An informational page explains how details support a main idea on the ridge.",
+      "title": "Details That Support an Idea",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Main Idea and Supporting Details",
+        "text": "Main Idea and Supporting Details A main idea is the most important point of a paragraph. Supporting details are facts that explain or prove that point. On Evidence Ridge the main idea of a repair note might be: The lantern failed because the glass cracked. A supporting detail could be: Rain hissed on the broken pane. A detail that does not fit, such as a note about a missing lunch, does not support the main idea. Keepers underline the main idea, then list the details that connect to it. If a detail supports a different idea, it may belong to another account. This habit helps a keeper see which account is built from real evidence.",
+        "sentences": [
+          "Main Idea and Supporting Details",
+          "A main idea is the most important point of a paragraph.",
+          "Supporting details are facts that explain or prove that point.",
+          "On Evidence Ridge the main idea of a repair note might be: The lantern failed because the glass cracked.",
+          "A supporting detail could be: Rain hissed on the broken pane.",
+          "A detail that does not fit, such as a note about a missing lunch, does not support the main idea.",
+          "Keepers underline the main idea, then list the details that connect to it.",
+          "If a detail supports a different idea, it may belong to another account.",
+          "This habit helps a keeper see which account is built from real evidence."
+        ],
+        "tappableWords": [
+          {
+            "word": "supporting",
+            "kidMeaning": "Supporting means helping to prove or explain.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "paragraph",
+            "kidMeaning": "A paragraph is a group of sentences about one idea.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "connect",
+            "kidMeaning": "Connect means join or relate to.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "supporting",
+          "kidMeaning": "Supporting means helping to prove or explain.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "paragraph",
+          "kidMeaning": "A paragraph is a group of sentences about one idea.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "connect",
+          "kidMeaning": "Connect means join or relate to.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is a fact that supports an answer.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2"
+      ]
+    },
+    {
+      "id": "story-4-p4-words-in-a-ridge-report",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 4,
+      "cluster": 1,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "A ridge report uses context and word parts for harder vocabulary.",
+      "title": "Words in a Ridge Report",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Reading a Repair Report",
+        "text": "Reading a Repair Report A repair report uses precise words, which means exact words. If the report says the pane was fractured, the next sentence may say a thin crack ran through the glass. Fractured and cracked are synonyms, so they mean nearly the same thing. The prefix re- in repaired means again, so repaired means made usable again. Disagree has the prefix dis-, which can mean not, so disagree means not agree. A keeper uses context, synonyms, and word parts together. Then the report becomes evidence instead of a wall of hard words. Clear word meanings make it easier to compare two accounts later.",
+        "sentences": [
+          "Reading a Repair Report",
+          "A repair report uses precise words, which means exact words.",
+          "If the report says the pane was fractured, the next sentence may say a thin crack ran through the glass.",
+          "Fractured and cracked are synonyms, so they mean nearly the same thing.",
+          "The prefix re- in repaired means again, so repaired means made usable again.",
+          "Disagree has the prefix dis-, which can mean not, so disagree means not agree.",
+          "A keeper uses context, synonyms, and word parts together.",
+          "Then the report becomes evidence instead of a wall of hard words.",
+          "Clear word meanings make it easier to compare two accounts later."
+        ],
+        "tappableWords": [
+          {
+            "word": "precise",
+            "kidMeaning": "Precise means exact.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "fractured",
+            "kidMeaning": "Fractured means cracked or broken.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "synonyms",
+            "kidMeaning": "Synonyms are words that mean nearly the same thing.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "precise",
+          "kidMeaning": "Precise means exact.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "fractured",
+          "kidMeaning": "Fractured means cracked or broken.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "synonyms",
+          "kidMeaning": "Synonyms are words that mean nearly the same thing.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "disagree",
+          "kidMeaning": "Disagree means not agree.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2"
+      ]
+    },
+    {
+      "id": "story-4-p5-mira-and-the-second-account",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 5,
+      "cluster": 2,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "Mira hears a second spoken account and asks for the line that proves it.",
+      "title": "Mira and the Second Account",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "heading": null,
+        "text": "The next morning a lookout named Cal said the lantern failed because no one had trimmed the wick. Mira asked him to show the line or the object that proved it. Cal pointed to a long black wick, but the burned tip had been cut the night before. The repair log on the shelf said, Wick trimmed at dusk. Glass still cracked. Mira quoted the log and then looked at the lantern. The wick was short and even. Cal's account did not match the log or the lantern, so it could not be the cause. Mira wrote one sentence of evidence: The log says the wick was trimmed, and the glass was still cracked.",
+        "sentences": [
+          "The next morning a lookout named Cal said the lantern failed because no one had trimmed the wick.",
+          "Mira asked him to show the line or the object that proved it.",
+          "Cal pointed to a long black wick, but the burned tip had been cut the night before.",
+          "The repair log on the shelf said, Wick trimmed at dusk. Glass still cracked.",
+          "Mira quoted the log and then looked at the lantern. The wick was short and even.",
+          "Cal's account did not match the log or the lantern, so it could not be the cause.",
+          "Mira wrote one sentence of evidence: The log says the wick was trimmed, and the glass was still cracked."
+        ],
+        "tappableWords": [
+          {
+            "word": "trimmed",
+            "kidMeaning": "Trimmed means cut to a shorter, neater length.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "log",
+            "kidMeaning": "A log is a written record of what was done.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "proved",
+            "kidMeaning": "Proved means showed to be true.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "trimmed",
+          "kidMeaning": "Trimmed means cut to a shorter, neater length.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "log",
+          "kidMeaning": "A log is a written record of what was done.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "proved",
+          "kidMeaning": "Proved means showed to be true.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "quoted",
+          "kidMeaning": "Quoted means said the exact words.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RL.1",
+        "4.RL.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-rl-1",
+        "skill-4-rl-2"
+      ]
+    },
+    {
+      "id": "story-4-p6-two-accounts-of-the-same-wind",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 6,
+      "cluster": 2,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "Two informational accounts describe the same windy night with different focus.",
+      "title": "Two Accounts of the Same Wind",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "The Same Night, Two Focuses",
+        "text": "The Same Night, Two Focuses Account A, from the weather slate: A north wind struck the ridge at dusk. Gusts shook the lookout posts. The cracked pane rattled until the flame died. Account A focuses on the wind and the broken glass.",
+        "pairedText": "Account B, from the supply slate: Oil was delivered at noon. Two spare panes waited in the shed. No one recorded a glass repair after dusk. Account B focuses on supplies, not on the wind. Both accounts describe the same night, but they notice different facts. A keeper compares them and asks which facts explain why the lantern went dark.",
+        "sentences": [
+          "The Same Night, Two Focuses",
+          "Account A, from the weather slate: A north wind struck the ridge at dusk. Gusts shook the lookout posts. The cracked pane rattled until the flame died.",
+          "Account A focuses on the wind and the broken glass."
+        ],
+        "tappableWords": [
+          {
+            "word": "gusts",
+            "kidMeaning": "Gusts are sudden strong rushes of wind.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "focuses",
+            "kidMeaning": "Focuses means pays attention to one main thing.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "slate",
+            "kidMeaning": "A slate is a flat board used for writing notes.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "gusts",
+          "kidMeaning": "Gusts are sudden strong rushes of wind.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "focuses",
+          "kidMeaning": "Focuses means pays attention to one main thing.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "slate",
+          "kidMeaning": "A slate is a flat board used for writing notes.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "compares",
+          "kidMeaning": "Compares means looks at likeness and difference.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RI.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-ri-3"
+      ]
+    },
+    {
+      "id": "story-4-p7-the-page-mira-almost-skipped",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 7,
+      "cluster": 2,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "Mira almost skips a hard paragraph, then uses evidence to finish the page.",
+      "title": "The Page Mira Almost Skipped",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "A Keeper's Book page on the ridge used long sentences, and Mira wanted to skip to the questions. Pip set a paw on the page. A skipped paragraph cannot give evidence, Pip said. Mira reread the hard part. It described a keeper who trusted a rumor instead of a log. The rumor said the lantern failed from empty oil. The log said the bowl was full and the glass was cracked. The story keeper finally quoted the log and repaired the pane. Mira realized the ridge tale and her own work were the same kind of task: match a claim to a line that proves it. She answered the questions with the log sentence, and the page gave off a thin gold light.",
+        "sentences": [
+          "A Keeper's Book page on the ridge used long sentences, and Mira wanted to skip to the questions.",
+          "Pip set a paw on the page. A skipped paragraph cannot give evidence, Pip said.",
+          "Mira reread the hard part. It described a keeper who trusted a rumor instead of a log.",
+          "The rumor said the lantern failed from empty oil. The log said the bowl was full and the glass was cracked.",
+          "The story keeper finally quoted the log and repaired the pane.",
+          "Mira realized the ridge tale and her own work were the same kind of task: match a claim to a line that proves it.",
+          "She answered the questions with the log sentence, and the page gave off a thin gold light."
+        ],
+        "tappableWords": [
+          {
+            "word": "rumor",
+            "kidMeaning": "A rumor is a story passed around without proof.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "claim",
+            "kidMeaning": "A claim is a statement someone says is true.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "realized",
+            "kidMeaning": "Realized means understood.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "rumor",
+          "kidMeaning": "A rumor is a story passed around without proof.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "claim",
+          "kidMeaning": "A claim is a statement someone says is true.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "realized",
+          "kidMeaning": "Realized means understood.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is a line or fact that proves a claim.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RL.1",
+        "4.RL.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-rl-1",
+        "skill-4-rl-2"
+      ]
+    },
+    {
+      "id": "story-4-p8-authors-purpose-on-the-ridge",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 8,
+      "cluster": 2,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "An informational page explains author's purpose in ridge notes and tales.",
+      "title": "Author's Purpose on the Ridge",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Why a Ridge Text Was Written",
+        "text": "Why a Ridge Text Was Written An author's purpose is the reason a text was written. A lookout note is usually written to inform, which means to give facts. A Keeper's Book tale may be written to entertain and also to teach a lesson about evidence. A repair poster may be written to persuade keepers to check the glass before adding oil. Clues to purpose include the heading, the kinds of details, and the last sentence. If a text lists measurements and times, the purpose is likely to inform. If a text repeats a request, such as Check the pane first, the purpose may be to persuade. Knowing the purpose helps a keeper decide how to use the text as evidence.",
+        "sentences": [
+          "Why a Ridge Text Was Written",
+          "An author's purpose is the reason a text was written.",
+          "A lookout note is usually written to inform, which means to give facts.",
+          "A Keeper's Book tale may be written to entertain and also to teach a lesson about evidence.",
+          "A repair poster may be written to persuade keepers to check the glass before adding oil.",
+          "Clues to purpose include the heading, the kinds of details, and the last sentence.",
+          "If a text lists measurements and times, the purpose is likely to inform.",
+          "If a text repeats a request, such as Check the pane first, the purpose may be to persuade.",
+          "Knowing the purpose helps a keeper decide how to use the text as evidence."
+        ],
+        "tappableWords": [
+          {
+            "word": "purpose",
+            "kidMeaning": "Purpose is the reason something is done or written.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "inform",
+            "kidMeaning": "Inform means to give facts.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "persuade",
+            "kidMeaning": "Persuade means to try to get someone to do or believe something.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "purpose",
+          "kidMeaning": "Purpose is the reason something is done or written.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "inform",
+          "kidMeaning": "Inform means to give facts.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "persuade",
+          "kidMeaning": "Persuade means to try to get someone to do or believe something.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "entertain",
+          "kidMeaning": "Entertain means to hold interest with a story.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2"
+      ]
+    },
+    {
+      "id": "story-4-p9-the-night-the-glass-was-replaced",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 9,
+      "cluster": 3,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "Mira and Cal repair the lantern using the account that matched the evidence.",
+      "title": "The Night the Glass Was Replaced",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "heading": null,
+        "text": "At dusk Mira and Cal carried a spare pane up the ridge. Cal admitted that his wick story had been a guess after a hurried look. They fitted the new glass, checked the oil, and lit the wick. The flame stood straight, and the ridge path shone again. Mira wrote a final line in the log: Lantern restored after cracked glass was replaced. Oil was already present. Cal asked why that sentence mattered. Mira said it would help the next keeper test any new account against what they had seen. Pip watched the light reach toward Theme Peak and said the ridge had learned to trust evidence.",
+        "sentences": [
+          "At dusk Mira and Cal carried a spare pane up the ridge.",
+          "Cal admitted that his wick story had been a guess after a hurried look.",
+          "They fitted the new glass, checked the oil, and lit the wick.",
+          "The flame stood straight, and the ridge path shone again.",
+          "Mira wrote a final line in the log: Lantern restored after cracked glass was replaced. Oil was already present.",
+          "Cal asked why that sentence mattered. Mira said it would help the next keeper test any new account against what they had seen.",
+          "Pip watched the light reach toward Theme Peak and said the ridge had learned to trust evidence."
+        ],
+        "tappableWords": [
+          {
+            "word": "admitted",
+            "kidMeaning": "Admitted means said something was true, even if it was hard.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "replaced",
+            "kidMeaning": "Replaced means put a new one in place of the old one.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "restored",
+            "kidMeaning": "Restored means brought back to working order.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "admitted",
+          "kidMeaning": "Admitted means said something was true, even if it was hard.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "replaced",
+          "kidMeaning": "Replaced means put a new one in place of the old one.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "restored",
+          "kidMeaning": "Restored means brought back to working order.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is what they had seen and recorded.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RL.1",
+        "4.RL.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-rl-1",
+        "skill-4-rl-2"
+      ]
+    },
+    {
+      "id": "story-4-p10-how-to-quote-evidence",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 10,
+      "cluster": 3,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "An informational page teaches quoting evidence and telling where it is located.",
+      "title": "How to Quote Evidence",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Quote the Line That Proves It",
+        "text": "Quote the Line That Proves It To quote evidence means to use the exact words from a text. A keeper first answers the question in a short sentence. Then the keeper finds the line that proves the answer and copies those words. The keeper also tells where the line is, such as in note A or in the second paragraph. A paraphrase is allowed when a text is long: the keeper restates the idea in new words and still points to the place. A quote that does not match the question is not useful evidence. On Evidence Ridge, quoting keeps a keeper from choosing a note by habit or by who spoke louder. The line, not the loudest voice, shows what is true.",
+        "sentences": [
+          "Quote the Line That Proves It",
+          "To quote evidence means to use the exact words from a text.",
+          "A keeper first answers the question in a short sentence.",
+          "Then the keeper finds the line that proves the answer and copies those words.",
+          "The keeper also tells where the line is, such as in note A or in the second paragraph.",
+          "A paraphrase is allowed when a text is long: the keeper restates the idea in new words and still points to the place.",
+          "A quote that does not match the question is not useful evidence.",
+          "On Evidence Ridge, quoting keeps a keeper from choosing a note by habit or by who spoke louder.",
+          "The line, not the loudest voice, shows what is true."
+        ],
+        "tappableWords": [
+          {
+            "word": "quote",
+            "kidMeaning": "To quote is to use the exact words from a text.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "paraphrase",
+            "kidMeaning": "To paraphrase is to restate an idea in new words.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "located",
+            "kidMeaning": "Located means found in a place.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "quote",
+          "kidMeaning": "To quote is to use the exact words from a text.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "paraphrase",
+          "kidMeaning": "To paraphrase is to restate an idea in new words.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "located",
+          "kidMeaning": "Located means found in a place.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is the line that proves an answer.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2"
+      ]
+    },
+    {
+      "id": "story-4-p11-comparing-a-tale-and-a-log",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 11,
+      "cluster": 3,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "A Keeper's Book tale and a ridge log describe the same repair, and Mira compares them.",
+      "title": "Comparing a Tale and a Log",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The Keeper's Book told a short tale: A careful keeper listened to two notes, trusted the cracked glass, and brought the ridge light home. The tale used the word careful and never listed the hour.",
+        "pairedText": "The ridge log said: Glass replaced at dusk. Oil already present. Wick trimmed the night before. The log used times and parts, not the word careful. Mira compared the literary tale with the informational log. Both told of the same repair. The tale showed why care and evidence mattered. The log showed what was done and when. Together they gave a fuller account than either text alone.",
+        "sentences": [
+          "The Keeper's Book told a short tale: A careful keeper listened to two notes, trusted the cracked glass, and brought the ridge light home.",
+          "The tale used the word careful and never listed the hour."
+        ],
+        "tappableWords": [
+          {
+            "word": "literary",
+            "kidMeaning": "Literary means a story text, such as a tale.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "informational",
+            "kidMeaning": "Informational means a text that gives facts.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "fuller",
+            "kidMeaning": "Fuller means more complete.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "literary",
+          "kidMeaning": "Literary means a story text, such as a tale.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "informational",
+          "kidMeaning": "Informational means a text that gives facts.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "compared",
+          "kidMeaning": "Compared means looked at how two texts are alike or different.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "account",
+          "kidMeaning": "An account is a telling of what happened.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RL.1",
+        "4.RL.2",
+        "4.RL.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-rl-1",
+        "skill-4-rl-2",
+        "skill-4-rl-3"
+      ]
+    },
+    {
+      "id": "story-4-p12-lighting-evidence-ridge",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 12,
+      "cluster": 3,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "The last informational page tells how quoted evidence lights Evidence Ridge.",
+      "title": "Lighting Evidence Ridge",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Lighting Evidence Ridge",
+        "text": "Lighting Evidence Ridge Evidence Ridge lights when keepers can compare accounts and quote the lines that match what is true. A lit ridge lantern means the chapter page has been restored in the Keeper's Book. The next beam points toward Theme Peak, where the last pages explain why the isles need keepers. On that peak a keeper will trace a theme, notice how a character changes, and match reasons to evidence. The child may return to any lit ridge page and practice quoting again. A bright ridge is proof that disagreement can be settled by reading carefully. Speed did not light this lantern. Evidence did.",
+        "sentences": [
+          "Lighting Evidence Ridge",
+          "Evidence Ridge lights when keepers can compare accounts and quote the lines that match what is true.",
+          "A lit ridge lantern means the chapter page has been restored in the Keeper's Book.",
+          "The next beam points toward Theme Peak, where the last pages explain why the isles need keepers.",
+          "On that peak a keeper will trace a theme, notice how a character changes, and match reasons to evidence.",
+          "The child may return to any lit ridge page and practice quoting again.",
+          "A bright ridge is proof that disagreement can be settled by reading carefully.",
+          "Speed did not light this lantern. Evidence did."
+        ],
+        "tappableWords": [
+          {
+            "word": "compare",
+            "kidMeaning": "Compare means look at how things are alike or different.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "theme",
+            "kidMeaning": "A theme is the big idea a story is about.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          },
+          {
+            "word": "disagreement",
+            "kidMeaning": "Disagreement means a difference in what people say is true.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "compare",
+          "kidMeaning": "Compare means look at how things are alike or different.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "theme",
+          "kidMeaning": "A theme is the big idea a story is about.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "disagreement",
+          "kidMeaning": "Disagreement means a difference in what people say is true.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "evidence",
+          "kidMeaning": "Evidence is the line that shows what is true.",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "4.FFR.3",
+        "4.DSR",
+        "4.RV.1",
+        "4.RI.1",
+        "4.RI.2"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3",
+        "skill-4-dsr",
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-ri-2"
+      ]
+    }
+  ]
+}

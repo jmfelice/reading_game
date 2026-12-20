@@ -120,6 +120,9 @@ const storiesPack = {
     ...(load("blend-bay/stories.json").records || []),
     ...(load("letter-lagoon/stories.json").records || []),
     ...(load("sound-shore/stories.json").records || []),
+    ...(load("story-grove/stories.json").records || []),
+    ...(load("evidence-ridge/stories.json").records || []),
+    ...(load("theme-peak/stories.json").records || []),
   ],
 };
 const challengesPack = {
@@ -128,6 +131,9 @@ const challengesPack = {
     ...(load("blend-bay/challenges.json").records || []),
     ...(load("letter-lagoon/challenges.json").records || []),
     ...(load("sound-shore/challenges.json").records || []),
+    ...(load("story-grove/challenges.json").records || []),
+    ...(load("evidence-ridge/challenges.json").records || []),
+    ...(load("theme-peak/challenges.json").records || []),
   ],
 };
 
@@ -480,6 +486,43 @@ function checkFullChapter(island, grade, label) {
 
 checkFullChapter("letter-lagoon", "K", "Letter Lagoon");
 checkFullChapter("sound-shore", "1", "Sound Shore");
+checkFullChapter("story-grove", "3", "Story Grove");
+checkFullChapter("evidence-ridge", "4", "Evidence Ridge");
+checkFullChapter("theme-peak", "5", "Theme Peak");
+
+function wordCount(text) {
+  return String(text || "")
+    .split(/\s+/)
+    .filter(Boolean).length;
+}
+
+const laterGradeMins = [
+  ["story-grove", "3", 70],
+  ["evidence-ridge", "4", 100],
+  ["theme-peak", "5", 130],
+];
+for (const [island, grade, minWords] of laterGradeMins) {
+  const pages = stories.filter((story) => story.island === island && !story.libraryPage);
+  for (const page of pages) {
+    const combined = [page.passage?.text, page.passage?.pairedText].filter(Boolean).join(" ");
+    if (wordCount(combined) < minWords) {
+      fail(`${page.id} is shorter than the grade ${grade} minimum of ${minWords} words`);
+    }
+    const meaning = challenges.find(
+      (challenge) => challenge.storyId === page.id && challenge.challengeType === "meaning-check",
+    );
+    if (!meaning?.questions?.some((question) => question.kind === "evidence" || question.responseType === "evidence-tap")) {
+      fail(`${page.id} Meaning Check needs an evidence question`);
+    }
+  }
+}
+if (
+  !stories.some(
+    (story) => story.island === "evidence-ridge" && !story.libraryPage && story.passage?.pairedText,
+  )
+) {
+  fail("Evidence Ridge needs at least one paired-text page");
+}
 
 if (errors.length) {
   console.error(`Content check failed with ${errors.length} error(s):`);
