@@ -30,7 +30,9 @@ export function PassageView({
   onWordMet,
   speakerLabel = 'Listen',
 }: PassageViewProps) {
-  const tokens = useMemo(() => tokenizePassage(text), [text])
+  const bodyText =
+    story?.heading && text.startsWith(story.heading) ? text.slice(story.heading.length).trim() : text
+  const tokens = useMemo(() => tokenizePassage(bodyText), [bodyText])
   const wordIndexes = tokens
     .map((token, index) => (token.isWord ? index : -1))
     .filter((index) => index >= 0)
@@ -65,6 +67,12 @@ export function PassageView({
       {story ? (
         <p>
           <strong>{story.title}</strong>
+        </p>
+      ) : null}
+
+      {story?.heading ? (
+        <p className="passage-heading" data-testid="passage-heading">
+          {story.heading}
         </p>
       ) : null}
 
@@ -115,7 +123,7 @@ export function PassageView({
           className="secondary"
           type="button"
           data-testid="speak-passage"
-          onClick={() => speakText([text, pairedText].filter(Boolean).join(' '))}
+          onClick={() => speakText([story?.heading, bodyText, pairedText].filter(Boolean).join(' '))}
         >
           {speakerLabel}
         </button>

@@ -1,0 +1,5672 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "challenge-2-p1-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p1-map-in-sand",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-2-p1-sound-trail",
+      "orderOnPath": 1,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "opensNodes": [
+          "challenge-2-p1-page-read"
+        ],
+        "notes": "First node on Blend Bay is open."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p1-trail-sand",
+            "task": "Blend and read the word.",
+            "target": "sand",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "sand-0",
+                "label": "sand",
+                "correct": true
+              },
+              {
+                "id": "send-1",
+                "label": "send",
+                "correct": false
+              },
+              {
+                "id": "said-2",
+                "label": "said",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p1-trail-path",
+            "task": "Read the word with the ending blend.",
+            "target": "path",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "path-0",
+                "label": "path",
+                "correct": true
+              },
+              {
+                "id": "pith-1",
+                "label": "pith",
+                "correct": false
+              },
+              {
+                "id": "pack-2",
+                "label": "pack",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p1-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p1-map-in-sand",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-2-p1-page-read",
+      "orderOnPath": 2,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RL.1",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-rl-1",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p1-word-chest",
+          "challenge-2-p1-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p1-page-check",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the fox find?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a map",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a shell",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a lantern",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p1-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p1-map-in-sand",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-2-p1-word-chest",
+      "orderOnPath": 3,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p1-chest-map",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A map is a drawing that shows a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "place",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p1-chest-sand",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Sand is the tiny grains on a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "beach",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cloud",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p1-chest-path",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A path is a way to ____ from one place to another.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "walk",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sleep",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p1-chest-finds",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Finds means to ____ something.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "notice",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "map",
+          "sand",
+          "path",
+          "finds"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p1-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p1-map-in-sand",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-2-p1-meaning-check",
+      "orderOnPath": 4,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p1-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p1-where-map",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the fox find the map?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "beach",
+              "label": "Beach",
+              "correct": true,
+              "pictureHint": "beach-sand"
+            },
+            {
+              "id": "forest",
+              "label": "Forest",
+              "correct": false,
+              "pictureHint": "forest"
+            },
+            {
+              "id": "cave",
+              "label": "Cave",
+              "correct": false,
+              "pictureHint": "cave"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-2-p1-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p1-map-in-sand",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-2-p1-glow-read",
+      "orderOnPath": 5,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p2-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p2-how-a-map-helps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-2-p2-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p2-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p2-trail-drawing",
+            "task": "Read the word with the ending.",
+            "target": "drawing",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "drawing-0",
+                "label": "drawing",
+                "correct": true
+              },
+              {
+                "id": "drum-1",
+                "label": "drum",
+                "correct": false
+              },
+              {
+                "id": "drink-2",
+                "label": "drink",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p2-trail-lines",
+            "task": "Read the long-vowel word.",
+            "target": "lines",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lines-0",
+                "label": "lines",
+                "correct": true
+              },
+              {
+                "id": "lanes-1",
+                "label": "lanes",
+                "correct": false
+              },
+              {
+                "id": "lids-2",
+                "label": "lids",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p2-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p2-how-a-map-helps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-2-p2-page-read",
+      "orderOnPath": 7,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RI.1",
+        "2.RI.2",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p2-word-chest",
+          "challenge-2-p2-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p2-page-check",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can the lines on a map show?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a path",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a snack",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a nap",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p2-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p2-how-a-map-helps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-2-p2-word-chest",
+      "orderOnPath": 8,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p2-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p2-chest-drawing",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A drawing is a ____ made with lines.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "picture",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "lunch",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p2-chest-lines",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Lines on a map can show a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "path",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cake",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p2-chest-keeper",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper cares for a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "pillow",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "drawing",
+          "lines",
+          "keeper"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p2-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p2-how-a-map-helps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-2-p2-meaning-check",
+      "orderOnPath": 9,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RI.1",
+        "2.RI.2",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p2-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p2-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p2-meaning-1",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Map Shows a Path",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Fox Naps",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A Wet Rock",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p2-meaning-2",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can a keeper do with the map?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "read it and find the bay",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "hide it in a cave",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "eat it",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-2-p2-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p2-how-a-map-helps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-2-p2-glow-read",
+      "orderOnPath": 10,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p2-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p3-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p3-fog-on-the-path",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-2-p3-sound-trail",
+      "orderOnPath": 11,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p2-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p3-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p3-trail-fog",
+            "task": "Read the short word.",
+            "target": "fog",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "fog-0",
+                "label": "fog",
+                "correct": true
+              },
+              {
+                "id": "fig-1",
+                "label": "fig",
+                "correct": false
+              },
+              {
+                "id": "fan-2",
+                "label": "fan",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p3-trail-mark",
+            "task": "Read the r-controlled word.",
+            "target": "mark",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "mark-0",
+                "label": "mark",
+                "correct": true
+              },
+              {
+                "id": "make-1",
+                "label": "make",
+                "correct": false
+              },
+              {
+                "id": "milk-2",
+                "label": "milk",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p3-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p3-fog-on-the-path",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-2-p3-page-read",
+      "orderOnPath": 12,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RL.1",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-rl-1",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p3-word-chest",
+          "challenge-2-p3-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p3-page-check",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What sits on the sand?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "fog",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a cake",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a bed",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p3-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p3-fog-on-the-path",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-2-p3-word-chest",
+      "orderOnPath": 13,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p3-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p3-chest-fog",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Fog can hide a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "path",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "song",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p3-chest-mark",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A mark is a ____ on the path.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sign",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p3-chest-cannot",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Cannot means ____ able to.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "not",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "very",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "fog",
+          "mark",
+          "cannot"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p3-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p3-fog-on-the-path",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-2-p3-meaning-check",
+      "orderOnPath": 14,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p3-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p3-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p3-meaning-1",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What is the problem on this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The fox cannot see the next mark.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox finds a cake.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip naps on the sand.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p3-meaning-2",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What does Pip tell the fox to do?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Read the map.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Hide the map.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Skip the path.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-2-p3-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p3-fog-on-the-path",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-2-p3-glow-read",
+      "orderOnPath": 15,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p3-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-2-p4-sound-trail",
+      "orderOnPath": 16,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p3-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p4-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p4-trail-wick",
+            "task": "Read the word with ck.",
+            "target": "wick",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "wick-0",
+                "label": "wick",
+                "correct": true
+              },
+              {
+                "id": "week-1",
+                "label": "week",
+                "correct": false
+              },
+              {
+                "id": "wake-2",
+                "label": "wake",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p4-trail-oil",
+            "task": "Read the vowel-team word.",
+            "target": "oil",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "oil-0",
+                "label": "oil",
+                "correct": true
+              },
+              {
+                "id": "owl-1",
+                "label": "owl",
+                "correct": false
+              },
+              {
+                "id": "ill-2",
+                "label": "ill",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p4-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-2-p4-page-read",
+      "orderOnPath": 17,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RI.1",
+        "2.RI.2",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p4-word-chest",
+          "challenge-2-p4-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p4-page-check",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What do bay lanterns need?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a lit wick",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a wet rock",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a nap",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p4-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-2-p4-word-chest",
+      "orderOnPath": 18,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p4-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p4-chest-wick",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A wick is the string that ____ in a lantern.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "burns",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sleeps",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p4-chest-oil",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Oil can help a wick ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "burn",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p4-chest-hut",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A hut is a small ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "house",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cloud",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p4-chest-lanterns",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Lanterns are lamps that hold a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "flame",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "wick",
+          "oil",
+          "hut",
+          "lanterns"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p4-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-2-p4-meaning-check",
+      "orderOnPath": 19,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RI.1",
+        "2.RI.2",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p4-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p4-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p4-meaning-1",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Lanterns Need a Wick",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Fox Finds Sand",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A Foggy Nap",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p4-meaning-2",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Where can a map show a path?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "to the oil hut",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "to a lunch",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "to a bed",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-2-p4-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-2-p4-glow-read",
+      "orderOnPath": 20,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p4-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-cluster-1-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": null,
+      "cluster": 1,
+      "mapNodeId": "node-2-cluster-1-review-gate",
+      "orderOnPath": 21,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.RI.1",
+        "2.RV.1",
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-ri-1",
+        "skill-2-rv-1",
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-meaning-check",
+          "challenge-2-p2-meaning-check",
+          "challenge-2-p3-meaning-check",
+          "challenge-2-p4-meaning-check"
+        ],
+        "retryChallengeId": "challenge-2-p3-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g2-gate-1-1",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Which word means a way to walk?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "path",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-gate-1-2",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "What is a map?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a drawing that shows a place",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a snack for the fox",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-gate-1-3",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who reads the map on the new page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a gull",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-2-p1-map-in-sand",
+          "story-2-p2-how-a-map-helps",
+          "story-2-p3-fog-on-the-path",
+          "story-2-p4-bay-lanterns"
+        ],
+        "newPageText": "Pip reads the map. The path by the bay is wet. The fox can see the oil hut.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-2-p5-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p5-hush-hides-a-mark",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-2-p5-sound-trail",
+      "orderOnPath": 22,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p4-meaning-check",
+          "challenge-2-cluster-1-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-2-p5-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p5-trail-hides",
+            "task": "Read the silent-e word with the ending.",
+            "target": "hides",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "hides-0",
+                "label": "hides",
+                "correct": true
+              },
+              {
+                "id": "hads-1",
+                "label": "hads",
+                "correct": false
+              },
+              {
+                "id": "hits-2",
+                "label": "hits",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p5-trail-again",
+            "task": "Read the vowel-team word.",
+            "target": "again",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "again-0",
+                "label": "again",
+                "correct": true
+              },
+              {
+                "id": "agent-1",
+                "label": "agent",
+                "correct": false
+              },
+              {
+                "id": "apron-2",
+                "label": "apron",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p5-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p5-hush-hides-a-mark",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-2-p5-page-read",
+      "orderOnPath": 23,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RL.1",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-rl-1",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p5-word-chest",
+          "challenge-2-p5-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p5-page-check",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What hides a mark?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "The Hush fog",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A cake",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A bed",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p5-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p5-hush-hides-a-mark",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-2-p5-word-chest",
+      "orderOnPath": 24,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p5-chest-hides",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Hides means keeps something from being ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "seen",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "eaten",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p5-chest-wet",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Wet sand is covered with ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "water",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "dust",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p5-chest-again",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Again means one more ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "time",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cake",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "hides",
+          "wet",
+          "again"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p5-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p5-hush-hides-a-mark",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-2-p5-meaning-check",
+      "orderOnPath": 25,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p5-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p5-meaning-1",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "Why must Pip and the fox read the map again?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Hush fog hides a mark.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They want a snack.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The map is a toy.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-2-p5-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p5-hush-hides-a-mark",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-2-p5-glow-read",
+      "orderOnPath": 26,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "twin-passage",
+        "twinPassage": "The Hush fog hides a mark on wet sand. Pip said they must read the map again.",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p6-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p6-map-marks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-2-p6-sound-trail",
+      "orderOnPath": 27,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p6-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p6-trail-sign",
+            "task": "Read the vowel-team word.",
+            "target": "sign",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "sign-0",
+                "label": "sign",
+                "correct": true
+              },
+              {
+                "id": "sang-1",
+                "label": "sang",
+                "correct": false
+              },
+              {
+                "id": "sung-2",
+                "label": "sung",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p6-trail-gold",
+            "task": "Read the word with the ending blend.",
+            "target": "gold",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "gold-0",
+                "label": "gold",
+                "correct": true
+              },
+              {
+                "id": "golf-1",
+                "label": "golf",
+                "correct": false
+              },
+              {
+                "id": "gulf-2",
+                "label": "gulf",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p6-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p6-map-marks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-2-p6-page-read",
+      "orderOnPath": 28,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RI.1",
+        "2.RI.2",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p6-word-chest",
+          "challenge-2-p6-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p6-page-check",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can a gold mark mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a nap",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a cake",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p6-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p6-map-marks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-2-p6-word-chest",
+      "orderOnPath": 29,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p6-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p6-chest-sign",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A sign is a mark that ____ something.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "tells",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hides",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p6-chest-blue",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A blue mark can mean ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "water",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p6-chest-gold",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A gold mark can mean a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "pillow",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "sign",
+          "blue",
+          "gold"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p6-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p6-map-marks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-2-p6-meaning-check",
+      "orderOnPath": 30,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RI.1",
+        "2.RI.2",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p6-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p6-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p6-meaning-1",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Map Marks",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Wet Rocks",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The Fox Naps",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p6-meaning-2",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Who reads the marks?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The keeper",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A gull",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A crab",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-2-p6-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p6-map-marks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-2-p6-glow-read",
+      "orderOnPath": 31,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p6-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p7-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p7-dim-path-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-2-p7-sound-trail",
+      "orderOnPath": 32,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p6-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p7-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p7-trail-dim",
+            "task": "Read the short word.",
+            "target": "dim",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dim-0",
+                "label": "dim",
+                "correct": true
+              },
+              {
+                "id": "dam-1",
+                "label": "dam",
+                "correct": false
+              },
+              {
+                "id": "dome-2",
+                "label": "dome",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p7-trail-needs",
+            "task": "Read the long-vowel word with the ending.",
+            "target": "needs",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "needs-0",
+                "label": "needs",
+                "correct": true
+              },
+              {
+                "id": "nets-1",
+                "label": "nets",
+                "correct": false
+              },
+              {
+                "id": "nests-2",
+                "label": "nests",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p7-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p7-dim-path-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-2-p7-page-read",
+      "orderOnPath": 33,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RL.1",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-rl-1",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p7-word-chest",
+          "challenge-2-p7-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p7-page-check",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the fox need?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "oil from the hut",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a nap",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a cake",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p7-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p7-dim-path-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-2-p7-word-chest",
+      "orderOnPath": 34,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p7-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p7-chest-dim",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Dim means not ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "bright",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "wet",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p7-chest-needs",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Needs means must ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "have",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p7-chest-shows",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Shows means lets someone ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "see",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sleep",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "dim",
+          "needs",
+          "shows"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p7-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p7-dim-path-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-2-p7-meaning-check",
+      "orderOnPath": 35,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p7-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p7-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p7-meaning-1",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What is the problem?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The path lantern is dim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox finds a cake.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip naps in the hut.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p7-meaning-2",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "How can they find the hut?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The map shows the hut.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They guess and run.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "They hide the map.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-2-p7-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p7-dim-path-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-2-p7-glow-read",
+      "orderOnPath": 36,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p7-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-2-p8-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p7-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p8-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p8-trail-fills",
+            "task": "Read the word with the ending.",
+            "target": "fills",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "fills-0",
+                "label": "fills",
+                "correct": true
+              },
+              {
+                "id": "falls-1",
+                "label": "falls",
+                "correct": false
+              },
+              {
+                "id": "foals-2",
+                "label": "foals",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p8-trail-burn",
+            "task": "Read the r-controlled word.",
+            "target": "burn",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "burn-0",
+                "label": "burn",
+                "correct": true
+              },
+              {
+                "id": "barn-1",
+                "label": "barn",
+                "correct": false
+              },
+              {
+                "id": "born-2",
+                "label": "born",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p8-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-2-p8-page-read",
+      "orderOnPath": 38,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RI.1",
+        "2.RI.2",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p8-word-chest",
+          "challenge-2-p8-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p8-page-check",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the oil hut sit?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "by the bay",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "in a cave",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "on a cloud",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p8-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-2-p8-word-chest",
+      "orderOnPath": 39,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p8-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p8-chest-fills",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper fills a lamp with ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "oil",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p8-chest-lamp",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A lamp is a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "light",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "rock",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p8-chest-burn",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Oil helps the wick ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "burn",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sleep",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "fills",
+          "lamp",
+          "burn"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p8-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-2-p8-meaning-check",
+      "orderOnPath": 40,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RI.1",
+        "2.RI.2",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p8-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p8-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p8-meaning-1",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Oil Hut",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Fog on the Path",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A Gold Nap",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p8-meaning-2",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What helps the wick burn?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Oil",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Fog",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Sand",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-2-p8-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-2-p8-glow-read",
+      "orderOnPath": 41,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p8-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-cluster-2-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": null,
+      "cluster": 2,
+      "mapNodeId": "node-2-cluster-2-review-gate",
+      "orderOnPath": 42,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.RI.1",
+        "2.RV.1",
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-ri-1",
+        "skill-2-rv-1",
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-meaning-check",
+          "challenge-2-p6-meaning-check",
+          "challenge-2-p7-meaning-check",
+          "challenge-2-p8-meaning-check"
+        ],
+        "retryChallengeId": "challenge-2-p7-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g2-gate-2-1",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Which word means not bright?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "dim",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "gold",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-gate-2-2",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "What does a keeper fill with oil?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a lamp",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a rock",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-gate-2-3",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can glow again on the new page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the path lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a wet rock",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-2-p5-hush-hides-a-mark",
+          "story-2-p6-map-marks",
+          "story-2-p7-dim-path-lantern",
+          "story-2-p8-the-oil-hut"
+        ],
+        "newPageText": "The fox finds the oil hut. Pip fills the lamp. The path lantern can glow again.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-2-p9-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p9-wet-rocks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-2-p9-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p8-meaning-check",
+          "challenge-2-cluster-2-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-2-p9-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p9-trail-slips",
+            "task": "Read the blend with the ending.",
+            "target": "slips",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "slips-0",
+                "label": "slips",
+                "correct": true
+              },
+              {
+                "id": "slaps-1",
+                "label": "slaps",
+                "correct": false
+              },
+              {
+                "id": "ships-2",
+                "label": "ships",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p9-trail-care",
+            "task": "Read the silent-e word.",
+            "target": "care",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "care-0",
+                "label": "care",
+                "correct": true
+              },
+              {
+                "id": "car-1",
+                "label": "car",
+                "correct": false
+              },
+              {
+                "id": "core-2",
+                "label": "core",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p9-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p9-wet-rocks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-2-p9-page-read",
+      "orderOnPath": 44,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RL.1",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-rl-1",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p9-word-chest",
+          "challenge-2-p9-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p9-page-check",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What sits on the path?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "Wet rocks",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A cake",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A bed",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p9-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p9-wet-rocks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-2-p9-word-chest",
+      "orderOnPath": 45,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p9-chest-rocks",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rocks are hard ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "stones",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "clouds",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p9-chest-slips",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Slips means slides by ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "mistake",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "plan",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p9-chest-care",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Step with care means step in a ____ way.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "safe",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "wild",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "rocks",
+          "slips",
+          "care"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p9-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p9-wet-rocks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-2-p9-meaning-check",
+      "orderOnPath": 46,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "retell-success"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p9-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p9-meaning-1",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "retell",
+          "prompt": "What happens first?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Wet rocks sit on the path.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They cross the rocks.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The bay lantern is lit.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p9-meaning-2",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What does Pip tell the fox to do?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Step with care.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Hide the map.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Skip the path.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "retell-order"
+      }
+    },
+    {
+      "id": "challenge-2-p9-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p9-wet-rocks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-2-p9-glow-read",
+      "orderOnPath": 47,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p10-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p10-why-keepers-read-maps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-2-p10-sound-trail",
+      "orderOnPath": 48,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p10-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p10-trail-reading",
+            "task": "Read the word with the ending.",
+            "target": "reading",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "reading-0",
+                "label": "reading",
+                "correct": true
+              },
+              {
+                "id": "riding-1",
+                "label": "riding",
+                "correct": false
+              },
+              {
+                "id": "rading-2",
+                "label": "rading",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p10-trail-safe",
+            "task": "Read the silent-e word.",
+            "target": "safe",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "safe-0",
+                "label": "safe",
+                "correct": true
+              },
+              {
+                "id": "save-1",
+                "label": "save",
+                "correct": false
+              },
+              {
+                "id": "same-2",
+                "label": "same",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p10-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p10-why-keepers-read-maps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-2-p10-page-read",
+      "orderOnPath": 49,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RI.1",
+        "2.RI.2",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p10-word-chest",
+          "challenge-2-p10-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p10-page-check",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Why do keepers read maps?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "to find a path",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "to hide a path",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "to nap",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p10-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p10-why-keepers-read-maps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-2-p10-word-chest",
+      "orderOnPath": 50,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p10-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p10-chest-reading",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Reading the map means getting its ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "meaning",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p10-chest-safe",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Safe means not in ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "danger",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a nap",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p10-chest-rocks",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A map can show ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "rocks",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "dreams",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "reading",
+          "safe",
+          "rocks"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p10-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p10-why-keepers-read-maps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-2-p10-meaning-check",
+      "orderOnPath": 51,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RI.1",
+        "2.RI.2",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p10-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p10-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p10-meaning-1",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Why Keepers Read Maps",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Fox Slips",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A Dim Wick",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p10-meaning-2",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What keeps the keeper safe?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading the map",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Hiding the map",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Skipping the path",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-2-p10-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p10-why-keepers-read-maps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-2-p10-glow-read",
+      "orderOnPath": 52,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p10-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p11-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p11-dim-bay-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-2-p11-sound-trail",
+      "orderOnPath": 53,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p10-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p11-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p11-trail-stand",
+            "task": "Read the blend word.",
+            "target": "stand",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "stand-0",
+                "label": "stand",
+                "correct": true
+              },
+              {
+                "id": "sand-1",
+                "label": "sand",
+                "correct": false
+              },
+              {
+                "id": "send-2",
+                "label": "send",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p11-trail-light",
+            "task": "Read the vowel-team word.",
+            "target": "light",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "light-0",
+                "label": "light",
+                "correct": true
+              },
+              {
+                "id": "late-1",
+                "label": "late",
+                "correct": false
+              },
+              {
+                "id": "lot-2",
+                "label": "lot",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p11-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p11-dim-bay-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-2-p11-page-read",
+      "orderOnPath": 54,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RL.1",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-rl-1",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p11-word-chest",
+          "challenge-2-p11-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p11-page-check",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What must they read?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the last map page",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a lunch list",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a nap note",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p11-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p11-dim-bay-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-2-p11-word-chest",
+      "orderOnPath": 55,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p11-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p11-chest-stand",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Stand means stay on your ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "feet",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "bed",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p11-chest-last",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Last means coming at the ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "end",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "start",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p11-chest-light",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Light the wick means make it ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shine",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "stand",
+          "last",
+          "light"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p11-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p11-dim-bay-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-2-p11-meaning-check",
+      "orderOnPath": 56,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p11-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p11-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p11-meaning-1",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What is the problem?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The bay lantern is dim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox finds a cake.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip naps by the lamp.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p11-meaning-2",
+          "solCodes": [
+            "2.RL.1",
+            "2.DSR"
+          ],
+          "skillIds": [
+            "skill-2-rl-1",
+            "skill-2-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What can they do after they read the last map page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "light the wick",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "hide the map",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "skip the bay",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-2-p11-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p11-dim-bay-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-2-p11-glow-read",
+      "orderOnPath": 57,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p11-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-2-p12-sound-trail",
+      "orderOnPath": 58,
+      "prompt": "Read the word with the pattern just taught.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p11-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-2-p12-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "pattern-word",
+        "items": [
+          {
+            "id": "g2-p12-trail-chapter",
+            "task": "Read the two-part word.",
+            "target": "chapter",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "chapter-0",
+                "label": "chapter",
+                "correct": true
+              },
+              {
+                "id": "charter-1",
+                "label": "charter",
+                "correct": false
+              },
+              {
+                "id": "chipper-2",
+                "label": "chipper",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g2-p12-trail-glow",
+            "task": "Read the vowel-team word.",
+            "target": "glow",
+            "solCodes": [
+              "2.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "glow-0",
+                "label": "glow",
+                "correct": true
+              },
+              {
+                "id": "glue-1",
+                "label": "glue",
+                "correct": false
+              },
+              {
+                "id": "glad-2",
+                "label": "glad",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-2-p12-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-2-p12-page-read",
+      "orderOnPath": 59,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR",
+        "2.RI.1",
+        "2.RI.2",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-dsr",
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p12-word-chest",
+          "challenge-2-p12-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g2-p12-page-check",
+          "solCodes": [
+            "2.RI.1"
+          ],
+          "skillIds": [
+            "skill-2-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can glow in the book?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the chapter page",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a wet rock",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a nap",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-2-p12-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-2-p12-word-chest",
+      "orderOnPath": 60,
+      "prompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p12-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g2-p12-chest-chapter",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A chapter is one part of a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "book",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "rock",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p12-chest-glow",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Glow means to ____ with a soft light.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shine",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p12-chest-book",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A book holds ____ a keeper can read.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "pages",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "rocks",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "chapter",
+          "glow",
+          "book"
+        ],
+        "task": "sentence-fit"
+      }
+    },
+    {
+      "id": "challenge-2-p12-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-2-p12-meaning-check",
+      "orderOnPath": 61,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "2.RI.1",
+        "2.RI.2",
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-ri-1",
+        "skill-2-ri-2",
+        "skill-2-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p12-page-read"
+        ],
+        "opensNodes": [
+          "challenge-2-p12-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g2-p12-meaning-1",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Lighting Blend Bay",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Wet Rocks",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Fog on the Path",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-p12-meaning-2",
+          "solCodes": [
+            "2.RI.1",
+            "2.RI.2"
+          ],
+          "skillIds": [
+            "skill-2-ri-1",
+            "skill-2-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "How do keepers treat each page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "They read each page with care.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They skip each page.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "They hide each page.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-2-p12-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-2-p12-glow-read",
+      "orderOnPath": 62,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "2.DSR"
+      ],
+      "skillIds": [
+        "skill-2-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p12-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-2-cluster-3-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": null,
+      "cluster": 3,
+      "mapNodeId": "node-2-cluster-3-review-gate",
+      "orderOnPath": 63,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.RL.1",
+        "2.RI.1",
+        "2.RV.1",
+        "2.FFR.3"
+      ],
+      "skillIds": [
+        "skill-2-rl-1",
+        "skill-2-ri-1",
+        "skill-2-rv-1",
+        "skill-2-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-meaning-check",
+          "challenge-2-p10-meaning-check",
+          "challenge-2-p11-meaning-check",
+          "challenge-2-p12-meaning-check"
+        ],
+        "retryChallengeId": "challenge-2-p11-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g2-gate-3-1",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Which word means to shine with a soft light?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "glow",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "slip",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-gate-3-2",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "skillIds": [
+            "skill-2-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "What do keepers read with care?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "each page",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "each rock",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g2-gate-3-3",
+          "solCodes": [
+            "2.RL.1"
+          ],
+          "skillIds": [
+            "skill-2-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is bright again on the new page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Blend Bay",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "the Hush fog",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-2-p9-wet-rocks",
+          "story-2-p10-why-keepers-read-maps",
+          "story-2-p11-dim-bay-lantern",
+          "story-2-p12-lighting-blend-bay"
+        ],
+        "newPageText": "Pip and the fox light the bay lantern. The map page glows. Blend Bay is bright again.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    }
+  ]
+}

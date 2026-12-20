@@ -110,6 +110,35 @@ function clusterMeaningChecks(pack: ContentPack, challenge: ChallengeRecord): st
     .filter((id): id is string => typeof id === 'string')
 }
 
+function previousClusterReviewGate(pack: ContentPack, challenge: ChallengeRecord): string[] {
+  if (!challenge.pageNumber || challenge.pageNumber <= 1 || challenge.island === 'home-harbor') {
+    return []
+  }
+
+  const pageNodes = islandChallenges(pack, challenge.island).filter(
+    (node) => node.pageNumber === challenge.pageNumber,
+  )
+  if (pageNodes[0]?.id !== challenge.id) {
+    return []
+  }
+
+  const previousStory = pack.stories.find(
+    (story) =>
+      story.island === challenge.island && story.pageNumber === challenge.pageNumber! - 1,
+  )
+  const currentStory = pack.stories.find(
+    (story) => story.island === challenge.island && story.pageNumber === challenge.pageNumber,
+  )
+  if (!previousStory?.cluster || !currentStory?.cluster || previousStory.cluster === currentStory.cluster) {
+    return []
+  }
+
+  const gate = islandChallenges(pack, challenge.island).find(
+    (node) => node.challengeType === 'review-gate' && node.cluster === previousStory.cluster,
+  )
+  return gate ? [gate.id] : []
+}
+
 function previousPageMeaningChecks(pack: ContentPack, challenge: ChallengeRecord): string[] {
   if (!challenge.pageNumber || challenge.pageNumber <= 1 || challenge.island === 'home-harbor') {
     return []
@@ -153,6 +182,7 @@ export function prerequisitesFor(pack: ContentPack, challenge: ChallengeRecord):
   }
 
   extra.push(...previousPageMeaningChecks(pack, challenge))
+  extra.push(...previousClusterReviewGate(pack, challenge))
 
   return unique([...challenge.unlock.opensAfter, ...extra])
 }

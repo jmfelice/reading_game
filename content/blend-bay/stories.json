@@ -1,0 +1,2390 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "story-2-p1-map-in-sand",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "The fox finds a washed-up map in the sand, and the child must read it to cross the bay.",
+      "title": "The Map in the Sand",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The fox finds a map in the sand. Pip can see a path on the map. The path can help the fox cross the bay.",
+        "sentences": [
+          "The fox finds a map in the sand.",
+          "Pip can see a path on the map.",
+          "The path can help the fox cross the bay."
+        ],
+        "tappableWords": [
+          {
+            "word": "map",
+            "kidMeaning": "A map is a drawing that shows a place.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "path",
+            "kidMeaning": "A path is a way to walk from one place to another.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "map",
+          "kidMeaning": "A map is a drawing that shows a place.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "sand",
+          "kidMeaning": "Sand is the tiny grains on a beach.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "path",
+          "kidMeaning": "A path is a way to walk from one place to another.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "finds",
+          "kidMeaning": "Finds means to see something and pick it up or notice it.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "the",
+          "fox",
+          "finds",
+          "a",
+          "map",
+          "in",
+          "sand",
+          "pip",
+          "can",
+          "see",
+          "path",
+          "on",
+          "help",
+          "cross",
+          "bay",
+          "blend",
+          "and",
+          "read",
+          "word",
+          "send",
+          "said",
+          "with",
+          "ending",
+          "pith",
+          "pack",
+          "what",
+          "does",
+          "find",
+          "shell",
+          "lantern",
+          "is",
+          "drawing",
+          "that",
+          "shows",
+          "place",
+          "snack",
+          "tiny",
+          "grains",
+          "beach",
+          "cloud",
+          "way",
+          "to",
+          "from",
+          "one",
+          "another",
+          "walk",
+          "sleep",
+          "means",
+          "something",
+          "notice",
+          "hide",
+          "where",
+          "forest",
+          "cave",
+          "reads",
+          "by",
+          "wet",
+          "oil",
+          "hut"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RL.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-rl-1"
+      ]
+    },
+    {
+      "id": "story-2-p2-how-a-map-helps",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 2,
+      "cluster": 1,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "An informational page uses a heading to tell how a map can show a path.",
+      "title": "How a Map Helps",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Map Shows a Path",
+        "text": "A Map Shows a Path A map is a drawing of a place. The lines on a map can show a path. A keeper can read the map and find the bay.",
+        "sentences": [
+          "A Map Shows a Path",
+          "A map is a drawing of a place.",
+          "The lines on a map can show a path.",
+          "A keeper can read the map and find the bay."
+        ],
+        "tappableWords": [
+          {
+            "word": "drawing",
+            "kidMeaning": "A drawing is a picture made with lines.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "keeper",
+            "kidMeaning": "A keeper is a person who cares for a lantern.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "drawing",
+          "kidMeaning": "A drawing is a picture made with lines.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "lines",
+          "kidMeaning": "Lines are long marks on a page or map.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "keeper",
+          "kidMeaning": "A keeper is a person who cares for a lantern.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "a",
+          "map",
+          "shows",
+          "path",
+          "is",
+          "drawing",
+          "of",
+          "place",
+          "the",
+          "lines",
+          "on",
+          "can",
+          "show",
+          "keeper",
+          "read",
+          "and",
+          "find",
+          "bay",
+          "word",
+          "with",
+          "ending",
+          "drum",
+          "drink",
+          "long-vowel",
+          "lanes",
+          "lids",
+          "what",
+          "snack",
+          "nap",
+          "made",
+          "picture",
+          "lunch",
+          "cake",
+          "cares",
+          "for",
+          "lantern",
+          "pillow",
+          "heading",
+          "this",
+          "page",
+          "fox",
+          "naps",
+          "wet",
+          "rock",
+          "do",
+          "it",
+          "hide",
+          "in",
+          "cave",
+          "eat",
+          "pip",
+          "reads",
+          "by",
+          "see",
+          "oil",
+          "hut"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RI.1",
+        "2.RI.2"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-ri-1",
+        "skill-2-ri-2"
+      ]
+    },
+    {
+      "id": "story-2-p3-fog-on-the-path",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 3,
+      "cluster": 1,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "Fog hides the next mark, so Pip and the fox must read the map.",
+      "title": "Fog on the Path",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "Pip and the fox walk on the path. Fog sits on the sand. The fox cannot see the next mark. Pip said, Read the map.",
+        "sentences": [
+          "Pip and the fox walk on the path.",
+          "Fog sits on the sand.",
+          "The fox cannot see the next mark.",
+          "Pip said, Read the map."
+        ],
+        "tappableWords": [
+          {
+            "word": "fog",
+            "kidMeaning": "Fog is a thick cloud that sits near the ground.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "mark",
+            "kidMeaning": "A mark is a sign that shows a spot.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "fog",
+          "kidMeaning": "Fog is a thick cloud that sits near the ground.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "mark",
+          "kidMeaning": "A mark is a sign that shows a spot.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "cannot",
+          "kidMeaning": "Cannot means not able to.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "pip",
+          "and",
+          "the",
+          "fox",
+          "walk",
+          "on",
+          "path",
+          "fog",
+          "sits",
+          "sand",
+          "cannot",
+          "see",
+          "next",
+          "mark",
+          "said",
+          "read",
+          "map",
+          "short",
+          "word",
+          "fig",
+          "fan",
+          "r-controlled",
+          "make",
+          "milk",
+          "what",
+          "a",
+          "cake",
+          "bed",
+          "can",
+          "hide",
+          "song",
+          "is",
+          "sign",
+          "snack",
+          "means",
+          "able",
+          "to",
+          "not",
+          "very",
+          "problem",
+          "this",
+          "page",
+          "finds",
+          "naps",
+          "does",
+          "tell",
+          "do",
+          "skip",
+          "reads",
+          "by",
+          "bay",
+          "wet",
+          "oil",
+          "hut"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RL.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-rl-1"
+      ]
+    },
+    {
+      "id": "story-2-p4-bay-lanterns",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 4,
+      "cluster": 1,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "A short informational page tells how Blend Bay lanterns stay lit.",
+      "title": "Bay Lanterns",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Lanterns Need a Wick",
+        "text": "Lanterns Need a Wick Bay lanterns need a lit wick. Oil in the lamp can keep the wick lit. A map can show the path to the oil hut.",
+        "sentences": [
+          "Lanterns Need a Wick",
+          "Bay lanterns need a lit wick.",
+          "Oil in the lamp can keep the wick lit.",
+          "A map can show the path to the oil hut."
+        ],
+        "tappableWords": [
+          {
+            "word": "wick",
+            "kidMeaning": "A wick is the string that burns in a lantern.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "hut",
+            "kidMeaning": "A hut is a small house.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wick",
+          "kidMeaning": "A wick is the string that burns in a lantern.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "lanterns",
+          "kidMeaning": "Lanterns are lamps that hold a flame.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "oil",
+          "kidMeaning": "Oil is a liquid that can help a wick burn.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hut",
+          "kidMeaning": "A hut is a small house.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "lanterns",
+          "need",
+          "a",
+          "wick",
+          "bay",
+          "lit",
+          "oil",
+          "in",
+          "the",
+          "lamp",
+          "can",
+          "keep",
+          "map",
+          "show",
+          "path",
+          "to",
+          "hut",
+          "read",
+          "word",
+          "with",
+          "ck",
+          "week",
+          "wake",
+          "vowel-team",
+          "owl",
+          "ill",
+          "what",
+          "do",
+          "wet",
+          "rock",
+          "nap",
+          "is",
+          "string",
+          "that",
+          "lantern",
+          "burns",
+          "sleeps",
+          "help",
+          "burn",
+          "hide",
+          "small",
+          "house",
+          "cloud",
+          "are",
+          "lamps",
+          "hold",
+          "flame",
+          "snack",
+          "heading",
+          "of",
+          "this",
+          "page",
+          "fox",
+          "finds",
+          "sand",
+          "foggy",
+          "where",
+          "lunch",
+          "bed",
+          "pip",
+          "reads",
+          "by",
+          "see"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RI.1",
+        "2.RI.2"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-ri-1",
+        "skill-2-ri-2"
+      ]
+    },
+    {
+      "id": "story-2-p5-hush-hides-a-mark",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 5,
+      "cluster": 2,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "The Hush hides a path mark, and the fox must read the map again.",
+      "title": "The Hush Hides a Mark",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The Hush fog hides a mark. The fox stops on the wet sand. Pip said, We must read the map again.",
+        "sentences": [
+          "The Hush fog hides a mark.",
+          "The fox stops on the wet sand.",
+          "Pip said, We must read the map again."
+        ],
+        "tappableWords": [
+          {
+            "word": "hides",
+            "kidMeaning": "Hides means keeps something from being seen.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "again",
+            "kidMeaning": "Again means one more time.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "hides",
+          "kidMeaning": "Hides means keeps something from being seen.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "wet",
+          "kidMeaning": "Wet means covered with water.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "again",
+          "kidMeaning": "Again means one more time.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "the",
+          "hush",
+          "fog",
+          "hides",
+          "a",
+          "mark",
+          "fox",
+          "stops",
+          "on",
+          "wet",
+          "sand",
+          "pip",
+          "said",
+          "we",
+          "must",
+          "read",
+          "map",
+          "again",
+          "silent-e",
+          "word",
+          "with",
+          "ending",
+          "hads",
+          "hits",
+          "vowel-team",
+          "agent",
+          "apron",
+          "what",
+          "cake",
+          "bed",
+          "means",
+          "keeps",
+          "something",
+          "from",
+          "being",
+          "seen",
+          "eaten",
+          "is",
+          "covered",
+          "water",
+          "dust",
+          "one",
+          "more",
+          "time",
+          "why",
+          "and",
+          "they",
+          "want",
+          "snack",
+          "toy",
+          "finds",
+          "oil",
+          "hut",
+          "fills",
+          "lamp",
+          "path",
+          "lantern",
+          "can",
+          "glow"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RL.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-rl-1"
+      ]
+    },
+    {
+      "id": "story-2-p6-map-marks",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 6,
+      "cluster": 2,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "An informational page explains the marks a keeper reads on a map.",
+      "title": "Map Marks",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Map Marks",
+        "text": "Map Marks A map mark is a small sign. A blue mark can mean water. A gold mark can mean a lantern. The keeper reads the marks.",
+        "sentences": [
+          "Map Marks",
+          "A map mark is a small sign.",
+          "A blue mark can mean water.",
+          "A gold mark can mean a lantern.",
+          "The keeper reads the marks."
+        ],
+        "tappableWords": [
+          {
+            "word": "sign",
+            "kidMeaning": "A sign is a mark that tells something.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "gold",
+            "kidMeaning": "Gold is a yellow metal color.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "sign",
+          "kidMeaning": "A sign is a mark that tells something.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "blue",
+          "kidMeaning": "Blue is the color of deep water.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "gold",
+          "kidMeaning": "Gold is a yellow metal color.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "map",
+          "marks",
+          "a",
+          "mark",
+          "is",
+          "small",
+          "sign",
+          "blue",
+          "can",
+          "mean",
+          "water",
+          "gold",
+          "lantern",
+          "the",
+          "keeper",
+          "reads",
+          "read",
+          "vowel-team",
+          "word",
+          "sang",
+          "sung",
+          "with",
+          "ending",
+          "blend",
+          "golf",
+          "gulf",
+          "what",
+          "nap",
+          "cake",
+          "that",
+          "something",
+          "tells",
+          "hides",
+          "sand",
+          "pillow",
+          "heading",
+          "of",
+          "this",
+          "page",
+          "wet",
+          "rocks",
+          "fox",
+          "naps",
+          "who",
+          "gull",
+          "crab",
+          "finds",
+          "oil",
+          "hut",
+          "pip",
+          "fills",
+          "lamp",
+          "path",
+          "glow",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RI.1",
+        "2.RI.2"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-ri-1",
+        "skill-2-ri-2"
+      ]
+    },
+    {
+      "id": "story-2-p7-dim-path-lantern",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 7,
+      "cluster": 2,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "A path lantern is dim, so the fox needs oil from the hut the map shows.",
+      "title": "The Dim Path Lantern",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The path lantern is dim. The wick is not lit. The fox needs oil from the hut. Pip said, The map shows the hut.",
+        "sentences": [
+          "The path lantern is dim.",
+          "The wick is not lit.",
+          "The fox needs oil from the hut.",
+          "Pip said, The map shows the hut."
+        ],
+        "tappableWords": [
+          {
+            "word": "dim",
+            "kidMeaning": "Dim means not bright.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "needs",
+            "kidMeaning": "Needs means must have.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "dim",
+          "kidMeaning": "Dim means not bright.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "needs",
+          "kidMeaning": "Needs means must have.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "shows",
+          "kidMeaning": "Shows means lets someone see.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "the",
+          "path",
+          "lantern",
+          "is",
+          "dim",
+          "wick",
+          "not",
+          "lit",
+          "fox",
+          "needs",
+          "oil",
+          "from",
+          "hut",
+          "pip",
+          "said",
+          "map",
+          "shows",
+          "read",
+          "short",
+          "word",
+          "dam",
+          "dome",
+          "long-vowel",
+          "with",
+          "ending",
+          "nets",
+          "nests",
+          "what",
+          "does",
+          "need",
+          "a",
+          "nap",
+          "cake",
+          "means",
+          "bright",
+          "wet",
+          "must",
+          "have",
+          "hide",
+          "lets",
+          "someone",
+          "see",
+          "sleep",
+          "problem",
+          "finds",
+          "naps",
+          "in",
+          "how",
+          "can",
+          "they",
+          "find",
+          "guess",
+          "and",
+          "run",
+          "fills",
+          "lamp",
+          "glow",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RL.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-rl-1"
+      ]
+    },
+    {
+      "id": "story-2-p8-the-oil-hut",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 8,
+      "cluster": 2,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "An informational page tells what a keeper does at the oil hut.",
+      "title": "The Oil Hut",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "The Oil Hut",
+        "text": "The Oil Hut The oil hut sits by the bay. A keeper fills a lamp with oil. Oil helps the wick burn. The map marks the hut.",
+        "sentences": [
+          "The Oil Hut",
+          "The oil hut sits by the bay.",
+          "A keeper fills a lamp with oil.",
+          "Oil helps the wick burn.",
+          "The map marks the hut."
+        ],
+        "tappableWords": [
+          {
+            "word": "fills",
+            "kidMeaning": "Fills means puts enough in to make full.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "burn",
+            "kidMeaning": "Burn means to be on fire and give light or heat.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "fills",
+          "kidMeaning": "Fills means puts enough in to make full.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "lamp",
+          "kidMeaning": "A lamp is a light a keeper can carry or set down.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "burn",
+          "kidMeaning": "Burn means to be on fire and give light or heat.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "the",
+          "oil",
+          "hut",
+          "sits",
+          "by",
+          "bay",
+          "a",
+          "keeper",
+          "fills",
+          "lamp",
+          "with",
+          "helps",
+          "wick",
+          "burn",
+          "map",
+          "marks",
+          "read",
+          "word",
+          "ending",
+          "falls",
+          "foals",
+          "r-controlled",
+          "barn",
+          "born",
+          "where",
+          "does",
+          "sit",
+          "in",
+          "cave",
+          "on",
+          "cloud",
+          "sand",
+          "is",
+          "light",
+          "rock",
+          "sleep",
+          "what",
+          "heading",
+          "of",
+          "this",
+          "page",
+          "fog",
+          "path",
+          "gold",
+          "nap",
+          "fox",
+          "finds",
+          "pip",
+          "lantern",
+          "can",
+          "glow",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RI.1",
+        "2.RI.2"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-ri-1",
+        "skill-2-ri-2"
+      ]
+    },
+    {
+      "id": "story-2-p9-wet-rocks",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 9,
+      "cluster": 3,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "Wet rocks block the path, and Pip asks the fox to step with care.",
+      "title": "Wet Rocks",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "Wet rocks sit on the path. The fox slips on a rock. Pip said, Step with care. Then they cross the rocks.",
+        "sentences": [
+          "Wet rocks sit on the path.",
+          "The fox slips on a rock.",
+          "Pip said, Step with care.",
+          "Then they cross the rocks."
+        ],
+        "tappableWords": [
+          {
+            "word": "slips",
+            "kidMeaning": "Slips means slides by accident.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "care",
+            "kidMeaning": "Care means slow, safe attention.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "rocks",
+          "kidMeaning": "Rocks are hard stones.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "slips",
+          "kidMeaning": "Slips means slides by mistake.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "care",
+          "kidMeaning": "Care means slow, safe attention.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "wet",
+          "rocks",
+          "sit",
+          "on",
+          "the",
+          "path",
+          "fox",
+          "slips",
+          "a",
+          "rock",
+          "pip",
+          "said",
+          "step",
+          "with",
+          "care",
+          "then",
+          "they",
+          "cross",
+          "read",
+          "blend",
+          "ending",
+          "slaps",
+          "ships",
+          "silent-e",
+          "word",
+          "car",
+          "core",
+          "what",
+          "sits",
+          "cake",
+          "bed",
+          "are",
+          "hard",
+          "stones",
+          "clouds",
+          "means",
+          "slides",
+          "by",
+          "mistake",
+          "plan",
+          "in",
+          "way",
+          "safe",
+          "wild",
+          "happens",
+          "first",
+          "bay",
+          "lantern",
+          "is",
+          "lit",
+          "does",
+          "tell",
+          "to",
+          "do",
+          "hide",
+          "map",
+          "skip",
+          "and",
+          "light",
+          "page",
+          "glows",
+          "bright",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RL.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-rl-1"
+      ]
+    },
+    {
+      "id": "story-2-p10-why-keepers-read-maps",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 10,
+      "cluster": 3,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "An informational page tells why keepers read maps before they walk.",
+      "title": "Why Keepers Read Maps",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Why Keepers Read Maps",
+        "text": "Why Keepers Read Maps Keepers read maps to find a path. A map can show rocks, huts, and lanterns. Reading the map keeps the keeper safe.",
+        "sentences": [
+          "Why Keepers Read Maps",
+          "Keepers read maps to find a path.",
+          "A map can show rocks, huts, and lanterns.",
+          "Reading the map keeps the keeper safe."
+        ],
+        "tappableWords": [
+          {
+            "word": "reading",
+            "kidMeaning": "Reading means looking at words and getting their meaning.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "safe",
+            "kidMeaning": "Safe means not in danger.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "reading",
+          "kidMeaning": "Reading means looking at words and getting their meaning.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "safe",
+          "kidMeaning": "Safe means not in danger.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "rocks",
+          "kidMeaning": "Rocks are hard stones.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "why",
+          "keepers",
+          "read",
+          "maps",
+          "to",
+          "find",
+          "a",
+          "path",
+          "map",
+          "can",
+          "show",
+          "rocks",
+          "huts",
+          "and",
+          "lanterns",
+          "reading",
+          "the",
+          "keeps",
+          "keeper",
+          "safe",
+          "word",
+          "with",
+          "ending",
+          "riding",
+          "rading",
+          "silent-e",
+          "save",
+          "same",
+          "do",
+          "hide",
+          "nap",
+          "means",
+          "getting",
+          "its",
+          "meaning",
+          "snack",
+          "not",
+          "in",
+          "danger",
+          "dreams",
+          "what",
+          "is",
+          "heading",
+          "of",
+          "this",
+          "page",
+          "fox",
+          "slips",
+          "dim",
+          "wick",
+          "hiding",
+          "skipping",
+          "pip",
+          "light",
+          "bay",
+          "lantern",
+          "glows",
+          "blend",
+          "bright",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RI.1",
+        "2.RI.2"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-ri-1",
+        "skill-2-ri-2"
+      ]
+    },
+    {
+      "id": "story-2-p11-dim-bay-lantern",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 11,
+      "cluster": 3,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "The bay lantern is dim, so Pip and the fox must read the last map page.",
+      "title": "The Dim Bay Lantern",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The bay lantern is dim. The fox and Pip stand by the lamp. They must read the last map page. Then they can light the wick.",
+        "sentences": [
+          "The bay lantern is dim.",
+          "The fox and Pip stand by the lamp.",
+          "They must read the last map page.",
+          "Then they can light the wick."
+        ],
+        "tappableWords": [
+          {
+            "word": "stand",
+            "kidMeaning": "Stand means stay on your feet.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "last",
+            "kidMeaning": "Last means coming at the end.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "stand",
+          "kidMeaning": "Stand means stay on your feet.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "last",
+          "kidMeaning": "Last means coming at the end.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "light",
+          "kidMeaning": "Light means to make a lantern shine.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "the",
+          "bay",
+          "lantern",
+          "is",
+          "dim",
+          "fox",
+          "and",
+          "pip",
+          "stand",
+          "by",
+          "lamp",
+          "they",
+          "must",
+          "read",
+          "last",
+          "map",
+          "page",
+          "then",
+          "can",
+          "light",
+          "wick",
+          "blend",
+          "word",
+          "sand",
+          "send",
+          "vowel-team",
+          "late",
+          "lot",
+          "what",
+          "a",
+          "lunch",
+          "list",
+          "nap",
+          "note",
+          "means",
+          "stay",
+          "on",
+          "your",
+          "feet",
+          "bed",
+          "coming",
+          "at",
+          "end",
+          "start",
+          "make",
+          "it",
+          "shine",
+          "hide",
+          "problem",
+          "finds",
+          "cake",
+          "naps",
+          "do",
+          "after",
+          "skip",
+          "glows",
+          "bright",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RL.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-rl-1"
+      ]
+    },
+    {
+      "id": "story-2-p12-lighting-blend-bay",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 12,
+      "cluster": 3,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "The last informational page tells how a lit lantern and a read page restore Blend Bay.",
+      "title": "Lighting Blend Bay",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Lighting Blend Bay",
+        "text": "Lighting Blend Bay A lit bay lantern sends light over the water. Keepers read each page with care. Then the chapter page can glow in the book.",
+        "sentences": [
+          "Lighting Blend Bay",
+          "A lit bay lantern sends light over the water.",
+          "Keepers read each page with care.",
+          "Then the chapter page can glow in the book."
+        ],
+        "tappableWords": [
+          {
+            "word": "chapter",
+            "kidMeaning": "A chapter is one part of a book.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          },
+          {
+            "word": "glow",
+            "kidMeaning": "Glow means to shine with a soft light.",
+            "solCodes": [
+              "2.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "chapter",
+          "kidMeaning": "A chapter is one part of a book.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "glow",
+          "kidMeaning": "Glow means to shine with a soft light.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "book",
+          "kidMeaning": "A book holds pages that a keeper can read.",
+          "solCodes": [
+            "2.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "open-syllables",
+          "blends",
+          "digraphs",
+          "trigraphs",
+          "vowel-teams",
+          "r-controlled",
+          "syllable-types",
+          "common-affixes"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they",
+          "been",
+          "who"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "finds",
+          "in",
+          "on",
+          "and",
+          "map",
+          "from",
+          "with",
+          "this",
+          "that",
+          "pip",
+          "is",
+          "can",
+          "by"
+        ],
+        "allowedWords": [
+          "lighting",
+          "blend",
+          "bay",
+          "a",
+          "lit",
+          "lantern",
+          "sends",
+          "light",
+          "over",
+          "the",
+          "water",
+          "keepers",
+          "read",
+          "each",
+          "page",
+          "with",
+          "care",
+          "then",
+          "chapter",
+          "can",
+          "glow",
+          "in",
+          "book",
+          "two-part",
+          "word",
+          "charter",
+          "chipper",
+          "vowel-team",
+          "glue",
+          "glad",
+          "what",
+          "wet",
+          "rock",
+          "nap",
+          "is",
+          "one",
+          "part",
+          "of",
+          "means",
+          "to",
+          "soft",
+          "shine",
+          "hide",
+          "holds",
+          "keeper",
+          "pages",
+          "rocks",
+          "heading",
+          "this",
+          "fog",
+          "on",
+          "path",
+          "how",
+          "do",
+          "treat",
+          "they",
+          "skip",
+          "pip",
+          "and",
+          "fox",
+          "map",
+          "glows",
+          "bright",
+          "again"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.DSR",
+        "2.RV.1",
+        "2.RI.1",
+        "2.RI.2"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-dsr",
+        "skill-2-rv-1",
+        "skill-2-ri-1",
+        "skill-2-ri-2"
+      ]
+    }
+  ]
+}

@@ -45,7 +45,22 @@
         "common-affixes"
       ],
       "irregularWords": ["the", "a", "I", "to", "of", "said", "was", "are", "you", "they", "been", "who"],
-      "highFrequencyWords": ["see", "finds", "in", "on", "and", "map", "from", "with", "this", "that"]
+      "highFrequencyWords": [
+        "see",
+        "finds",
+        "in",
+        "on",
+        "and",
+        "map",
+        "from",
+        "with",
+        "this",
+        "that",
+        "pip",
+        "is",
+        "can",
+        "by"
+      ]
     }
   }
 }

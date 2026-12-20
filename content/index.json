@@ -93,6 +93,8 @@
     "skills": "skills.json",
     "exampleStories": "examples/stories.json",
     "exampleChallenges": "examples/challenges.json",
+    "blendBayStories": "blend-bay/stories.json",
+    "blendBayChallenges": "blend-bay/challenges.json",
     "phonicsScope": "phonics-scope.json"
   }
 }

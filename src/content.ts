@@ -72,6 +72,7 @@ export type StoryRecord = {
   pageBeat: string
   title: string
   textType: 'literary' | 'informational'
+  heading: string
   passageText: string
   pairedText: string
   sentences: string[]
@@ -299,6 +300,7 @@ function parseStory(value: unknown): StoryRecord | null {
     pageBeat: asString(value.pageBeat),
     title: asString(value.title, value.id),
     textType: value.textType === 'informational' ? 'informational' : 'literary',
+    heading: passage ? asString(passage.heading) : '',
     passageText: passage ? asString(passage.text) : '',
     pairedText: passage ? asString(passage.pairedText) : '',
     sentences: passage ? asStringArray(passage.sentences) : [],
@@ -464,8 +466,12 @@ function parseChallenge(value: unknown): ChallengeRecord | null {
 
 export function packFromLoadedFiles(files: LoadedContentFile[]): ContentPack {
   const index = fileBySuffix(files, 'content/index.json')
-  const storiesFile = fileBySuffix(files, 'content/examples/stories.json')
-  const challengesFile = fileBySuffix(files, 'content/examples/challenges.json')
+  const storyFiles = files.filter(
+    (file) => file.path.endsWith('stories.json') && !file.path.includes('/schema/'),
+  )
+  const challengeFiles = files.filter(
+    (file) => file.path.endsWith('challenges.json') && !file.path.includes('/schema/'),
+  )
 
   const islands = isRecord(index)
     ? collectionRecords(index.islands).map(parseIsland).filter((item): item is IslandRecord => item !== null)
@@ -485,10 +491,12 @@ export function packFromLoadedFiles(files: LoadedContentFile[]): ContentPack {
   return {
     islands,
     storyBeats,
-    stories: collectionRecords(storiesFile)
+    stories: storyFiles
+      .flatMap((file) => collectionRecords(file.data))
       .map(parseStory)
       .filter((item): item is StoryRecord => item !== null),
-    challenges: collectionRecords(challengesFile)
+    challenges: challengeFiles
+      .flatMap((file) => collectionRecords(file.data))
       .map(parseChallenge)
       .filter((item): item is ChallengeRecord => item !== null)
       .sort((left, right) => left.orderOnPath - right.orderOnPath || left.id.localeCompare(right.id)),

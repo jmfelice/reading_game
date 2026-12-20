@@ -358,6 +358,23 @@ h1 {
   margin-bottom: 1.25rem;
 }
 
+.passage-heading {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.path-group {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.path-group h2 {
+  margin: 0.4rem 0 0;
+  color: #fff8ea;
+  font-size: 1.15rem;
+}
+
 .passage-text {
   font-size: 1.35rem;
   line-height: 1.7;

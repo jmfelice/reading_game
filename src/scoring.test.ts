@@ -21,6 +21,8 @@ function loadPack(): ContentPack {
     'content/index.json',
     'content/examples/stories.json',
     'content/examples/challenges.json',
+    'content/blend-bay/stories.json',
+    'content/blend-bay/challenges.json',
   ].map((path) => ({
     path: `../${path}`,
     data: JSON.parse(readFileSync(join(root, path), 'utf8')) as unknown,

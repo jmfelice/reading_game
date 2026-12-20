@@ -1,6 +1,6 @@
 # Lantern Isles
 
-A browser reading game for Virginia children in kindergarten through grade 5. This repository currently contains local profiles, the Keeper's Book opening, the world map, the map-to-challenge-to-map session loop, and the six challenge types plus Library Page.
+A browser reading game for Virginia children in kindergarten through grade 5. This repository currently contains local profiles, the Keeper's Book opening, the world map, the map-to-challenge-to-map session loop, the six challenge types plus Library Page, and one complete grade 2 Blend Bay chapter.
 
 ## Run locally
 
@@ -8,7 +8,7 @@ A browser reading game for Virginia children in kindergarten through grade 5. Th
 2. In this repository, run `npm install`.
 3. Run `npm run dev` and open the address the command prints, usually `http://localhost:5173`.
 4. For a production check, run `npm run build` and then `npm run preview`.
-5. Run `npm test` to check unlock rules and challenge scoring, and `node content/check-content.mjs` to check the content pack.
+5. Run `npm test` to check unlock rules and challenge scoring, and `npm run check:content` to check the content pack.
 
 Local play does not need GitHub. GitHub Pages publishing comes later, after local play works.
 
@@ -32,7 +32,7 @@ Each node asks one reading job:
 - **Review Gate** reads a new short page and answers mixed questions. A miss keeps the gate closed.
 - **Library Page** is optional free reading after one required page is restored that day.
 
-Full grade page sets, the parent view, and GitHub Pages come later.
+A grade 2 child can play the full Blend Bay chapter: 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Kindergarten, grade 1, and grades 3-5 still use the earlier sample pages. The parent view and GitHub Pages come later.
 
 ## Content
 
