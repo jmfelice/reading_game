@@ -5,7 +5,7 @@ import { useEffect } from 'react'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
 import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { RewardShelf } from './RewardShelf.tsx'
-import { speakText } from './speech.ts'
+import { speakText, stopSpeaking } from './speech.ts'
 
 type WorldMapProps = {
   pack: ContentPack
@@ -36,6 +36,7 @@ export function WorldMap({
     if (early) {
       speakText(spokenPip)
     }
+    return () => stopSpeaking()
   }, [early, spokenPip])
 
   return (

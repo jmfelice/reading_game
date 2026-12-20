@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { glowingWords, kidMeaningForWord, type StoryRecord } from '../content.ts'
 import { tokenizePassage } from '../scoring.ts'
-import { speakPassage, speakText, stopSpeaking } from '../speech.ts'
+import { clearCaption, speakPassage, speakText, stopSpeaking } from '../speech.ts'
 
 type PassageViewProps = {
   story?: StoryRecord
@@ -62,7 +62,10 @@ export function PassageView({
     if (autoListen) {
       startListenAlong()
     }
-    return () => stopSpeaking()
+    return () => {
+      stopSpeaking()
+      clearCaption()
+    }
     // Start listen-along once when this page opens for a pre-reader.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [autoListen, spokenText])

@@ -51,8 +51,8 @@ export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
       <p className="eyebrow">Grown-up setup</p>
       <h1 id="create-heading">Add a child</h1>
       <p className="lede">
-        Use a nickname, a picture, and a grade. No email, account, or real full
-        name is needed.
+        Use a nickname, a picture, and a grade. No email, child account, ads,
+        or real full name is needed.
       </p>
 
       <form className="create-form" onSubmit={handleSubmit}>

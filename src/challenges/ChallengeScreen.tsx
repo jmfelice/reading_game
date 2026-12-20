@@ -32,6 +32,23 @@ function earlyReader(grade: Grade): boolean {
   return grade === 'K' || grade === '1'
 }
 
+function pageAutoListens(
+  challenge: ChallengeRecord,
+  grade: Grade,
+  story?: StoryRecord,
+): boolean {
+  const listens =
+    challenge.challengeType === 'page-read' ||
+    challenge.challengeType === 'glow-read' ||
+    challenge.challengeType === 'review-gate' ||
+    challenge.challengeType === 'library-page'
+  if (!listens) {
+    return false
+  }
+
+  return grade === 'K' || story?.readAloud === 'required'
+}
+
 function SpokenQuestion({
   question,
   grade,
@@ -99,11 +116,11 @@ export function ChallengeScreen({
   const story = challenge ? storyById(pack, challenge.storyId) : undefined
 
   useEffect(() => {
-    if (challenge && earlyReader(child.grade)) {
+    if (challenge && earlyReader(child.grade) && !pageAutoListens(challenge, child.grade, story)) {
       speakText(challenge.spokenPrompt ?? challenge.prompt)
     }
     return () => stopSpeaking()
-  }, [challenge, child.grade])
+  }, [challenge, child.grade, story])
 
   if (!challenge) {
     return (

@@ -18,7 +18,11 @@ A grown-up can add each child with a nickname, an avatar, and a grade. Several c
 
 Each child's save stays in the browser: nickname, avatar, grade, map position, unlocked challenges, restored pages, lanterns, stars, story creatures, comprehension, vocabulary, and the latest Glow Read words correct per minute.
 
-A grown-up can open **Family reading** from the child picker or the world map. The parent gate asks for a number written as a word, such as typing `7` for `seven`. The family view shows each child's comprehension, reading speed, vocabulary, and Virginia skills practiced this week, in plain language. Those notes are practice in the game. They are not an official SOL score. Export and delete can wait for a later safety pass.
+A grown-up can open **Family reading** from the child picker or the world map. The parent gate asks for a number written as a word, such as typing `7` for `seven`. The family view shows each child's comprehension, reading speed, vocabulary, and Virginia skills practiced this week, in plain language. Those notes are practice in the game. They are not an official SOL score.
+
+After the parent gate, a grown-up can export one child's progress as a file and delete that child's save. Deleting one child leaves the other children on the device.
+
+Lantern Isles has no ads and no child accounts. A child uses a nickname, a picture, and a grade. Mute and captions sit at the top of the game. Read-aloud still works for kindergarten listen-along, and captions can show the spoken words when sound is muted.
 
 ## Map and session loop
 
@@ -36,7 +40,7 @@ Each node asks one reading job:
 
 A kindergarten child can play Letter Lagoon with spoken prompts, listen-along pages, and picture answers. A grade 1 child can play Sound Shore with a speaker on every page, decodable sentences, and picture answers. A grade 2 child can play Blend Bay. A grade 3 child can play Story Grove, a grade 4 child can play Evidence Ridge, and a grade 5 child can play Theme Peak. Each chapter has 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Grades 3-5 use longer texts, vocabulary in context, summaries, theme, and evidence questions. After an island lantern is lit, the world map no longer says that island is waiting.
 
-Finished reading earns rewards that stay tied to that work: a star for a completed challenge, a Keeper's Book page after a passed Meaning Check, a story creature after a passed Review Gate or a Library Page, and an island lantern after the chapter's last Review Gate. Stars and creatures do not skip a locked lantern. GitHub Pages comes later.
+Finished reading earns rewards that stay tied to that work: a star for a completed challenge, a Keeper's Book page after a passed Meaning Check, a story creature after a passed Review Gate or a Library Page, and an island lantern after the chapter's last Review Gate. Stars and creatures do not skip a locked lantern. Buttons and glowing words use large tap targets. GitHub Pages comes later.
 
 ## Content
 

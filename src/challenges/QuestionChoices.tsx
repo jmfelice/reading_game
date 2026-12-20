@@ -75,7 +75,7 @@ export function QuestionChoices({
     <div className="question-block" data-testid="question-block">
       <h2>{prompt}</h2>
       {onSpeak ? (
-        <button className="secondary" type="button" onClick={onSpeak}>
+        <button className="secondary" type="button" data-testid="speak-question" onClick={onSpeak}>
           Hear the question
         </button>
       ) : null}
