@@ -28,7 +28,7 @@ Each node asks one reading job:
 - **Page Read** follows a Keeper's Book page, lets the child tap a glowing word, and asks one meaning check.
 - **Word Chest** uses 3 to 5 story words in a new sentence.
 - **Meaning Check** asks what the page said. Comprehension is the pass condition.
-- **Glow Read** rereads a page the child already understands and records words correct per minute. The child sees that speed beside comprehension. A timer stays quiet. Speed is not a race and does not unlock the next node. The latest reread saves on the selected child's profile.
+- **Glow Read** rereads a page the child already understands and records words correct per minute from the time spent reading. A rushed finish cannot invent a high rate. The child sees that speed beside comprehension. A timer stays quiet. Speed is not a race and does not unlock the next node. The latest reread saves on the selected child's profile.
 - **Review Gate** reads a new short page and answers mixed questions. A miss keeps the gate closed.
 - **Library Page** is optional free reading after one required page is restored that day.
 

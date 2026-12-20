@@ -14,12 +14,12 @@ import {
   glowReadBodyText,
   isCorrectChoice,
   minutesFromMs,
+  minimumRereadMs,
   missedWordCount,
   passageWordCount,
-  rereadAccuracy,
+  scoreGlowRead,
   scoreQuestions,
   scoreTrail,
-  wordsCorrectPerMinute,
   type AnswerMap,
   type ChallengePlayDetails,
 } from '../scoring.ts'
@@ -387,7 +387,18 @@ function GlowReadPlay({
   const displayPassage = glowReadBodyText(passage, story?.heading)
   const totalWords = passageWordCount(displayPassage)
   const [startedAt, setStartedAt] = useState<number | null>(null)
+  const [canFinish, setCanFinish] = useState(false)
   const [missed, setMissed] = useState<number[]>([])
+
+  useEffect(() => {
+    if (startedAt === null) {
+      return
+    }
+
+    const waitMs = Math.max(minimumRereadMs(totalWords) - (Date.now() - startedAt), 0)
+    const timer = window.setTimeout(() => setCanFinish(true), waitMs)
+    return () => window.clearTimeout(timer)
+  }, [startedAt, totalWords])
 
   return (
     <div data-testid="glow-read">
@@ -417,11 +428,14 @@ function GlowReadPlay({
           className="primary"
           type="button"
           data-testid="start-reread"
-          onClick={() => setStartedAt(Date.now())}
+          onClick={() => {
+            setCanFinish(false)
+            setStartedAt(Date.now())
+          }}
         >
           Start the reread
         </button>
-      ) : (
+      ) : canFinish ? (
         <button
           className="primary"
           type="button"
@@ -429,19 +443,24 @@ function GlowReadPlay({
           onClick={() => {
             const elapsedMs = Date.now() - startedAt
             const wordsCorrect = Math.max(totalWords - missedWordCount(displayPassage, missed), 0)
+            const scored = scoreGlowRead(wordsCorrect, totalWords, elapsedMs)
             onFinish({
-              minutesRead: minutesFromMs(elapsedMs),
+              minutesRead: minutesFromMs(scored.elapsedMs),
               skillIds: challenge.skillIds,
               glowRead: {
                 challengeId: challenge.id,
-                wordsCorrectPerMinute: wordsCorrectPerMinute(wordsCorrect, elapsedMs),
-                accuracy: rereadAccuracy(wordsCorrect, totalWords),
+                wordsCorrectPerMinute: scored.wordsCorrectPerMinute,
+                accuracy: scored.accuracy,
               },
             })
           }}
         >
           I finished the reread
         </button>
+      ) : (
+        <p className="status" data-testid="reread-in-progress" role="status">
+          Keep reading the page. The finish button appears when the reread has had time.
+        </p>
       )}
     </div>
   )

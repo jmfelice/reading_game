@@ -61,9 +61,37 @@ export function passageWordCount(text: string): number {
   return tokenizePassage(text).filter((token) => token.isWord).length
 }
 
+// Used only to keep a rushed tap from inventing a reading rate. It is not a race target.
+export const FASTEST_RECORDABLE_WCPM = 160
+
+export function minimumRereadMs(totalWords: number): number {
+  const words = Math.max(totalWords, 1)
+  return Math.ceil((words / FASTEST_RECORDABLE_WCPM) * 60000)
+}
+
+export function timedRereadMs(elapsedMs: number, totalWords: number): number {
+  return Math.max(Math.max(elapsedMs, 0), minimumRereadMs(totalWords))
+}
+
 export function wordsCorrectPerMinute(wordsCorrect: number, elapsedMs: number): number {
-  const minutes = Math.max(elapsedMs, 1000) / 60000
-  return Math.round((Math.max(wordsCorrect, 0) / minutes) * 10) / 10
+  if (elapsedMs <= 0) {
+    return 0
+  }
+
+  return Math.round((Math.max(wordsCorrect, 0) / (elapsedMs / 60000)) * 10) / 10
+}
+
+export function scoreGlowRead(
+  wordsCorrect: number,
+  totalWords: number,
+  elapsedMs: number,
+): { wordsCorrectPerMinute: number; accuracy: number; elapsedMs: number } {
+  const timedMs = timedRereadMs(elapsedMs, totalWords)
+  return {
+    wordsCorrectPerMinute: wordsCorrectPerMinute(wordsCorrect, timedMs),
+    accuracy: rereadAccuracy(wordsCorrect, totalWords),
+    elapsedMs: timedMs,
+  }
 }
 
 export function rereadAccuracy(wordsCorrect: number, totalWords: number): number {

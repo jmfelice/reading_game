@@ -11,10 +11,13 @@ import {
   formatWordsCorrectPerMinute,
   glowReadBodyText,
   missedWordCount,
+  minimumRereadMs,
   passageWordCount,
   rereadAccuracy,
+  scoreGlowRead,
   scoreQuestions,
   smootherRereadNote,
+  timedRereadMs,
   wordsCorrectPerMinute,
 } from './scoring.ts'
 import { applyChallengeOutcome } from './unlocks.ts'
@@ -73,6 +76,7 @@ test('Glow Read records words correct per minute without using speed as the pass
   assert.equal(passageWordCount('The fox finds a map in the sand.'), 8)
   assert.equal(rereadAccuracy(7, 8), 0.875)
   assert.equal(wordsCorrectPerMinute(8, 60000), 8)
+  assert.equal(wordsCorrectPerMinute(8, 0), 0)
 
   const pack = loadPack()
   let child = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
@@ -165,6 +169,25 @@ test('a saved child keeps the latest Glow Read beside comprehension after hydrat
   assert.equal(restored.readingSpeed.latestAccuracy, 0.92)
   assert.equal(formatPercent(restored.comprehension.recentAccuracy), '100%')
   assert.equal(formatWordsCorrectPerMinute(restored.readingSpeed.latestWordsCorrectPerMinute), '38.5 words correct per minute')
+})
+
+test('a rushed Glow Read cannot record an instant words-correct-per-minute rate', () => {
+  const passage =
+    'The fox finds a map in the sand. Pip can see a path on the map. The path can help the fox cross the bay.'
+  const totalWords = passageWordCount(passage)
+  assert.equal(totalWords, 25)
+
+  const rushed = scoreGlowRead(24, totalWords, 4300)
+  const honest = scoreGlowRead(24, totalWords, 20000)
+  const minMs = minimumRereadMs(totalWords)
+
+  assert.ok(minMs > 4300)
+  assert.equal(timedRereadMs(4300, totalWords), minMs)
+  assert.ok(rushed.wordsCorrectPerMinute <= 160)
+  assert.ok(rushed.wordsCorrectPerMinute < 200)
+  assert.equal(honest.wordsCorrectPerMinute, 72)
+  assert.equal(honest.elapsedMs, 20000)
+  assert.equal(honest.accuracy, 0.96)
 })
 
 test('Glow Read counts only tapped words and strips a heading before scoring', () => {
