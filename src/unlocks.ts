@@ -11,7 +11,14 @@ import {
   type ChildProgress,
   type ChildSave,
   type Grade,
+  type SkillStatus,
 } from './profile.ts'
+import {
+  mergeWordLists,
+  removeWords,
+  rollingAccuracy,
+  type ChallengePlayDetails,
+} from './scoring.ts'
 import { todayKey } from './story.ts'
 
 export type NodeStatus = 'locked' | 'open' | 'lit'
@@ -272,12 +279,140 @@ export type ChallengeApplyResult = {
   retryChallengeId: string | null
 }
 
+function withPracticingSkills(
+  skills: Record<string, SkillStatus>,
+  skillIds: string[],
+): Record<string, SkillStatus> {
+  const next = { ...skills }
+  for (const skillId of skillIds) {
+    if (next[skillId] !== 'secure') {
+      next[skillId] = 'practicing'
+    }
+  }
+  return next
+}
+
+function withRecordedDetails(
+  progress: ChildProgress,
+  challenge: ChallengeRecord,
+  details: ChallengePlayDetails | undefined,
+): ChildProgress {
+  if (!details) {
+    return progress
+  }
+
+  let next = { ...progress }
+
+  if (details.minutesRead && details.minutesRead > 0) {
+    next = {
+      ...next,
+      habit: {
+        ...next.habit,
+        minutesRead: Math.round((next.habit.minutesRead + details.minutesRead) * 100) / 100,
+      },
+    }
+  }
+
+  const skillIds = [
+    ...challenge.skillIds,
+    ...(details.skillIds ?? []),
+    ...(details.comprehension?.answers.flatMap((answer) => answer.skillIds) ?? []),
+  ]
+  if (skillIds.length > 0) {
+    next = {
+      ...next,
+      skills: withPracticingSkills(next.skills, skillIds),
+    }
+  }
+
+  if (details.comprehension) {
+    const score = details.comprehension
+    next = {
+      ...next,
+      comprehension: {
+        recentAccuracy: rollingAccuracy(next.comprehension.recentAccuracy, score.accuracy),
+        literalAccuracy:
+          score.literalTotal > 0
+            ? rollingAccuracy(
+                next.comprehension.literalAccuracy,
+                score.literalCorrect / score.literalTotal,
+              )
+            : next.comprehension.literalAccuracy,
+        inferentialAccuracy:
+          score.inferentialTotal > 0
+            ? rollingAccuracy(
+                next.comprehension.inferentialAccuracy,
+                score.inferentialCorrect / score.inferentialTotal,
+              )
+            : next.comprehension.inferentialAccuracy,
+      },
+    }
+  }
+
+  const met = details.wordsMet ?? []
+  const recognized = details.wordsRecognized ?? []
+  const shaky = details.wordsShaky ?? []
+  if (met.length > 0 || recognized.length > 0 || shaky.length > 0) {
+    next = {
+      ...next,
+      vocabulary: {
+        wordsMet: mergeWordLists(next.vocabulary.wordsMet, [...met, ...recognized, ...shaky]),
+        wordsRecognizedLater: removeWords(
+          mergeWordLists(next.vocabulary.wordsRecognizedLater, recognized),
+          shaky,
+        ),
+        wordsStillShaky: removeWords(
+          mergeWordLists(next.vocabulary.wordsStillShaky, shaky),
+          recognized,
+        ),
+      },
+    }
+  }
+
+  if (details.glowRead) {
+    const recordedAt = new Date().toISOString()
+    next = {
+      ...next,
+      readingSpeed: {
+        latestWordsCorrectPerMinute: details.glowRead.wordsCorrectPerMinute,
+        latestAccuracy: details.glowRead.accuracy,
+        recentGlowReads: [
+          ...next.readingSpeed.recentGlowReads,
+          {
+            challengeId: details.glowRead.challengeId,
+            wordsCorrectPerMinute: details.glowRead.wordsCorrectPerMinute,
+            accuracy: details.glowRead.accuracy,
+            recordedAt,
+          },
+        ].slice(-8),
+      },
+    }
+  }
+
+  if (details.creatureId) {
+    next = {
+      ...next,
+      habit: {
+        ...next.habit,
+        creaturesFound: mergeWordLists(next.habit.creaturesFound, [details.creatureId]),
+      },
+      rewards: {
+        ...next.rewards,
+        creatures: mergeWordLists(next.rewards.creatures, [details.creatureId]),
+      },
+    }
+  }
+
+  return next
+}
+
 export function applyChallengeOutcome(
   pack: ContentPack,
   child: ChildSave,
   challengeId: string,
   outcome: ChallengeOutcome,
   today = todayKey(),
+  details?: ChallengePlayDetails,
 ): ChallengeApplyResult {
   const challenge = challengeById(pack, challengeId)
   if (!challenge) {
@@ -310,6 +445,8 @@ export function applyChallengeOutcome(
       retryChallengeId: null,
     }
   }
+
+  progress = withRecordedDetails(progress, challenge, details)
 
   if (outcome === 'miss') {
     if (challenge.challengeType === 'review-gate') {

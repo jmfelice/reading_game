@@ -1,0 +1,142 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { test } from 'node:test'
+import { fileURLToPath } from 'node:url'
+import { packFromLoadedFiles, type ContentPack } from './content.ts'
+import { createChildSave } from './profile.ts'
+import {
+  allQuestionsCorrect,
+  passageWordCount,
+  rereadAccuracy,
+  scoreQuestions,
+  wordsCorrectPerMinute,
+} from './scoring.ts'
+import { applyChallengeOutcome } from './unlocks.ts'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+
+function loadPack(): ContentPack {
+  const files = [
+    'content/index.json',
+    'content/examples/stories.json',
+    'content/examples/challenges.json',
+  ].map((path) => ({
+    path: `../${path}`,
+    data: JSON.parse(readFileSync(join(root, path), 'utf8')) as unknown,
+  }))
+
+  return packFromLoadedFiles(files)
+}
+
+test('content records keep questions, trail items, and vocabulary for play', () => {
+  const pack = loadPack()
+  const pageRead = pack.challenges.find((challenge) => challenge.id === 'challenge-2-p1-page-read')
+  const trail = pack.challenges.find((challenge) => challenge.id === 'challenge-2-p1-sound-trail')
+  const story = pack.stories.find((item) => item.id === 'story-2-p1-map-in-sand')
+
+  assert.equal(pageRead?.questions[0]?.prompt, 'What does the fox find?')
+  assert.equal(trail?.payload.items[0]?.target, 'sand')
+  assert.equal(story?.tappableWords[0]?.word, 'map')
+  assert.ok(story?.vocabulary.some((item) => item.word === 'path'))
+})
+
+test('a wrong Meaning Check answer fails the comprehension pass', () => {
+  const pack = loadPack()
+  const challenge = pack.challenges.find((item) => item.id === 'challenge-2-p1-meaning-check')
+  assert.ok(challenge)
+  const missed = scoreQuestions(challenge.questions, { 'g2-p1-where-map': 'forest' })
+  const passed = scoreQuestions(challenge.questions, { 'g2-p1-where-map': 'beach' })
+
+  assert.equal(allQuestionsCorrect(missed), false)
+  assert.equal(allQuestionsCorrect(passed), true)
+})
+
+test('Glow Read records words correct per minute without using speed as the pass', () => {
+  assert.equal(passageWordCount('The fox finds a map in the sand.'), 8)
+  assert.equal(rereadAccuracy(7, 8), 0.875)
+  assert.equal(wordsCorrectPerMinute(8, 60000), 8)
+
+  const pack = loadPack()
+  let child = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
+  for (const id of [
+    'challenge-2-p1-sound-trail',
+    'challenge-2-p1-page-read',
+    'challenge-2-p1-meaning-check',
+  ]) {
+    child = applyChallengeOutcome(pack, child, id, 'complete', '2026-12-20').child
+  }
+
+  const finished = applyChallengeOutcome(
+    pack,
+    child,
+    'challenge-2-p1-glow-read',
+    'complete',
+    '2026-12-20',
+    {
+      glowRead: {
+        challengeId: 'challenge-2-p1-glow-read',
+        wordsCorrectPerMinute: 42,
+        accuracy: 0.9,
+      },
+      minutesRead: 1.2,
+    },
+  )
+
+  assert.equal(finished.passed, true)
+  assert.equal(finished.child.progress.readingSpeed.latestWordsCorrectPerMinute, 42)
+  assert.equal(finished.child.progress.readingSpeed.latestAccuracy, 0.9)
+  assert.ok(finished.child.progress.challengesCompleted.includes('challenge-2-p1-glow-read'))
+})
+
+test('Word Chest writes recognized and shaky words onto the child save', () => {
+  const pack = loadPack()
+  let child = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-sound-trail', 'complete', '2026-12-20').child
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-page-read', 'complete', '2026-12-20').child
+
+  const finished = applyChallengeOutcome(
+    pack,
+    child,
+    'challenge-2-p1-word-chest',
+    'complete',
+    '2026-12-20',
+    {
+      wordsMet: ['map', 'sand', 'path', 'finds'],
+      wordsRecognized: ['map', 'sand', 'path'],
+      wordsShaky: ['finds'],
+      skillIds: ['skill-2-rv-1'],
+    },
+  )
+
+  assert.ok(finished.child.progress.vocabulary.wordsMet.includes('map'))
+  assert.ok(finished.child.progress.vocabulary.wordsRecognizedLater.includes('path'))
+  assert.ok(finished.child.progress.vocabulary.wordsStillShaky.includes('finds'))
+  assert.equal(finished.child.progress.skills['skill-2-rv-1'], 'practicing')
+})
+
+test('Library Page records free reading and does not restore a required page', () => {
+  const pack = loadPack()
+  let child = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
+  for (const id of [
+    'challenge-2-p1-sound-trail',
+    'challenge-2-p1-page-read',
+    'challenge-2-p1-meaning-check',
+  ]) {
+    child = applyChallengeOutcome(pack, child, id, 'complete', '2026-12-20').child
+  }
+
+  const pagesBefore = [...child.progress.pagesRestored]
+  const finished = applyChallengeOutcome(
+    pack,
+    child,
+    'challenge-2-library-shell-path',
+    'complete',
+    '2026-12-20',
+    { minutesRead: 0.8, wordsMet: ['shell'] },
+  )
+
+  assert.equal(finished.child.progress.habit.libraryPagesRead, 1)
+  assert.deepEqual(finished.child.progress.pagesRestored, pagesBefore)
+  assert.ok(finished.child.progress.vocabulary.wordsMet.includes('shell'))
+})
