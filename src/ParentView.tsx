@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import type { ContentPack } from './content.ts'
+import { exportFilename, childProgressExport, SAFETY_NOTE } from './familyExport.ts'
 import { avatarById, type ChildSave } from './profile.ts'
 import {
   familyReports,
@@ -10,6 +12,7 @@ type ParentViewProps = {
   pack: ContentPack
   childrenSaves: ChildSave[]
   onClose: () => void
+  onDeleteChild: (childId: string) => Promise<void>
 }
 
 function PracticeMeter({
@@ -37,8 +40,25 @@ function PracticeMeter({
   )
 }
 
-export function ParentView({ pack, childrenSaves, onClose }: ParentViewProps) {
+function downloadChildProgress(child: ChildSave) {
+  const payload = childProgressExport(child)
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' })
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = exportFilename(child.nickname)
+  link.rel = 'noopener'
+  document.body.append(link)
+  link.click()
+  link.remove()
+  URL.revokeObjectURL(url)
+}
+
+export function ParentView({ pack, childrenSaves, onClose, onDeleteChild }: ParentViewProps) {
   const reports = familyReports(pack, childrenSaves)
+  const [pendingDeleteId, setPendingDeleteId] = useState<string | null>(null)
+  const [exportNote, setExportNote] = useState<string | null>(null)
+  const [deleteError, setDeleteError] = useState<string | null>(null)
 
   return (
     <section className="map-shell parent-view" aria-labelledby="parent-heading" data-testid="parent-view">
@@ -58,6 +78,19 @@ export function ParentView({ pack, childrenSaves, onClose }: ParentViewProps) {
       <p className="pip-line" data-testid="parent-disclaimer">
         {PRACTICE_DISCLAIMER}
       </p>
+      <p className="safety-note" data-testid="safety-note">
+        {SAFETY_NOTE}
+      </p>
+      {exportNote ? (
+        <p className="status" role="status" data-testid="export-note">
+          {exportNote}
+        </p>
+      ) : null}
+      {deleteError ? (
+        <p className="form-error" role="alert" data-testid="delete-error">
+          {deleteError}
+        </p>
+      ) : null}
 
       {reports.length === 0 ? (
         <p className="empty-note">Add a child to see family reading notes.</p>
@@ -66,6 +99,7 @@ export function ParentView({ pack, childrenSaves, onClose }: ParentViewProps) {
           {reports.map((report) => {
             const child = childrenSaves.find((item) => item.id === report.childId)
             const avatar = child ? avatarById(child.avatar) : null
+            const confirming = pendingDeleteId === report.childId
             return (
               <article
                 key={report.childId}
@@ -118,6 +152,73 @@ export function ParentView({ pack, childrenSaves, onClose }: ParentViewProps) {
                     </ul>
                   )}
                 </section>
+                {child ? (
+                  <div className="parent-card-actions">
+                    <button
+                      className="primary"
+                      type="button"
+                      data-testid={`export-child-${report.nickname}`}
+                      onClick={() => {
+                        downloadChildProgress(child)
+                        setExportNote(`Saved ${report.nickname}'s progress as a file on this device.`)
+                      }}
+                    >
+                      Export {report.nickname}
+                    </button>
+                    {confirming ? (
+                      <div className="delete-confirm" data-testid={`delete-confirm-${report.nickname}`}>
+                        <p>
+                          Delete {report.nickname}'s save from this device? The other children will
+                          stay.
+                        </p>
+                        <div className="actions">
+                          <button
+                            className="primary"
+                            type="button"
+                            data-testid={`confirm-delete-${report.nickname}`}
+                            onClick={() => {
+                              setDeleteError(null)
+                              void onDeleteChild(child.id)
+                                .then(() => {
+                                  setPendingDeleteId(null)
+                                  setExportNote(null)
+                                })
+                                .catch((error: unknown) => {
+                                  setDeleteError(
+                                    error instanceof Error
+                                      ? error.message
+                                      : `Could not delete ${report.nickname}.`,
+                                  )
+                                })
+                            }}
+                          >
+                            Yes, delete {report.nickname}
+                          </button>
+                          <button
+                            className="secondary"
+                            type="button"
+                            data-testid={`cancel-delete-${report.nickname}`}
+                            onClick={() => setPendingDeleteId(null)}
+                          >
+                            Keep {report.nickname}
+                          </button>
+                        </div>
+                      </div>
+                    ) : (
+                      <button
+                        className="secondary parent-delete"
+                        type="button"
+                        data-testid={`delete-child-${report.nickname}`}
+                        onClick={() => {
+                          setPendingDeleteId(report.childId)
+                          setDeleteError(null)
+                        }}
+                      >
+                        Delete {report.nickname}
+                      </button>
+                    )}
+                  </div>
+                ) : null}
               </article>
             )
           })}

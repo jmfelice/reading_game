@@ -202,6 +202,34 @@ export async function saveChildProgress(
   })
 }
 
+async function deleteIndexedChild(db: IDBDatabase, childId: string): Promise<void> {
+  const transaction = db.transaction(STORE_NAME, 'readwrite')
+  const store = transaction.objectStore(STORE_NAME)
+  await requestResult(store.delete(childId))
+  await transactionDone(transaction)
+}
+
+export async function deleteChild(childId: string): Promise<void> {
+  const db = await openDatabase()
+  if (db) {
+    try {
+      await deleteIndexedChild(db, childId)
+    } finally {
+      db.close()
+    }
+  }
+
+  try {
+    writeFallbackChildren(readFallbackChildren().filter((child) => child.id !== childId))
+  } catch {
+    // IndexedDB already dropped the child if it was open.
+  }
+
+  if (readActiveChildId() === childId) {
+    writeActiveChildId(null)
+  }
+}
+
 export async function openChild(childId: string): Promise<ChildSave | null> {
   const family = await loadFamily()
   const current = family.children.find((child) => child.id === childId)

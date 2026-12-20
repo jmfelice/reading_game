@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { AccessibilityBar } from './AccessibilityBar.tsx'
 import { ChallengeScreen } from './challenges/ChallengeScreen.tsx'
 import type { ChallengePlayDetails } from './scoring.ts'
 import { CreateProfile } from './CreateProfile.tsx'
@@ -25,6 +26,7 @@ import {
 } from './profile.ts'
 import {
   clearActiveChild,
+  deleteChild,
   loadFamily,
   openChild,
   saveChild,
@@ -42,6 +44,7 @@ import {
   isLibraryOpen,
   withRecomputedUnlocks,
 } from './unlocks.ts'
+import { stopSpeaking } from './speech.ts'
 import { WorldMap } from './WorldMap.tsx'
 import './App.css'
 
@@ -139,6 +142,15 @@ function App() {
     return activeChildRef.current ?? activeChild
   }
 
+  async function handleDeleteChild(childId: string) {
+    await deleteChild(childId)
+    if (activeChildRef.current?.id === childId) {
+      activeChildRef.current = null
+      setActiveChild(null)
+    }
+    await refreshChildren()
+  }
+
   async function handleCreate(input: {
     nickname: string
     avatar: AvatarId
@@ -171,6 +183,7 @@ function App() {
   }
 
   function handleSwitchChild() {
+    stopSpeaking()
     clearActiveChild()
     activeChildRef.current = null
     setActiveChild(null)
@@ -358,12 +371,14 @@ function App() {
   }
 
   function openParentGate(from: ParentReturn) {
+    stopSpeaking()
     setParentReturn(from)
     setGateChallenge(makeGateChallenge())
     setScreen('parent-gate')
   }
 
   function closeParentFlow() {
+    stopSpeaking()
     setGateChallenge(null)
     setScreen(parentReturn)
   }
@@ -403,6 +418,7 @@ function App() {
 
   return (
     <main className={screen === 'play' || screen === 'parent-view' ? 'shell play-shell' : 'shell'}>
+      {screen === 'loading' ? null : <AccessibilityBar />}
       {screen === 'loading' ? (
         <p className="status" role="status">
           Opening the Keeper’s Book…
@@ -549,7 +565,12 @@ function App() {
       ) : null}
 
       {screen === 'parent-view' && pack ? (
-        <ParentView pack={pack} childrenSaves={childrenSaves} onClose={closeParentFlow} />
+        <ParentView
+          pack={pack}
+          childrenSaves={childrenSaves}
+          onClose={closeParentFlow}
+          onDeleteChild={handleDeleteChild}
+        />
       ) : null}
 
       {storeError || loadError ? (

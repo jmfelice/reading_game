@@ -13,7 +13,7 @@ import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
 import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { RewardShelf } from './RewardShelf.tsx'
-import { speakText } from './speech.ts'
+import { speakText, stopSpeaking } from './speech.ts'
 
 type IslandMapProps = {
   pack: ContentPack
@@ -94,6 +94,7 @@ export function IslandMap({
     if (early) {
       speakText(spokenPip)
     }
+    return () => stopSpeaking()
   }, [early, spokenPip])
 
   return (

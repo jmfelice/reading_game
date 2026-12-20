@@ -1,7 +1,7 @@
 .shell {
   width: min(44rem, calc(100% - 2rem));
   margin: 0 auto;
-  padding: 3rem 0 3rem;
+  padding: 1.25rem 0 3rem;
 }
 
 .play-shell {
@@ -63,7 +63,8 @@ h1 {
 .choice,
 .primary,
 .secondary {
-  min-height: 3.25rem;
+  min-height: 3.5rem;
+  min-width: 3.5rem;
   border: 0;
   border-radius: 1rem;
   font: inherit;
@@ -163,7 +164,7 @@ h1 {
 
 .answer-choices .choice,
 .picture-choices .choice {
-  min-height: 3.6rem;
+  min-height: 4rem;
   background: #fff8ea;
   color: #1c5e68;
   font-size: 1.2rem;
@@ -550,16 +551,24 @@ h1 {
 }
 
 .passage-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.15rem;
   font-size: 1.35rem;
   line-height: 1.7;
 }
 
 .passage-word {
-  display: inline;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 2.5rem;
   margin: 0;
-  padding: 0.05rem 0.12rem;
+  padding: 0.35rem 0.4rem;
   border: 0;
-  border-radius: 0.35rem;
+  border-radius: 0.55rem;
   background: transparent;
   color: inherit;
   font: inherit;
@@ -567,6 +576,7 @@ h1 {
 }
 
 .passage-word.glow {
+  min-height: 3.15rem;
   color: #9a5b00;
   background: #ffe7a8;
   box-shadow: 0 0 0 2px #f4c56a;
@@ -620,6 +630,79 @@ h1 {
 .picture-choices .choice {
   min-height: 7.5rem;
   gap: 0.45rem;
+}
+
+.a11y-dock {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0 0 1.25rem;
+}
+
+.a11y-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.caption-bar {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-radius: 0.9rem;
+  background: #1c3f46;
+  color: #fff8ea;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+.caption-off {
+  background: rgba(28, 63, 70, 0.55);
+}
+
+.safety-note {
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.9rem;
+  background: rgba(255, 248, 234, 0.16);
+  color: #fff8ea;
+  font-size: 1.02rem;
+}
+
+.parent-card .safety-note,
+.parent-view .safety-note {
+  color: #fff8ea;
+}
+
+.parent-card-actions {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.parent-card .primary,
+.parent-card .secondary,
+.parent-card .parent-delete {
+  width: 100%;
+}
+
+.parent-card .secondary,
+.parent-card .parent-delete {
+  background: #1c5e68;
+  color: #fff8ea;
+}
+
+.delete-confirm {
+  display: grid;
+  gap: 0.7rem;
+  padding: 0.85rem 0.9rem;
+  border-radius: 0.85rem;
+  background: #fff4d4;
+}
+
+.delete-confirm p {
+  margin: 0;
+}
+
+.parent-view .status {
+  margin-bottom: 1rem;
 }
 
 .picture-glyph {

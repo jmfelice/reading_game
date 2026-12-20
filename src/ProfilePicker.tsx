@@ -1,3 +1,4 @@
+import { SAFETY_NOTE } from './familyExport.ts'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
 
 type ProfilePickerProps = {
@@ -32,6 +33,7 @@ export function ProfilePicker({
                 <button
                   className="profile-card"
                   type="button"
+                  data-testid={`pick-child-${child.nickname}`}
                   onClick={() => onPickChild(child.id)}
                 >
                   <span className="glyph" aria-hidden="true">
@@ -61,6 +63,9 @@ export function ProfilePicker({
           Family reading
         </button>
       </div>
+      <p className="safety-note" data-testid="safety-note">
+        {SAFETY_NOTE}
+      </p>
     </section>
   )
 }
