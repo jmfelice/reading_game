@@ -10,7 +10,13 @@ A browser reading game for Virginia children in kindergarten through grade 5. Th
 4. For a production check, run `npm run build` and then `npm run preview`.
 5. Run `npm test` to check unlock rules and challenge scoring, and `npm run check:content` to check the content pack.
 
-Local play does not need GitHub. GitHub Pages publishing comes later, after local play works.
+Local play does not need GitHub. Progress stays on that computer or tablet browser.
+
+## GitHub Pages
+
+The published game is a project site at [https://jmfelice.github.io/reading_game/](https://jmfelice.github.io/reading_game/). Pushes to `main` run the GitHub Actions workflow in `.github/workflows/pages.yml`, which builds the static files and deploys them with GitHub Pages.
+
+The Pages build uses the base path `/reading_game/`. Local `npm run dev` and `npm run preview` keep the default `/` base.
 
 ## Child profiles
 
@@ -40,7 +46,7 @@ Each node asks one reading job:
 
 A kindergarten child can play Letter Lagoon with spoken prompts, listen-along pages, and picture answers. A grade 1 child can play Sound Shore with a speaker on every page, decodable sentences, and picture answers. A grade 2 child can play Blend Bay. A grade 3 child can play Story Grove, a grade 4 child can play Evidence Ridge, and a grade 5 child can play Theme Peak. Each chapter has 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Grades 3-5 use longer texts, vocabulary in context, summaries, theme, and evidence questions. After an island lantern is lit, the world map no longer says that island is waiting.
 
-Finished reading earns rewards that stay tied to that work: a star for a completed challenge, a Keeper's Book page after a passed Meaning Check, a story creature after a passed Review Gate or a Library Page, and an island lantern after the chapter's last Review Gate. Stars and creatures do not skip a locked lantern. Buttons and glowing words use large tap targets. GitHub Pages comes later.
+Finished reading earns rewards that stay tied to that work: a star for a completed challenge, a Keeper's Book page after a passed Meaning Check, a story creature after a passed Review Gate or a Library Page, and an island lantern after the chapter's last Review Gate. Stars and creatures do not skip a locked lantern. Buttons and glowing words use large tap targets.
 
 ## Content
 
