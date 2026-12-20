@@ -1,0 +1,24 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.45;
+  color: #fff8ea;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(244, 197, 106, 0.35), transparent 32%),
+    linear-gradient(180deg, #f08a6a 0%, #2f8f96 58%, #1c5e68 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+}
+
+#root {
+  min-height: 100svh;
+}
