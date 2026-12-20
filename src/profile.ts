@@ -55,10 +55,18 @@ export type ReviewGateResult = {
   recordedAt: string
 }
 
+export type MapView = 'world' | 'island' | 'harbor'
+
 export type ChildProgress = {
   currentIsland: string | null
   currentMapNode: string | null
+  mapView: MapView
+  keepersBookOpened: boolean
   pagesRestored: string[]
+  pagesRestoredToday: {
+    date: string
+    storyIds: string[]
+  }
   lanternsLit: string[]
   challengesCompleted: string[]
   reviewGateResults: ReviewGateResult[]
@@ -121,7 +129,13 @@ export function emptyProgress(grade: Grade): ChildProgress {
   return {
     currentIsland: STARTING_ISLAND[grade],
     currentMapNode: null,
+    mapView: 'world',
+    keepersBookOpened: false,
     pagesRestored: [],
+    pagesRestoredToday: {
+      date: '',
+      storyIds: [],
+    },
     lanternsLit: [],
     challengesCompleted: [],
     reviewGateResults: [],
@@ -206,5 +220,91 @@ export function islandLabel(islandId: string | null): string {
     return 'Not on the map yet'
   }
 
+  if (islandId === 'home-harbor') {
+    return 'Home Harbor'
+  }
+
   return ISLAND_LABELS[islandId] ?? islandId
+}
+
+function asStringArray(value: unknown): string[] {
+  if (!Array.isArray(value)) {
+    return []
+  }
+
+  return value.filter((item): item is string => typeof item === 'string')
+}
+
+export function hydrateProgress(grade: Grade, stored: unknown): ChildProgress {
+  const empty = emptyProgress(grade)
+  if (!stored || typeof stored !== 'object') {
+    return empty
+  }
+
+  const progress = stored as Partial<ChildProgress> & Record<string, unknown>
+  const todayPages =
+    progress.pagesRestoredToday && typeof progress.pagesRestoredToday === 'object'
+      ? progress.pagesRestoredToday
+      : empty.pagesRestoredToday
+
+  return {
+    ...empty,
+    ...progress,
+    currentIsland:
+      typeof progress.currentIsland === 'string' ? progress.currentIsland : empty.currentIsland,
+    currentMapNode:
+      typeof progress.currentMapNode === 'string' ? progress.currentMapNode : empty.currentMapNode,
+    mapView:
+      progress.mapView === 'island' || progress.mapView === 'harbor' || progress.mapView === 'world'
+        ? progress.mapView
+        : empty.mapView,
+    keepersBookOpened: progress.keepersBookOpened === true,
+    pagesRestored: asStringArray(progress.pagesRestored),
+    pagesRestoredToday: {
+      date: typeof todayPages.date === 'string' ? todayPages.date : '',
+      storyIds: asStringArray(todayPages.storyIds),
+    },
+    lanternsLit: asStringArray(progress.lanternsLit),
+    challengesCompleted: asStringArray(progress.challengesCompleted),
+    reviewGateResults: Array.isArray(progress.reviewGateResults)
+      ? progress.reviewGateResults
+      : [],
+    unlockedNodes: asStringArray(progress.unlockedNodes),
+    skills:
+      progress.skills && typeof progress.skills === 'object' ? progress.skills : empty.skills,
+    comprehension: {
+      ...empty.comprehension,
+      ...(progress.comprehension ?? {}),
+    },
+    readingSpeed: {
+      ...empty.readingSpeed,
+      ...(progress.readingSpeed ?? {}),
+      recentGlowReads: Array.isArray(progress.readingSpeed?.recentGlowReads)
+        ? progress.readingSpeed.recentGlowReads
+        : [],
+    },
+    vocabulary: {
+      wordsMet: asStringArray(progress.vocabulary?.wordsMet),
+      wordsRecognizedLater: asStringArray(progress.vocabulary?.wordsRecognizedLater),
+      wordsStillShaky: asStringArray(progress.vocabulary?.wordsStillShaky),
+    },
+    habit: {
+      ...empty.habit,
+      ...(progress.habit ?? {}),
+      creaturesFound: asStringArray(progress.habit?.creaturesFound),
+    },
+    rewards: {
+      ...empty.rewards,
+      ...(progress.rewards ?? {}),
+      creatures: asStringArray(progress.rewards?.creatures),
+      cosmetics: asStringArray(progress.rewards?.cosmetics),
+    },
+  }
+}
+
+export function hydrateChildSave(child: ChildSave): ChildSave {
+  return {
+    ...child,
+    progress: hydrateProgress(child.grade, child.progress),
+  }
 }

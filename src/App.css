@@ -4,6 +4,10 @@
   padding: 3rem 0 3rem;
 }
 
+.play-shell {
+  width: min(68rem, calc(100% - 2rem));
+}
+
 .panel {
   margin-bottom: 1.5rem;
 }
@@ -216,9 +220,135 @@ h1 {
   font-size: 1.15rem;
 }
 
+.book-panel,
+.challenge-panel,
+.map-shell {
+  margin-bottom: 1.5rem;
+}
+
+.book-page {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0 0 1.5rem;
+  padding: 1.2rem 1.25rem;
+  border-radius: 1.1rem;
+  background: #fff8ea;
+  color: #1c5e68;
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+.book-page p {
+  margin: 0;
+}
+
+.map-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.map-lede {
+  margin-bottom: 0;
+}
+
+.pip-line {
+  margin: 0 0 1.25rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 1rem;
+  background: rgba(255, 248, 234, 0.16);
+  color: #fff8ea;
+  font-size: 1.1rem;
+}
+
+.world-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.island-card,
+.path-node {
+  display: grid;
+  gap: 0.3rem;
+  width: 100%;
+  min-height: 5.5rem;
+  padding: 1rem 1.1rem;
+  border: 0;
+  border-radius: 1.1rem;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.island-card {
+  background: rgba(255, 248, 234, 0.92);
+  color: #1c5e68;
+}
+
+.island-card.harbor {
+  grid-column: 1 / -1;
+  background: #fff4d4;
+}
+
+.island-card.locked,
+.path-node.locked {
+  opacity: 0.55;
+  filter: grayscale(0.25);
+}
+
+.island-card.current,
+.path-node.current {
+  box-shadow: 0 0 0 3px #f4c56a;
+}
+
+.island-card.lit,
+.path-node.lit {
+  background: #ffe7a8;
+}
+
+.island-card.open,
+.path-node.open {
+  background: #fff8ea;
+}
+
+.island-kicker,
+.node-type,
+.node-status {
+  font-size: 0.9rem;
+  color: #3d6d74;
+}
+
+.path-list {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.path-node {
+  background: rgba(255, 248, 234, 0.92);
+  color: #1c5e68;
+}
+
+.restored-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.2rem;
+  color: #fff8ea;
+  font-size: 1.15rem;
+}
+
 @media (max-width: 36rem) {
   .avatars,
-  .grades {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .grades,
+  .world-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .map-header {
+    display: grid;
   }
 }

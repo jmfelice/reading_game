@@ -7,6 +7,8 @@
  * `content/` from UI code.
  */
 
+import { packFromLoadedFiles } from './content.ts'
+
 export type LoadedContentFile = {
   path: string
   data: unknown
@@ -25,4 +27,8 @@ export async function loadContentFiles(): Promise<LoadedContentFile[]> {
   )
 
   return entries.sort((left, right) => left.path.localeCompare(right.path))
+}
+
+export async function loadContentPack() {
+  return packFromLoadedFiles(await loadContentFiles())
 }

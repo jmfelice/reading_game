@@ -1,4 +1,5 @@
 import {
+  hydrateChildSave,
   isAvatarId,
   isGrade,
   type ChildProgress,
@@ -94,7 +95,7 @@ function readFallbackChildren(): ChildSave[] {
       return []
     }
 
-    return sortChildren(parsed.filter(isChildSave))
+    return sortChildren(parsed.filter(isChildSave).map(hydrateChildSave))
   } catch {
     return []
   }
@@ -126,7 +127,7 @@ async function readIndexedChildren(db: IDBDatabase): Promise<ChildSave[]> {
   const store = transaction.objectStore(STORE_NAME)
   const records = await requestResult(store.getAll())
   await transactionDone(transaction)
-  return sortChildren(records.filter(isChildSave))
+  return sortChildren(records.filter(isChildSave).map(hydrateChildSave))
 }
 
 async function writeIndexedChild(db: IDBDatabase, child: ChildSave): Promise<void> {

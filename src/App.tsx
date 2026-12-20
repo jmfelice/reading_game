@@ -1,8 +1,22 @@
-import { useEffect, useState } from 'react'
-import { ChildHome } from './ChildHome.tsx'
+import { useEffect, useRef, useState } from 'react'
+import { ChallengePlaceholder } from './ChallengePlaceholder.tsx'
 import { CreateProfile } from './CreateProfile.tsx'
-import { loadContentFiles } from './loadContent.ts'
-import { createChildSave, type AvatarId, type ChildSave, type Grade } from './profile.ts'
+import { IslandMap } from './IslandMap.tsx'
+import { KeepersBook } from './KeepersBook.tsx'
+import {
+  challengeById,
+  islandById,
+  type ContentPack,
+} from './content.ts'
+import { loadContentPack } from './loadContent.ts'
+import { SessionResult } from './SessionResult.tsx'
+import { SessionStop } from './SessionStop.tsx'
+import {
+  createChildSave,
+  type AvatarId,
+  type ChildSave,
+  type Grade,
+} from './profile.ts'
 import {
   clearActiveChild,
   loadFamily,
@@ -10,48 +24,83 @@ import {
   saveChild,
 } from './profileStore.ts'
 import { ProfilePicker } from './ProfilePicker.tsx'
+import {
+  pipLockedIslandLine,
+  pipLockedNodeLine,
+  pipLibraryLockedLine,
+  resultLine,
+} from './story.ts'
+import {
+  applyChallengeOutcome,
+  isIslandOpen,
+  isLibraryOpen,
+  withRecomputedUnlocks,
+} from './unlocks.ts'
+import { WorldMap } from './WorldMap.tsx'
 import './App.css'
 
-type Screen = 'loading' | 'pick' | 'create' | 'home'
+type Screen = 'loading' | 'pick' | 'create' | 'play'
+
+type PlayView =
+  | { kind: 'keepers-book' }
+  | { kind: 'world' }
+  | { kind: 'island'; islandId: string }
+  | { kind: 'harbor' }
+  | { kind: 'challenge'; challengeId: string; returnTo: PlayView }
+  | {
+      kind: 'result'
+      challengeId: string
+      message: string
+      retryChallengeId: string | null
+      returnTo: PlayView
+    }
+  | { kind: 'stop'; returnTo: PlayView }
+
+function initialPlayView(child: ChildSave): PlayView {
+  if (!child.progress.keepersBookOpened) {
+    return { kind: 'keepers-book' }
+  }
+
+  if (child.progress.mapView === 'harbor') {
+    return { kind: 'harbor' }
+  }
+
+  if (child.progress.mapView === 'island' && child.progress.currentIsland) {
+    return { kind: 'island', islandId: child.progress.currentIsland }
+  }
+
+  return { kind: 'world' }
+}
 
 function App() {
-  const [contentCount, setContentCount] = useState<number | null>(null)
+  const [pack, setPack] = useState<ContentPack | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [screen, setScreen] = useState<Screen>('loading')
   const [childrenSaves, setChildrenSaves] = useState<ChildSave[]>([])
   const [activeChild, setActiveChild] = useState<ChildSave | null>(null)
+  const activeChildRef = useRef<ChildSave | null>(null)
   const [storeError, setStoreError] = useState<string | null>(null)
+  const [playView, setPlayView] = useState<PlayView>({ kind: 'world' })
+  const [pipLine, setPipLine] = useState<string | null>(null)
+  const [sessionPageIds, setSessionPageIds] = useState<string[]>([])
 
   useEffect(() => {
     let cancelled = false
 
-    loadContentFiles()
-      .then((files) => {
-        if (!cancelled) {
-          setContentCount(files.length)
-        }
-      })
-      .catch((error: unknown) => {
-        if (!cancelled) {
-          const message = error instanceof Error ? error.message : 'Could not load content'
-          setLoadError(message)
-        }
-      })
-
-    loadFamily()
-      .then((family) => {
+    Promise.all([loadContentPack(), loadFamily()])
+      .then(([loadedPack, family]) => {
         if (cancelled) {
           return
         }
 
+        setPack(loadedPack)
         setChildrenSaves(family.children)
         setScreen('pick')
       })
       .catch((error: unknown) => {
         if (!cancelled) {
-          const message =
-            error instanceof Error ? error.message : 'Could not load child saves'
-          setStoreError(message)
+          const message = error instanceof Error ? error.message : 'Could not open the game'
+          setLoadError(message)
           setScreen('pick')
         }
       })
@@ -67,6 +116,18 @@ function App() {
     return family
   }
 
+  async function persistChild(child: ChildSave) {
+    const saved = await saveChild(child)
+    activeChildRef.current = saved
+    setActiveChild(saved)
+    await refreshChildren()
+    return saved
+  }
+
+  function currentChild(): ChildSave | null {
+    return activeChildRef.current ?? activeChild
+  }
+
   async function handleCreate(input: {
     nickname: string
     avatar: AvatarId
@@ -79,28 +140,235 @@ function App() {
   }
 
   async function handlePick(childId: string) {
+    if (!pack) {
+      setStoreError('The story pack is not ready yet.')
+      return
+    }
+
     const opened = await openChild(childId)
     if (!opened) {
       setStoreError('That child save could not be opened.')
       return
     }
 
-    await refreshChildren()
-    setActiveChild(opened)
-    setScreen('home')
+    const ready = withRecomputedUnlocks(pack, opened)
+    const saved = await persistChild(ready)
+    setPipLine(null)
+    setSessionPageIds([])
+    setPlayView(initialPlayView(saved))
+    setScreen('play')
   }
 
   function handleSwitchChild() {
     clearActiveChild()
+    activeChildRef.current = null
     setActiveChild(null)
+    setPipLine(null)
+    setSessionPageIds([])
     setScreen('pick')
   }
 
+  async function saveMapPlace(
+    child: ChildSave,
+    nextView: PlayView,
+    islandId: string | null,
+    mapNode: string | null,
+  ) {
+    if (!pack) {
+      return
+    }
+
+    const mapView =
+      nextView.kind === 'harbor' || (nextView.kind === 'challenge' && nextView.returnTo.kind === 'harbor')
+        ? 'harbor'
+        : nextView.kind === 'island' ||
+            (nextView.kind === 'challenge' && nextView.returnTo.kind === 'island') ||
+            (nextView.kind === 'result' && nextView.returnTo.kind === 'island')
+          ? 'island'
+          : 'world'
+
+    const next = withRecomputedUnlocks(pack, {
+      ...child,
+      progress: {
+        ...child.progress,
+        mapView,
+        currentIsland: islandId ?? child.progress.currentIsland,
+        currentMapNode: mapNode ?? child.progress.currentMapNode,
+      },
+    })
+    await persistChild(next)
+  }
+
+  async function handleOpenBook() {
+    const child = currentChild()
+    if (!child) {
+      return
+    }
+
+    await persistChild({
+      ...child,
+      progress: {
+        ...child.progress,
+        keepersBookOpened: true,
+        mapView: 'world',
+      },
+    })
+    setPlayView({ kind: 'world' })
+  }
+
+  async function handleOpenIsland(islandId: string) {
+    const child = currentChild()
+    if (!pack || !child) {
+      return
+    }
+
+    if (!isIslandOpen(pack, child.grade, child.progress.lanternsLit, islandId)) {
+      const index = pack.islands.findIndex((island) => island.id === islandId)
+      const previous = index > 0 ? islandById(pack, pack.islands[index - 1]?.id ?? '') : undefined
+      setPipLine(pipLockedIslandLine(previous?.name ?? 'earlier'))
+      return
+    }
+
+    setPipLine(null)
+    const nextView: PlayView = { kind: 'island', islandId }
+    setPlayView(nextView)
+    await saveMapPlace(child, nextView, islandId, child.progress.currentMapNode)
+  }
+
+  async function handleOpenHarbor() {
+    const child = currentChild()
+    if (!child) {
+      return
+    }
+
+    setPipLine(null)
+    const nextView: PlayView = { kind: 'harbor' }
+    setPlayView(nextView)
+    await saveMapPlace(child, nextView, 'home-harbor', child.progress.currentMapNode)
+  }
+
+  async function handleBackToWorld() {
+    const child = currentChild()
+    if (!child) {
+      return
+    }
+
+    setPipLine(null)
+    const nextView: PlayView = { kind: 'world' }
+    setPlayView(nextView)
+    await saveMapPlace(
+      child,
+      nextView,
+      child.progress.currentIsland,
+      child.progress.currentMapNode,
+    )
+  }
+
+  async function handleOpenChallenge(challengeId: string, returnTo: PlayView) {
+    const child = currentChild()
+    if (!pack || !child) {
+      return
+    }
+
+    const challenge = challengeById(pack, challengeId)
+    if (!challenge) {
+      return
+    }
+
+    if (
+      challenge.challengeType === 'library-page' &&
+      !isLibraryOpen(child.progress)
+    ) {
+      setPipLine(pipLibraryLockedLine())
+      return
+    }
+
+    const nextView: PlayView = { kind: 'challenge', challengeId, returnTo }
+    setPlayView(nextView)
+    await saveMapPlace(
+      child,
+      nextView,
+      challenge.island === 'home-harbor' ? child.progress.currentIsland : challenge.island,
+      challenge.id,
+    )
+  }
+
+  function handleLockedNode(neededTitle: string) {
+    if (neededTitle === 'one required page today') {
+      setPipLine(pipLibraryLockedLine())
+      return
+    }
+
+    setPipLine(pipLockedNodeLine(neededTitle))
+  }
+
+  async function finishChallenge(outcome: 'complete' | 'miss' | 'leave') {
+    const child = currentChild()
+    if (!pack || !child || playView.kind !== 'challenge') {
+      return
+    }
+
+    const applied = applyChallengeOutcome(pack, child, playView.challengeId, outcome)
+    await persistChild(applied.child)
+
+    if (applied.restoredPageId) {
+      const restoredPageId = applied.restoredPageId
+      setSessionPageIds((current) =>
+        current.includes(restoredPageId) ? current : [...current, restoredPageId],
+      )
+    }
+
+    if (outcome === 'leave') {
+      setPlayView(playView.returnTo)
+      setPipLine(null)
+      return
+    }
+
+    const challenge = challengeById(pack, playView.challengeId)
+    setPlayView({
+      kind: 'result',
+      challengeId: playView.challengeId,
+      message: resultLine(challenge?.challengeType ?? '', applied.passed),
+      retryChallengeId: applied.retryChallengeId,
+      returnTo: playView.returnTo,
+    })
+    setPipLine(null)
+  }
+
+  async function handleReturnFromResult() {
+    if (playView.kind !== 'result' || !currentChild()) {
+      return
+    }
+
+    if (playView.returnTo.kind === 'island' || playView.returnTo.kind === 'harbor') {
+      setPlayView(playView.returnTo)
+    } else {
+      setPlayView({ kind: 'world' })
+    }
+  }
+
+  async function handleResultContinue() {
+    if (!pack || playView.kind !== 'result') {
+      return
+    }
+
+    const challenge = challengeById(pack, playView.challengeId)
+    if (
+      challenge?.challengeType === 'review-gate' &&
+      currentChild()?.progress.challengesCompleted.includes(challenge.id)
+    ) {
+      setPlayView({ kind: 'stop', returnTo: playView.returnTo })
+      return
+    }
+
+    await handleReturnFromResult()
+  }
+
   return (
-    <main className="shell">
+    <main className={screen === 'play' ? 'shell play-shell' : 'shell'}>
       {screen === 'loading' ? (
         <p className="status" role="status">
-          Opening this device’s child saves…
+          Opening the Keeper’s Book…
         </p>
       ) : null}
 
@@ -121,23 +389,106 @@ function App() {
         />
       ) : null}
 
-      {screen === 'home' && activeChild ? (
-        <ChildHome child={activeChild} onSwitchChild={handleSwitchChild} />
+      {screen === 'play' && pack && activeChild && playView.kind === 'keepers-book' ? (
+        <KeepersBook child={activeChild} onContinue={() => void handleOpenBook()} />
       ) : null}
 
-      {storeError ? (
+      {screen === 'play' && pack && activeChild && playView.kind === 'world' ? (
+        <WorldMap
+          pack={pack}
+          child={activeChild}
+          pipLine={pipLine}
+          onOpenIsland={(islandId) => {
+            void handleOpenIsland(islandId)
+          }}
+          onOpenHarbor={() => {
+            void handleOpenHarbor()
+          }}
+          onSwitchChild={handleSwitchChild}
+        />
+      ) : null}
+
+      {screen === 'play' && pack && activeChild && playView.kind === 'island' ? (
+        <IslandMap
+          pack={pack}
+          child={activeChild}
+          islandId={playView.islandId}
+          pipLine={pipLine}
+          onBackToWorld={() => {
+            void handleBackToWorld()
+          }}
+          onOpenChallenge={(challengeId) => {
+            void handleOpenChallenge(challengeId, playView)
+          }}
+          onLockedNode={handleLockedNode}
+        />
+      ) : null}
+
+      {screen === 'play' && pack && activeChild && playView.kind === 'harbor' ? (
+        <IslandMap
+          pack={pack}
+          child={activeChild}
+          islandId="home-harbor"
+          pipLine={pipLine}
+          onBackToWorld={() => {
+            void handleBackToWorld()
+          }}
+          onOpenChallenge={(challengeId) => {
+            void handleOpenChallenge(challengeId, playView)
+          }}
+          onLockedNode={handleLockedNode}
+        />
+      ) : null}
+
+      {screen === 'play' && pack && activeChild && playView.kind === 'challenge' ? (
+        <ChallengePlaceholder
+          pack={pack}
+          child={activeChild}
+          challengeId={playView.challengeId}
+          onLeave={() => {
+            void finishChallenge('leave')
+          }}
+          onFinish={() => {
+            void finishChallenge('complete')
+          }}
+          onMiss={() => {
+            void finishChallenge('miss')
+          }}
+        />
+      ) : null}
+
+      {screen === 'play' && playView.kind === 'result' ? (
+        <SessionResult
+          message={playView.message}
+          retryLabel={playView.retryChallengeId ? 'Practice that skill again' : null}
+          onContinue={() => {
+            void handleResultContinue()
+          }}
+          onRetry={
+            playView.retryChallengeId
+              ? () => {
+                  void handleOpenChallenge(playView.retryChallengeId!, playView.returnTo)
+                }
+              : null
+          }
+        />
+      ) : null}
+
+      {screen === 'play' && pack && activeChild && playView.kind === 'stop' ? (
+        <SessionStop
+          pack={pack}
+          child={activeChild}
+          sessionPageIds={sessionPageIds}
+          onKeepGoing={() => setPlayView(playView.returnTo)}
+          onStop={handleSwitchChild}
+        />
+      ) : null}
+
+      {storeError || loadError ? (
         <p className="form-error" role="alert">
-          {storeError}
+          {storeError ?? loadError}
         </p>
       ) : null}
-
-      <p className="status" role="status">
-        {loadError
-          ? `Content loader error: ${loadError}`
-          : contentCount === null
-            ? 'Checking the content loader…'
-            : `Content loader ready. ${contentCount} record file${contentCount === 1 ? '' : 's'} found.`}
-      </p>
     </main>
   )
 }
