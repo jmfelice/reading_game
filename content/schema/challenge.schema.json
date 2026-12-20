@@ -1,0 +1,327 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lantern-isles.local/content/schema/challenge.schema.json",
+  "title": "Lantern Isles challenge record",
+  "description": "One map node or optional library page. Shared tags cover grade, island, story beat, challenge type, and 2024 SOL codes. Type-specific fields live under payload.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "challengeType",
+    "grade",
+    "island",
+    "storyId",
+    "storyBeat",
+    "prompt",
+    "required",
+    "passCondition",
+    "learningGoals",
+    "solCodes",
+    "skillIds",
+    "records",
+    "unlock",
+    "payload"
+  ],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "kind": { "const": "challenge" },
+    "challengeType": { "$ref": "common.schema.json#/$defs/challengeType" },
+    "grade": { "$ref": "common.schema.json#/$defs/grade" },
+    "island": { "$ref": "common.schema.json#/$defs/islandId" },
+    "storyId": { "$ref": "common.schema.json#/$defs/id" },
+    "storyBeat": { "$ref": "common.schema.json#/$defs/storyBeatId" },
+    "pageNumber": { "type": ["integer", "null"], "minimum": 1 },
+    "cluster": { "type": ["integer", "null"], "minimum": 1 },
+    "mapNodeId": { "$ref": "common.schema.json#/$defs/id" },
+    "orderOnPath": { "type": "integer", "minimum": 1 },
+    "prompt": {
+      "description": "One job for the child, such as Read this page.",
+      "type": "string",
+      "minLength": 1
+    },
+    "spokenPrompt": { "type": "string" },
+    "required": { "type": "boolean" },
+    "passCondition": {
+      "description": "Meaning Check and Review Gate pass on comprehension. Glow Read records fluency and does not pass on speed alone.",
+      "enum": ["comprehension", "completion", "fluency-practice"]
+    },
+    "learningGoals": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/learningGoal" }
+    },
+    "solCodes": { "$ref": "common.schema.json#/$defs/solCodes" },
+    "skillIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/id" }
+    },
+    "records": {
+      "description": "Progress fields this challenge writes.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "literal-accuracy",
+          "inferential-accuracy",
+          "retell-success",
+          "evidence-taps",
+          "words-correct-per-minute",
+          "reread-accuracy",
+          "words-met",
+          "words-recognized-later",
+          "words-still-shaky",
+          "pages-restored",
+          "library-pages-read",
+          "foundations-accuracy"
+        ]
+      }
+    },
+    "unlock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["opensAfter"],
+      "properties": {
+        "opensAfter": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/id" }
+        },
+        "opensNodes": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/id" }
+        },
+        "retryChallengeId": { "$ref": "common.schema.json#/$defs/id" },
+        "notes": { "type": "string" }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/question" }
+    },
+    "payload": { "type": "object" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "challengeType": { "const": "sound-trail" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "completion" },
+          "payload": { "$ref": "#/$defs/soundTrailPayload" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "challengeType": { "const": "page-read" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "comprehension" },
+          "questions": { "type": "array", "minItems": 1 },
+          "payload": { "$ref": "#/$defs/pageReadPayload" }
+        },
+        "required": ["questions"]
+      }
+    },
+    {
+      "if": { "properties": { "challengeType": { "const": "glow-read" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "fluency-practice" },
+          "payload": { "$ref": "#/$defs/glowReadPayload" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "challengeType": { "const": "word-chest" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "completion" },
+          "questions": { "type": "array", "minItems": 3, "maxItems": 5 },
+          "payload": { "$ref": "#/$defs/wordChestPayload" }
+        },
+        "required": ["questions"]
+      }
+    },
+    {
+      "if": { "properties": { "challengeType": { "const": "meaning-check" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "comprehension" },
+          "questions": { "type": "array", "minItems": 1 },
+          "payload": { "$ref": "#/$defs/meaningCheckPayload" }
+        },
+        "required": ["questions"]
+      }
+    },
+    {
+      "if": { "properties": { "challengeType": { "const": "review-gate" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "comprehension" },
+          "questions": { "type": "array", "minItems": 3 },
+          "payload": { "$ref": "#/$defs/reviewGatePayload" }
+        },
+        "required": ["questions"]
+      }
+    },
+    {
+      "if": { "properties": { "challengeType": { "const": "library-page" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "const": "home-harbor" },
+          "storyBeat": { "const": "harbor-library-free-page" },
+          "required": { "const": false },
+          "passCondition": { "const": "completion" },
+          "payload": { "$ref": "#/$defs/libraryPagePayload" }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "soundTrailPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["trailKind", "items"],
+      "properties": {
+        "trailKind": {
+          "enum": [
+            "print-follow",
+            "letter-sound",
+            "hear-sound",
+            "blend",
+            "segment",
+            "pattern-word",
+            "syllable",
+            "word-part"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "task", "target", "solCodes"],
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "task": { "type": "string", "minLength": 1 },
+              "target": { "type": "string", "minLength": 1 },
+              "choices": {
+                "type": "array",
+                "items": { "$ref": "common.schema.json#/$defs/choice" }
+              },
+              "solCodes": { "$ref": "common.schema.json#/$defs/solCodes" }
+            }
+          }
+        }
+      }
+    },
+    "pageReadPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "highlightWords", "tappableVocabulary", "closingCheck"],
+      "properties": {
+        "mode": { "enum": ["listen-and-follow", "read-with-support", "read-alone"] },
+        "highlightWords": { "type": "boolean" },
+        "tappableVocabulary": { "type": "boolean" },
+        "closingCheck": { "const": true }
+      }
+    },
+    "glowReadPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "passageSource",
+        "recordWordsCorrectPerMinute",
+        "speedUnlocksNextNode",
+        "encouragement"
+      ],
+      "properties": {
+        "passageSource": { "enum": ["same-page", "twin-passage"] },
+        "twinPassage": { "type": "string" },
+        "recordWordsCorrectPerMinute": { "const": true },
+        "speedUnlocksNextNode": { "const": false },
+        "encouragement": { "type": "string", "minLength": 1 }
+      }
+    },
+    "wordChestPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["words", "task"],
+      "properties": {
+        "words": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "items": { "$ref": "common.schema.json#/$defs/word" }
+        },
+        "task": {
+          "enum": ["match-meaning", "sentence-fit", "context-or-word-part"]
+        }
+      }
+    },
+    "meaningCheckPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["focus"],
+      "properties": {
+        "focus": {
+          "enum": [
+            "who-where-what",
+            "retell-order",
+            "problem",
+            "heading",
+            "evidence-line",
+            "summary",
+            "compare-texts",
+            "theme"
+          ]
+        }
+      }
+    },
+    "reviewGatePayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clusterPageIds", "newPageText", "mixedChecks"],
+      "properties": {
+        "clusterPageIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "common.schema.json#/$defs/id" }
+        },
+        "newPageText": { "type": "string", "minLength": 1 },
+        "mixedChecks": {
+          "type": "array",
+          "minItems": 3,
+          "items": { "enum": ["word", "meaning", "comprehension"] }
+        },
+        "revealsCreature": { "type": "boolean" }
+      }
+    },
+    "libraryPagePayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["opensAfterPagesRestoredToday", "skipsRequiredNodes", "reward"],
+      "properties": {
+        "opensAfterPagesRestoredToday": { "const": 1 },
+        "skipsRequiredNodes": { "const": false },
+        "reward": { "enum": ["star", "creature", "star-or-creature"] }
+      }
+    }
+  }
+}

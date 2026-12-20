@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lantern-isles.local/content/schema/common.schema.json",
+  "title": "Lantern Isles shared content types",
+  "description": "Enums and helper types used by story, challenge, and skill records.",
+  "$defs": {
+    "grade": {
+      "description": "Virginia grade band for the record.",
+      "enum": ["K", "1", "2", "3", "4", "5"]
+    },
+    "islandId": {
+      "description": "Map place. Grade islands follow the Keeper's Book chapters. home-harbor is the library and start place.",
+      "enum": [
+        "letter-lagoon",
+        "sound-shore",
+        "blend-bay",
+        "story-grove",
+        "evidence-ridge",
+        "theme-peak",
+        "home-harbor"
+      ]
+    },
+    "gradeIslandId": {
+      "description": "One of the six grade chapters.",
+      "enum": [
+        "letter-lagoon",
+        "sound-shore",
+        "blend-bay",
+        "story-grove",
+        "evidence-ridge",
+        "theme-peak"
+      ]
+    },
+    "storyBeatId": {
+      "description": "Chapter story beat from the Lantern Isles plan.",
+      "enum": [
+        "harbor-welcome",
+        "letter-lagoon-first-marks",
+        "sound-shore-voices-return",
+        "blend-bay-washed-up-map",
+        "story-grove-tangled-tales",
+        "evidence-ridge-two-accounts",
+        "theme-peak-why-keepers",
+        "harbor-library-free-page"
+      ]
+    },
+    "challengeType": {
+      "description": "Map challenge types from the plan, including the optional Library Page.",
+      "enum": [
+        "sound-trail",
+        "page-read",
+        "glow-read",
+        "word-chest",
+        "meaning-check",
+        "review-gate",
+        "library-page"
+      ]
+    },
+    "requiredChallengeType": {
+      "enum": [
+        "sound-trail",
+        "page-read",
+        "glow-read",
+        "word-chest",
+        "meaning-check",
+        "review-gate"
+      ]
+    },
+    "textType": {
+      "enum": ["literary", "informational"]
+    },
+    "learningGoal": {
+      "enum": ["comprehension", "fluency", "vocabulary", "foundations", "fun"]
+    },
+    "strand": {
+      "description": "2024 Virginia English reading strand.",
+      "enum": ["FFR", "DSR", "RV", "RL", "RI"]
+    },
+    "solCode": {
+      "description": "2024 Virginia English SOL code at the numbered standard used by the game. Kindergarten DSR is K.DSR.1. Grades 1-5 DSR are 1.DSR through 5.DSR.",
+      "type": "string",
+      "pattern": "^(K|[1-5])\\.(FFR\\.[123]|DSR(\\.1)?|RV\\.1|RL\\.[123]|RI\\.[123])$"
+    },
+    "solCodes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/solCode" }
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3
+    },
+    "word": {
+      "type": "string",
+      "minLength": 1
+    },
+    "vocabularyItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "kidMeaning", "solCodes"],
+      "properties": {
+        "word": { "$ref": "#/$defs/word" },
+        "kidMeaning": { "type": "string", "minLength": 1 },
+        "solCodes": { "$ref": "#/$defs/solCodes" },
+        "returnsLater": { "type": "boolean" }
+      }
+    },
+    "audioCues": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["readAloud", "speakerOnEveryPage", "highlightWords", "captions"],
+      "properties": {
+        "readAloud": { "enum": ["required", "supported", "optional"] },
+        "speakerOnEveryPage": { "type": "boolean" },
+        "highlightWords": { "type": "boolean" },
+        "captions": { "type": "boolean" },
+        "promptAudioKey": { "type": "string" }
+      }
+    },
+    "decodableConstraints": {
+      "description": "K-2 pages must stay inside taught phonics patterns plus a posted irregular and high-frequency set. Grades 3-5 may set required to false.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required", "taughtPatterns", "irregularWords", "highFrequencyWords", "allowedWords"],
+      "properties": {
+        "required": { "type": "boolean" },
+        "taughtPatterns": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "irregularWords": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/word" }
+        },
+        "highFrequencyWords": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/word" }
+        },
+        "allowedWords": {
+          "description": "Every token in a K-2 passage, question, or choice must appear in this posted set when required is true.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/word" }
+        }
+      }
+    },
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "correct"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "type": "string", "minLength": 1 },
+        "pictureHint": { "type": "string" },
+        "correct": { "type": "boolean" }
+      }
+    },
+    "question": {
+      "description": "Every question must carry at least one 2024 SOL code.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "solCodes",
+        "skillIds",
+        "kind",
+        "prompt",
+        "responseType"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "solCodes": { "$ref": "#/$defs/solCodes" },
+        "skillIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        },
+        "kind": {
+          "enum": [
+            "literal",
+            "inferential",
+            "vocabulary",
+            "foundations",
+            "evidence",
+            "retell",
+            "fluency"
+          ]
+        },
+        "prompt": { "type": "string", "minLength": 1 },
+        "spokenPrompt": { "type": "string" },
+        "responseType": {
+          "enum": [
+            "picture-choice",
+            "text-choice",
+            "spoken-choice",
+            "evidence-tap",
+            "match",
+            "retell-order",
+            "read-aloud"
+          ]
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/choice" }
+        },
+        "evidenceSpan": { "type": "string" },
+        "targetWords": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/word" }
+        }
+      }
+    }
+  }
+}

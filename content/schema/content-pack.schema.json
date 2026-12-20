@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lantern-isles.local/content/schema/content-pack.schema.json",
+  "title": "Lantern Isles content pack index",
+  "description": "Points at the schema files and the record collections the game will load.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["solYear", "grades", "islands", "storyBeats", "challengeTypes", "collections"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "solYear": { "const": 2024 },
+    "grades": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": { "$ref": "common.schema.json#/$defs/grade" }
+    },
+    "islands": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "grade", "chapter", "storyBeat"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "name": { "type": "string" },
+          "grade": { "$ref": "common.schema.json#/$defs/grade" },
+          "chapter": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "storyBeat": { "$ref": "common.schema.json#/$defs/storyBeatId" }
+        }
+      }
+    },
+    "storyBeats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "summary"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/storyBeatId" },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "challengeTypes": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": { "$ref": "common.schema.json#/$defs/challengeType" }
+    },
+    "collections": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["skills", "exampleStories", "exampleChallenges"],
+      "properties": {
+        "skills": { "type": "string" },
+        "exampleStories": { "type": "string" },
+        "exampleChallenges": { "type": "string" },
+        "phonicsScope": { "type": "string" }
+      }
+    }
+  }
+}

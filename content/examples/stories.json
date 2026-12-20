@@ -1,0 +1,569 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "story-k-p1-pip-mat",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "Pip sits on a mat so the child can follow the first readable marks.",
+      "title": "Pip on the Mat",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "text": "Pip sat on a mat. I see Pip.",
+        "sentences": ["Pip sat on a mat.", "I see Pip."],
+        "tappableWords": [
+          {
+            "word": "mat",
+            "kidMeaning": "A mat is a small rug on the floor.",
+            "solCodes": ["K.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "mat",
+          "kidMeaning": "A mat is a small rug on the floor.",
+          "solCodes": ["K.RV.1"],
+          "returnsLater": true
+        },
+        {
+          "word": "sat",
+          "kidMeaning": "Sat means the fox is sitting now.",
+          "solCodes": ["K.RV.1"]
+        },
+        {
+          "word": "see",
+          "kidMeaning": "See means to look with your eyes.",
+          "solCodes": ["K.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": ["short-vowels", "cvc", "cv"],
+        "irregularWords": ["a", "I"],
+        "highFrequencyWords": ["on", "see"],
+        "allowedWords": ["pip", "sat", "on", "a", "mat", "i", "see"]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true,
+        "promptAudioKey": "k-p1-read"
+      },
+      "challengeTypes": ["sound-trail", "page-read", "meaning-check"],
+      "solCodes": ["K.FFR.1", "K.FFR.3", "K.DSR.1", "K.RV.1", "K.RL.1"],
+      "skillIds": ["skill-k-ffr-1", "skill-k-ffr-3", "skill-k-dsr-1", "skill-k-rv-1", "skill-k-rl-1"]
+    },
+    {
+      "id": "story-1-p1-rain-ship",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "Rain on the shore uncovers a small ship the child can read about.",
+      "title": "Rain on the Ship",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "text": "The rain hits the ship. Pip is on the sand.",
+        "sentences": ["The rain hits the ship.", "Pip is on the sand."],
+        "tappableWords": [
+          {
+            "word": "rain",
+            "kidMeaning": "Rain is water that falls from clouds.",
+            "solCodes": ["1.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "rain",
+          "kidMeaning": "Rain is water that falls from clouds.",
+          "solCodes": ["1.RV.1"],
+          "returnsLater": true
+        },
+        {
+          "word": "ship",
+          "kidMeaning": "A ship is a boat that can carry people.",
+          "solCodes": ["1.RV.1"]
+        },
+        {
+          "word": "sand",
+          "kidMeaning": "Sand is the tiny grains on a beach.",
+          "solCodes": ["1.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": ["short-vowels", "digraphs", "vowel-teams"],
+        "irregularWords": ["the"],
+        "highFrequencyWords": ["is", "on"],
+        "allowedWords": ["the", "rain", "hits", "ship", "pip", "is", "on", "sand"]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": ["page-read"],
+      "solCodes": ["1.FFR.3", "1.DSR", "1.RV.1", "1.RL.1"],
+      "skillIds": ["skill-1-ffr-3", "skill-1-dsr", "skill-1-rv-1", "skill-1-rl-1"]
+    },
+    {
+      "id": "story-2-p1-map-in-sand",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "The fox finds a washed-up map in the sand, and the child must read it to cross the bay.",
+      "title": "The Map in the Sand",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "text": "The fox finds a map in the sand. Pip can see a path. The path is on the map.",
+        "sentences": [
+          "The fox finds a map in the sand.",
+          "Pip can see a path.",
+          "The path is on the map."
+        ],
+        "tappableWords": [
+          {
+            "word": "map",
+            "kidMeaning": "A map is a drawing that shows a place.",
+            "solCodes": ["2.RV.1"]
+          },
+          {
+            "word": "path",
+            "kidMeaning": "A path is a way to walk from one place to another.",
+            "solCodes": ["2.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "map",
+          "kidMeaning": "A map is a drawing that shows a place.",
+          "solCodes": ["2.RV.1"],
+          "returnsLater": true
+        },
+        {
+          "word": "sand",
+          "kidMeaning": "Sand is the tiny grains on a beach.",
+          "solCodes": ["2.RV.1"]
+        },
+        {
+          "word": "path",
+          "kidMeaning": "A path is a way to walk from one place to another.",
+          "solCodes": ["2.RV.1"],
+          "returnsLater": true
+        },
+        {
+          "word": "finds",
+          "kidMeaning": "Finds means to see something and pick it up or notice it.",
+          "solCodes": ["2.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": ["short-vowels", "closed-syllables", "blends", "digraphs"],
+        "irregularWords": ["the", "a"],
+        "highFrequencyWords": ["finds", "in", "can", "see", "is", "on"],
+        "allowedWords": [
+          "the",
+          "fox",
+          "finds",
+          "a",
+          "map",
+          "in",
+          "sand",
+          "pip",
+          "can",
+          "see",
+          "path",
+          "is",
+          "on",
+          "where",
+          "does",
+          "find",
+          "beach",
+          "forest",
+          "cave",
+          "help",
+          "bay",
+          "read",
+          "this",
+          "page",
+          "word",
+          "fits",
+          "lantern",
+          "lit",
+          "for",
+          "today",
+          "new",
+          "short",
+          "gate",
+          "by",
+          "bay"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read",
+        "review-gate"
+      ],
+      "solCodes": ["2.FFR.3", "2.DSR", "2.RV.1", "2.RL.1"],
+      "skillIds": ["skill-2-ffr-3", "skill-2-dsr", "skill-2-rv-1", "skill-2-rl-1"]
+    },
+    {
+      "id": "story-2-p2-bay-lanterns",
+      "kind": "story",
+      "grade": "2",
+      "island": "blend-bay",
+      "chapter": 3,
+      "pageNumber": 2,
+      "cluster": 1,
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageBeat": "A short informational page tells how Blend Bay lanterns stay lit.",
+      "title": "Bay Lanterns",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "text": "Bay lanterns need a lit wick. A map can show the path to the oil hut.",
+        "sentences": [
+          "Bay lanterns need a lit wick.",
+          "A map can show the path to the oil hut."
+        ],
+        "tappableWords": [
+          {
+            "word": "wick",
+            "kidMeaning": "A wick is the string that burns in a lantern.",
+            "solCodes": ["2.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wick",
+          "kidMeaning": "A wick is the string that burns in a lantern.",
+          "solCodes": ["2.RV.1"]
+        },
+        {
+          "word": "lanterns",
+          "kidMeaning": "Lanterns are lamps that hold a flame.",
+          "solCodes": ["2.RV.1"]
+        },
+        {
+          "word": "hut",
+          "kidMeaning": "A hut is a small house.",
+          "solCodes": ["2.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": ["short-vowels", "closed-syllables", "blends"],
+        "irregularWords": ["the", "a", "to"],
+        "highFrequencyWords": ["can", "show"],
+        "allowedWords": [
+          "bay",
+          "lanterns",
+          "need",
+          "a",
+          "lit",
+          "wick",
+          "map",
+          "can",
+          "show",
+          "the",
+          "path",
+          "to",
+          "oil",
+          "hut"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": ["page-read"],
+      "solCodes": ["2.DSR", "2.RV.1", "2.RI.1", "2.RI.2"],
+      "skillIds": ["skill-2-dsr", "skill-2-rv-1", "skill-2-ri-1", "skill-2-ri-2"]
+    },
+    {
+      "id": "story-3-p1-tangled-tale",
+      "kind": "story",
+      "grade": "3",
+      "island": "story-grove",
+      "chapter": 4,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "story-grove-tangled-tales",
+      "pageBeat": "A tangled grove tale has two paths, and the child must say what happened.",
+      "title": "The Tangled Path",
+      "textType": "literary",
+      "genre": "folklore",
+      "passage": {
+        "text": "In Story Grove the paths twist together. Pip wants the lantern trail, but a fallen sign points both ways. The fox reads the faded words and chooses the path that leads back to the dim lantern.",
+        "sentences": [
+          "In Story Grove the paths twist together.",
+          "Pip wants the lantern trail, but a fallen sign points both ways.",
+          "The fox reads the faded words and chooses the path that leads back to the dim lantern."
+        ],
+        "tappableWords": [
+          {
+            "word": "faded",
+            "kidMeaning": "Faded means the color or writing has grown weak.",
+            "solCodes": ["3.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "faded",
+          "kidMeaning": "Faded means the color or writing has grown weak.",
+          "solCodes": ["3.RV.1"],
+          "returnsLater": true
+        },
+        {
+          "word": "tangled",
+          "kidMeaning": "Tangled means twisted together so it is hard to follow.",
+          "solCodes": ["3.RV.1"]
+        },
+        {
+          "word": "trail",
+          "kidMeaning": "A trail is a path through the woods.",
+          "solCodes": ["3.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": false,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": ["meaning-check"],
+      "solCodes": ["3.DSR", "3.RV.1", "3.RL.1"],
+      "skillIds": ["skill-3-dsr", "skill-3-rv-1", "skill-3-rl-1"]
+    },
+    {
+      "id": "story-4-p1-two-accounts",
+      "kind": "story",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "chapter": 5,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageBeat": "Two ridge notes disagree about why the lookout lantern went dark.",
+      "title": "Two Notes from the Ridge",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "text": "Lookout note A: The ridge lantern went dark after the wind cracked the glass. Oil still sat in the bowl.",
+        "pairedText": "Lookout note B: The ridge lantern went dark because the oil bowl was empty. The glass was still whole.",
+        "sentences": [
+          "Lookout note A: The ridge lantern went dark after the wind cracked the glass.",
+          "Oil still sat in the bowl."
+        ],
+        "tappableWords": [
+          {
+            "word": "lookout",
+            "kidMeaning": "A lookout is a high place where someone watches.",
+            "solCodes": ["4.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lookout",
+          "kidMeaning": "A lookout is a high place where someone watches.",
+          "solCodes": ["4.RV.1"]
+        },
+        {
+          "word": "cracked",
+          "kidMeaning": "Cracked means broken with a thin split.",
+          "solCodes": ["4.RV.1"]
+        },
+        {
+          "word": "account",
+          "kidMeaning": "An account is one person's telling of what happened.",
+          "solCodes": ["4.RV.1"],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": false,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": ["meaning-check"],
+      "solCodes": ["4.DSR", "4.RI.1", "4.RI.3"],
+      "skillIds": ["skill-4-dsr", "skill-4-ri-1", "skill-4-ri-3"]
+    },
+    {
+      "id": "story-5-p1-why-keepers",
+      "kind": "story",
+      "grade": "5",
+      "island": "theme-peak",
+      "chapter": 6,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "theme-peak-why-keepers",
+      "pageBeat": "The last peak page explains why the isles need keepers who read with care.",
+      "title": "Why the Isles Need Keepers",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "text": "On Theme Peak the last pages glowed faintly. Pip said the harbor stayed bright only when keepers read each story and carried its meaning home. A keeper who rushed and missed the point left the lantern dim, even if the words were fast.",
+        "sentences": [
+          "On Theme Peak the last pages glowed faintly.",
+          "Pip said the harbor stayed bright only when keepers read each story and carried its meaning home.",
+          "A keeper who rushed and missed the point left the lantern dim, even if the words were fast."
+        ],
+        "tappableWords": [
+          {
+            "word": "faintly",
+            "kidMeaning": "Faintly means only a little, not strongly.",
+            "solCodes": ["5.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "faintly",
+          "kidMeaning": "Faintly means only a little, not strongly.",
+          "solCodes": ["5.RV.1"]
+        },
+        {
+          "word": "keepers",
+          "kidMeaning": "Keepers are people who care for the lanterns and stories.",
+          "solCodes": ["5.RV.1"],
+          "returnsLater": true
+        },
+        {
+          "word": "meaning",
+          "kidMeaning": "Meaning is what a story is really saying.",
+          "solCodes": ["5.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": false,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": ["meaning-check"],
+      "solCodes": ["5.DSR", "5.RL.1", "5.RV.1"],
+      "skillIds": ["skill-5-dsr", "skill-5-rl-1", "skill-5-rv-1"]
+    },
+    {
+      "id": "story-2-library-shell-path",
+      "kind": "story",
+      "grade": "2",
+      "island": "home-harbor",
+      "chapter": 0,
+      "pageNumber": null,
+      "cluster": null,
+      "storyBeat": "harbor-library-free-page",
+      "pageBeat": "An optional harbor page the child may read for pleasure after restoring one required page.",
+      "title": "Shells by the Bay",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "libraryPage": true,
+      "passage": {
+        "text": "Pip sits by the bay. A shell is on the wet sand. Pip can tap the shell.",
+        "sentences": [
+          "Pip sits by the bay.",
+          "A shell is on the wet sand.",
+          "Pip can tap the shell."
+        ],
+        "tappableWords": [
+          {
+            "word": "shell",
+            "kidMeaning": "A shell is the hard cover left by a sea animal.",
+            "solCodes": ["2.RV.1"]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "shell",
+          "kidMeaning": "A shell is the hard cover left by a sea animal.",
+          "solCodes": ["2.RV.1"]
+        },
+        {
+          "word": "bay",
+          "kidMeaning": "A bay is a curve of water beside the land.",
+          "solCodes": ["2.RV.1"]
+        },
+        {
+          "word": "wet",
+          "kidMeaning": "Wet means covered with water.",
+          "solCodes": ["2.RV.1"]
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": ["short-vowels", "closed-syllables", "blends"],
+        "irregularWords": ["the", "a"],
+        "highFrequencyWords": ["by", "is", "on", "can"],
+        "allowedWords": ["pip", "sits", "by", "the", "bay", "a", "shell", "is", "on", "wet", "sand", "can", "tap"]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": ["library-page"],
+      "solCodes": ["2.DSR", "2.RL.3"],
+      "skillIds": ["skill-2-dsr", "skill-2-rl-3"]
+    }
+  ]
+}
