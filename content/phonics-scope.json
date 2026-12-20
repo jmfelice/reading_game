@@ -1,0 +1,51 @@
+{
+  "solYear": 2024,
+  "notes": "Posted K-2 phonics scope for content checks. Example pages must stay inside the grade's taught patterns plus the posted irregular and high-frequency words. Grades 3-5 do not use this gate.",
+  "grades": {
+    "K": {
+      "taughtPatterns": [
+        "letter-names",
+        "consonant-sounds",
+        "short-vowels",
+        "cvc",
+        "cv",
+        "vc",
+        "digraphs-ch-sh-th-wh"
+      ],
+      "irregularWords": ["the", "a", "I", "to", "of"],
+      "highFrequencyWords": ["see", "is", "on", "in", "and", "can", "me", "we"]
+    },
+    "1": {
+      "taughtPatterns": [
+        "short-vowels",
+        "closed-syllables",
+        "blends",
+        "digraphs",
+        "long-vowels",
+        "open-syllables",
+        "cvce",
+        "vowel-teams",
+        "r-controlled",
+        "two-syllable-basic"
+      ],
+      "irregularWords": ["the", "a", "I", "to", "of", "said", "was", "are", "you", "they"],
+      "highFrequencyWords": ["see", "is", "on", "in", "and", "can", "has", "his", "her", "for"]
+    },
+    "2": {
+      "taughtPatterns": [
+        "short-vowels",
+        "closed-syllables",
+        "open-syllables",
+        "blends",
+        "digraphs",
+        "trigraphs",
+        "vowel-teams",
+        "r-controlled",
+        "syllable-types",
+        "common-affixes"
+      ],
+      "irregularWords": ["the", "a", "I", "to", "of", "said", "was", "are", "you", "they", "been", "who"],
+      "highFrequencyWords": ["see", "finds", "in", "on", "and", "map", "from", "with", "this", "that"]
+    }
+  }
+}

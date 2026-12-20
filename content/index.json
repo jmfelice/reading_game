@@ -1,0 +1,98 @@
+{
+  "$schema": "./schema/content-pack.schema.json",
+  "solYear": 2024,
+  "grades": ["K", "1", "2", "3", "4", "5"],
+  "islands": [
+    {
+      "id": "letter-lagoon",
+      "name": "Letter Lagoon",
+      "grade": "K",
+      "chapter": 1,
+      "storyBeat": "letter-lagoon-first-marks"
+    },
+    {
+      "id": "sound-shore",
+      "name": "Sound Shore",
+      "grade": "1",
+      "chapter": 2,
+      "storyBeat": "sound-shore-voices-return"
+    },
+    {
+      "id": "blend-bay",
+      "name": "Blend Bay",
+      "grade": "2",
+      "chapter": 3,
+      "storyBeat": "blend-bay-washed-up-map"
+    },
+    {
+      "id": "story-grove",
+      "name": "Story Grove",
+      "grade": "3",
+      "chapter": 4,
+      "storyBeat": "story-grove-tangled-tales"
+    },
+    {
+      "id": "evidence-ridge",
+      "name": "Evidence Ridge",
+      "grade": "4",
+      "chapter": 5,
+      "storyBeat": "evidence-ridge-two-accounts"
+    },
+    {
+      "id": "theme-peak",
+      "name": "Theme Peak",
+      "grade": "5",
+      "chapter": 6,
+      "storyBeat": "theme-peak-why-keepers"
+    }
+  ],
+  "storyBeats": [
+    {
+      "id": "harbor-welcome",
+      "summary": "Pip meets the child at the home harbor and asks for help restoring the Keeper's Book."
+    },
+    {
+      "id": "letter-lagoon-first-marks",
+      "summary": "The child learns the marks and sounds that make a page readable, and lights the first small lanterns."
+    },
+    {
+      "id": "sound-shore-voices-return",
+      "summary": "Voices return to the shore as the child blends sounds into words and reads the shore's first pages."
+    },
+    {
+      "id": "blend-bay-washed-up-map",
+      "summary": "A washed-up map can be followed only by reading it; the fox-and-map story is one page of this chapter."
+    },
+    {
+      "id": "story-grove-tangled-tales",
+      "summary": "The grove's tales are tangled; the child reads them, finds what happened, and says what the tale is about."
+    },
+    {
+      "id": "evidence-ridge-two-accounts",
+      "summary": "Two accounts of the same event disagree; the child finds the lines that show what is true."
+    },
+    {
+      "id": "theme-peak-why-keepers",
+      "summary": "The last pages explain why the isles need keepers; the child traces the theme and helps relight the harbor lantern."
+    },
+    {
+      "id": "harbor-library-free-page",
+      "summary": "After one required page is restored, the harbor library opens one free page at the child's level."
+    }
+  ],
+  "challengeTypes": [
+    "sound-trail",
+    "page-read",
+    "glow-read",
+    "word-chest",
+    "meaning-check",
+    "review-gate",
+    "library-page"
+  ],
+  "collections": {
+    "skills": "skills.json",
+    "exampleStories": "examples/stories.json",
+    "exampleChallenges": "examples/challenges.json",
+    "phonicsScope": "phonics-scope.json"
+  }
+}

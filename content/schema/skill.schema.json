@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lantern-isles.local/content/schema/skill.schema.json",
+  "title": "Lantern Isles skill record",
+  "description": "One trackable 2024 Virginia English reading skill. Progress later stores not started, practicing, or secure against this record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "solYear",
+    "solCode",
+    "strand",
+    "grade",
+    "title",
+    "summary",
+    "learningGoals",
+    "typicalChallengeTypes",
+    "islands"
+  ],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "kind": { "const": "skill" },
+    "solYear": { "const": 2024 },
+    "solCode": { "$ref": "common.schema.json#/$defs/solCode" },
+    "strand": { "$ref": "common.schema.json#/$defs/strand" },
+    "grade": { "$ref": "common.schema.json#/$defs/grade" },
+    "title": { "type": "string", "minLength": 1 },
+    "summary": {
+      "description": "Short parent-facing description of the skill. This is not an official SOL score.",
+      "type": "string",
+      "minLength": 1
+    },
+    "learningGoals": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/learningGoal" }
+    },
+    "typicalChallengeTypes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/challengeType" }
+    },
+    "islands": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/islandId" }
+    },
+    "storyBeats": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/storyBeatId" }
+    },
+    "indicators": {
+      "description": "Optional lettered SOL indicators, such as DSR A for fluency.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["letter", "summary"],
+        "properties": {
+          "letter": { "type": "string", "pattern": "^[A-E]$" },
+          "summary": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

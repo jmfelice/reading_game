@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lantern-isles.local/content/schema/story.schema.json",
+  "title": "Lantern Isles story record",
+  "description": "A Keeper's Book page or library page. Challenges point at this record for passage text, vocabulary, audio, and decodable constraints.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "grade",
+    "island",
+    "chapter",
+    "storyBeat",
+    "pageBeat",
+    "title",
+    "textType",
+    "genre",
+    "passage",
+    "vocabulary",
+    "decodable",
+    "audioCues",
+    "challengeTypes",
+    "solCodes",
+    "skillIds"
+  ],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "kind": { "const": "story" },
+    "grade": { "$ref": "common.schema.json#/$defs/grade" },
+    "island": { "$ref": "common.schema.json#/$defs/islandId" },
+    "chapter": {
+      "description": "0 is the home harbor. Chapters 1-6 match the six grade islands.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "pageNumber": {
+      "description": "Required island page number. Omit or null for a Library Page.",
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "cluster": {
+      "description": "Page cluster on the island path. A Review Gate follows about every fourth page.",
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "storyBeat": { "$ref": "common.schema.json#/$defs/storyBeatId" },
+    "pageBeat": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "textType": { "$ref": "common.schema.json#/$defs/textType" },
+    "genre": { "type": "string", "minLength": 1 },
+    "passage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "tappableWords"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "pairedText": {
+          "description": "Second short text when a later grade compares two accounts.",
+          "type": "string"
+        },
+        "sentences": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "tappableWords": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/vocabularyItem" }
+        }
+      }
+    },
+    "vocabulary": {
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/vocabularyItem" }
+    },
+    "decodable": { "$ref": "common.schema.json#/$defs/decodableConstraints" },
+    "audioCues": { "$ref": "common.schema.json#/$defs/audioCues" },
+    "challengeTypes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/challengeType" }
+    },
+    "solCodes": { "$ref": "common.schema.json#/$defs/solCodes" },
+    "skillIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/id" }
+    },
+    "libraryPage": {
+      "description": "True when this story is optional free reading in the harbor library.",
+      "type": "boolean"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "grade": { "enum": ["K", "1", "2"] } },
+        "required": ["grade"]
+      },
+      "then": {
+        "properties": {
+          "decodable": {
+            "properties": { "required": { "const": true } },
+            "required": ["required"]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "island": { "const": "home-harbor" } },
+        "required": ["island"]
+      },
+      "then": {
+        "properties": {
+          "libraryPage": { "const": true },
+          "storyBeat": { "const": "harbor-library-free-page" },
+          "challengeTypes": {
+            "contains": { "const": "library-page" }
+          }
+        },
+        "required": ["libraryPage"]
+      }
+    }
+  ]
+}
