@@ -1,0 +1,56 @@
+import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
+
+type ProfilePickerProps = {
+  childrenSaves: ChildSave[]
+  onAddChild: () => void
+  onPickChild: (childId: string) => void
+}
+
+export function ProfilePicker({
+  childrenSaves,
+  onAddChild,
+  onPickChild,
+}: ProfilePickerProps) {
+  return (
+    <section className="panel" aria-labelledby="picker-heading">
+      <p className="eyebrow">Who is reading?</p>
+      <h1 id="picker-heading">Lantern Isles</h1>
+      <p className="lede">
+        Tap your picture. Each child keeps a separate save on this device.
+      </p>
+
+      {childrenSaves.length === 0 ? (
+        <p className="empty-note">A grown-up can add the first child to start.</p>
+      ) : (
+        <ul className="profile-list">
+          {childrenSaves.map((child) => {
+            const avatar = avatarById(child.avatar)
+            return (
+              <li key={child.id}>
+                <button
+                  className="profile-card"
+                  type="button"
+                  onClick={() => onPickChild(child.id)}
+                >
+                  <span className="glyph" aria-hidden="true">
+                    {avatar.glyph}
+                  </span>
+                  <span className="profile-copy">
+                    <strong>{child.nickname}</strong>
+                    <span>{GRADE_LABELS[child.grade]}</span>
+                  </span>
+                </button>
+              </li>
+            )
+          })}
+        </ul>
+      )}
+
+      <div className="actions">
+        <button className="primary" type="button" onClick={onAddChild}>
+          Add a child
+        </button>
+      </div>
+    </section>
+  )
+}

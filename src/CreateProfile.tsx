@@ -1,0 +1,127 @@
+import { useState, type FormEvent } from 'react'
+import {
+  AVATARS,
+  GRADES,
+  GRADE_LABELS,
+  NICKNAME_MAX_LENGTH,
+  nicknameError,
+  type AvatarId,
+  type Grade,
+} from './profile.ts'
+
+type CreateProfileProps = {
+  onCancel: () => void
+  onCreate: (input: { nickname: string; avatar: AvatarId; grade: Grade }) => Promise<void>
+}
+
+export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
+  const [nickname, setNickname] = useState('')
+  const [avatar, setAvatar] = useState<AvatarId>('fox')
+  const [grade, setGrade] = useState<Grade | null>(null)
+  const [error, setError] = useState<string | null>(null)
+  const [saving, setSaving] = useState(false)
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+
+    const nameProblem = nicknameError(nickname)
+    if (nameProblem) {
+      setError(nameProblem)
+      return
+    }
+
+    if (!grade) {
+      setError('Please choose a grade.')
+      return
+    }
+
+    setSaving(true)
+    setError(null)
+
+    try {
+      await onCreate({ nickname: nickname.trim(), avatar, grade })
+    } catch (caught: unknown) {
+      setError(caught instanceof Error ? caught.message : 'Could not save this child.')
+      setSaving(false)
+    }
+  }
+
+  return (
+    <section className="panel" aria-labelledby="create-heading">
+      <p className="eyebrow">Grown-up setup</p>
+      <h1 id="create-heading">Add a child</h1>
+      <p className="lede">
+        Use a nickname, a picture, and a grade. No email, account, or real full
+        name is needed.
+      </p>
+
+      <form className="create-form" onSubmit={handleSubmit}>
+        <label className="field">
+          <span>Nickname</span>
+          <input
+            name="nickname"
+            value={nickname}
+            maxLength={NICKNAME_MAX_LENGTH}
+            autoComplete="off"
+            autoCapitalize="words"
+            spellCheck={false}
+            placeholder="Maya"
+            onChange={(event) => setNickname(event.target.value)}
+          />
+        </label>
+
+        <fieldset className="choice-set">
+          <legend>Avatar</legend>
+          <div className="choice-grid avatars">
+            {AVATARS.map((option) => (
+              <button
+                key={option.id}
+                type="button"
+                className={option.id === avatar ? 'choice selected' : 'choice'}
+                aria-pressed={option.id === avatar}
+                onClick={() => setAvatar(option.id)}
+              >
+                <span className="glyph" aria-hidden="true">
+                  {option.glyph}
+                </span>
+                <span>{option.label}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset className="choice-set">
+          <legend>Grade</legend>
+          <div className="choice-grid grades">
+            {GRADES.map((option) => (
+              <button
+                key={option}
+                type="button"
+                className={option === grade ? 'choice selected' : 'choice'}
+                aria-pressed={option === grade}
+                onClick={() => setGrade(option)}
+              >
+                {GRADE_LABELS[option]}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        {error ? (
+          <p className="form-error" role="alert">
+            {error}
+          </p>
+        ) : null}
+
+        <div className="actions">
+          <button className="primary" type="submit" disabled={saving}>
+            {saving ? 'Saving…' : 'Save child'}
+          </button>
+          <button className="secondary" type="button" onClick={onCancel} disabled={saving}>
+            Back
+          </button>
+        </div>
+      </form>
+    </section>
+  )
+}
