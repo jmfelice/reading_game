@@ -177,9 +177,13 @@ Every question needs at least one `solCodes` entry. Meaning Check and Review Gat
 - `schema/content-pack.schema.json` pack index
 - `skills.json` K-5 skill catalog
 - `phonics-scope.json` posted K-2 patterns and word lists
-- `examples/stories.json` sample pages for grades K-5, including one informational page and one library page
-- `examples/challenges.json` sample nodes covering all seven challenge types
+- `examples/stories.json` sample pages for kindergarten, grade 1, and grades 3-5, plus the grade 2 library page
+- `examples/challenges.json` sample nodes for those grades and the library page
+- `blend-bay/stories.json` the 12-page grade 2 Blend Bay chapter
+- `blend-bay/challenges.json` Blend Bay Sound Trail, Page Read, Word Chest, Meaning Check, Glow Read, and Review Gate nodes
+- `grade2-phonics.mjs` grade 2 pattern and posted-word check
+- `build-blend-bay.mjs` writes the Blend Bay records
 - `index.json` pack index
 - `check-content.mjs` content check
 
-The example set is a schema sample, not a full grade chapter. A later content pass can add the rest of each island in the same shapes.
+Blend Bay is the first full grade chapter. Other grades still use sample pages until their islands are filled. Grade 2 pages, questions, and Review Gate pages must stay inside the posted taught patterns plus the posted irregular and high-frequency words.

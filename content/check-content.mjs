@@ -10,6 +10,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { untaughtGradeTwoWords } from "./grade2-phonics.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const errors = [];
@@ -112,8 +113,15 @@ function checkK2Passage(story, text, label) {
 
 const index = load("index.json");
 const skillsPack = load("skills.json");
-const storiesPack = load("examples/stories.json");
-const challengesPack = load("examples/challenges.json");
+const storiesPack = {
+  records: [...(load("examples/stories.json").records || []), ...(load("blend-bay/stories.json").records || [])],
+};
+const challengesPack = {
+  records: [
+    ...(load("examples/challenges.json").records || []),
+    ...(load("blend-bay/challenges.json").records || []),
+  ],
+};
 const phonics = load("phonics-scope.json");
 
 if (index.solYear !== 2024) fail("index.json must target the 2024 SOL");
@@ -206,6 +214,16 @@ for (const story of stories) {
   checkK2Passage(story, story.passage?.text, `story ${story.id} passage`);
   if (story.passage?.pairedText) {
     checkK2Passage(story, story.passage.pairedText, `story ${story.id} paired text`);
+  }
+  if (story.grade === "2") {
+    for (const word of untaughtGradeTwoWords(story.passage?.text, phonics)) {
+      fail(`story ${story.id} passage uses untaught grade 2 word "${word}"`);
+    }
+    for (const word of story.decodable?.allowedWords || []) {
+      if (untaughtGradeTwoWords(word, phonics).length) {
+        fail(`story ${story.id} allowed word "${word}" is outside grade 2 patterns and posted words`);
+      }
+    }
   }
   if (story.libraryPage && story.island !== "home-harbor") {
     fail(`library story ${story.id} must use home-harbor`);
@@ -339,6 +357,11 @@ for (const challenge of challenges) {
         }
       }
     }
+    if (challenge.grade === "2") {
+      for (const word of untaughtGradeTwoWords(challenge.payload?.newPageText, phonics)) {
+        fail(`review-gate ${challenge.id} new page uses untaught grade 2 word "${word}"`);
+      }
+    }
   }
 }
 
@@ -348,6 +371,48 @@ for (const type of CHALLENGE_TYPES) {
 
 for (const grade of ["K", "1", "2"]) {
   if (!phonics.grades?.[grade]) fail(`phonics-scope.json is missing grade ${grade}`);
+}
+
+const blendBayStories = stories.filter((story) => story.island === "blend-bay");
+const blendBayPages = blendBayStories.filter((story) => !story.libraryPage);
+if (blendBayPages.length !== 12) {
+  fail(`Blend Bay chapter must have 12 pages, found ${blendBayPages.length}`);
+}
+if (!blendBayPages.some((story) => story.textType === "literary") || !blendBayPages.some((story) => story.textType === "informational")) {
+  fail("Blend Bay chapter must mix literary and informational pages");
+}
+const blendBayGates = challenges.filter(
+  (challenge) => challenge.island === "blend-bay" && challenge.challengeType === "review-gate",
+);
+if (blendBayGates.length !== 3) {
+  fail(`Blend Bay chapter must have a Review Gate after every fourth page, found ${blendBayGates.length}`);
+}
+for (const page of blendBayPages) {
+  for (const type of ["sound-trail", "page-read", "word-chest", "meaning-check", "glow-read"]) {
+    if (!challenges.some((challenge) => challenge.storyId === page.id && challenge.challengeType === type)) {
+      fail(`Blend Bay page ${page.id} is missing ${type}`);
+    }
+  }
+}
+for (const challenge of challenges.filter((item) => item.grade === "2" && item.island === "blend-bay")) {
+  const texts = [
+    challenge.prompt,
+    ...(challenge.questions || []).flatMap((question) => [
+      question.prompt,
+      ...(question.choices || []).map((choice) => choice.label),
+    ]),
+    ...(challenge.payload?.items || []).flatMap((item) => [
+      item.task,
+      item.target,
+      ...(item.choices || []).map((choice) => choice.label),
+    ]),
+    challenge.payload?.twinPassage,
+  ];
+  for (const text of texts) {
+    for (const word of untaughtGradeTwoWords(text, phonics)) {
+      fail(`challenge ${challenge.id} uses untaught grade 2 word "${word}"`);
+    }
+  }
 }
 
 if (errors.length) {

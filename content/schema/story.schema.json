@@ -55,6 +55,10 @@
       "additionalProperties": false,
       "required": ["text", "tappableWords"],
       "properties": {
+        "heading": {
+          "description": "Optional informational heading the child can use on the page.",
+          "type": ["string", "null"]
+        },
         "text": { "type": "string", "minLength": 1 },
         "pairedText": {
           "description": "Second short text when a later grade compares two accounts.",

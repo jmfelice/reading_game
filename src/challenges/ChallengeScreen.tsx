@@ -330,7 +330,11 @@ function GlowReadPlay({
     challenge.payload.passageSource === 'twin-passage' && challenge.payload.twinPassage
       ? challenge.payload.twinPassage
       : (story?.passageText ?? '')
-  const totalWords = passageWordCount(passage)
+  const displayPassage =
+    story?.heading && passage.startsWith(story.heading)
+      ? passage.slice(story.heading.length).trim()
+      : passage
+  const totalWords = passageWordCount(displayPassage)
   const [startedAt, setStartedAt] = useState<number | null>(null)
   const [missed, setMissed] = useState<number[]>([])
 
@@ -592,7 +596,7 @@ function ReviewGatePlay({
             comprehension: score,
             creatureId:
               allQuestionsCorrect(score) && challenge.payload.revealsCreature
-                ? `${challenge.island}-creature`
+                ? `${challenge.id}-creature`
                 : null,
           }
           if (allQuestionsCorrect(score)) {
