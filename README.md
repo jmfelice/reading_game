@@ -1,6 +1,6 @@
 # Lantern Isles
 
-A browser reading game for Virginia children in kindergarten through grade 5. This repository currently contains local profiles, the Keeper's Book opening, the world map, and a map-to-challenge-to-map session loop.
+A browser reading game for Virginia children in kindergarten through grade 5. This repository currently contains local profiles, the Keeper's Book opening, the world map, the map-to-challenge-to-map session loop, and the six challenge types plus Library Page.
 
 ## Run locally
 
@@ -8,7 +8,7 @@ A browser reading game for Virginia children in kindergarten through grade 5. Th
 2. In this repository, run `npm install`.
 3. Run `npm run dev` and open the address the command prints, usually `http://localhost:5173`.
 4. For a production check, run `npm run build` and then `npm run preview`.
-5. Run `npm test` to check the unlock rules, and `node content/check-content.mjs` to check the content pack.
+5. Run `npm test` to check unlock rules and challenge scoring, and `node content/check-content.mjs` to check the content pack.
 
 Local play does not need GitHub. GitHub Pages publishing comes later, after local play works.
 
@@ -20,9 +20,19 @@ Each child's save stays in the browser: nickname, avatar, grade, map position, u
 
 ## Map and session loop
 
-After a child is picked, Pip opens the Keeper's Book, then the world map. The child can enter an open island, tap a glowing challenge node, finish a placeholder challenge, and return to the same map spot. Locked nodes stay visible and dim. Unlocks follow reading progress and save on that child's profile.
+After a child is picked, Pip opens the Keeper's Book, then the world map. The child can enter an open island, tap a glowing challenge node, play that reading challenge, and return to the same map spot. Locked nodes stay visible and dim. Unlocks follow reading progress and save on that child's profile.
 
-Challenge screens in this step are placeholders. The full six challenge experiences, grade page sets, parent view, and GitHub Pages come later.
+Each node asks one reading job:
+
+- **Sound Trail** matches a sound, blends a word, or reads the taught pattern.
+- **Page Read** follows a Keeper's Book page, lets the child tap a glowing word, and asks one meaning check.
+- **Word Chest** uses 3 to 5 story words in a new sentence.
+- **Meaning Check** asks what the page said. Comprehension is the pass condition.
+- **Glow Read** rereads a page the child already understands and records words correct per minute. Speed does not unlock the next node.
+- **Review Gate** reads a new short page and answers mixed questions. A miss keeps the gate closed.
+- **Library Page** is optional free reading after one required page is restored that day.
+
+Full grade page sets, the parent view, and GitHub Pages come later.
 
 ## Content
 

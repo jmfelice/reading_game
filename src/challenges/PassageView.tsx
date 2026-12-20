@@ -1,0 +1,135 @@
+import { useMemo, useState } from 'react'
+import { glowingWords, kidMeaningForWord, type StoryRecord } from '../content.ts'
+import { tokenizePassage } from '../scoring.ts'
+import { speakText } from '../speech.ts'
+
+type PassageViewProps = {
+  story?: StoryRecord
+  text: string
+  pairedText?: string
+  highlightWords: boolean
+  tappableVocabulary: boolean
+  extraGlowWords?: string[]
+  missedWordIndexes?: number[]
+  markMisses?: boolean
+  onToggleMiss?: (index: number) => void
+  onWordMet?: (word: string) => void
+  speakerLabel?: string
+}
+
+export function PassageView({
+  story,
+  text,
+  pairedText,
+  highlightWords,
+  tappableVocabulary,
+  extraGlowWords = [],
+  missedWordIndexes = [],
+  markMisses = false,
+  onToggleMiss,
+  onWordMet,
+  speakerLabel = 'Listen',
+}: PassageViewProps) {
+  const tokens = useMemo(() => tokenizePassage(text), [text])
+  const wordIndexes = tokens
+    .map((token, index) => (token.isWord ? index : -1))
+    .filter((index) => index >= 0)
+  const glow = glowingWords(story, extraGlowWords)
+  const firstGlowIndex = new Map<string, number>()
+  tokens.forEach((token, index) => {
+    if (token.isWord && glow.has(token.word) && !firstGlowIndex.has(token.word)) {
+      firstGlowIndex.set(token.word, index)
+    }
+  })
+  const [activeWord, setActiveWord] = useState(0)
+  const [meaning, setMeaning] = useState<string | null>(null)
+  const currentTokenIndex = wordIndexes[Math.min(activeWord, Math.max(wordIndexes.length - 1, 0))]
+
+  function handleWordTap(tokenIndex: number, word: string) {
+    if (markMisses) {
+      onToggleMiss?.(tokenIndex)
+      return
+    }
+
+    if (!tappableVocabulary || !glow.has(word)) {
+      return
+    }
+
+    const kidMeaning = kidMeaningForWord(story, word) ?? `${word} is a story word.`
+    setMeaning(kidMeaning)
+    onWordMet?.(word)
+  }
+
+  return (
+    <div className="book-page passage-page">
+      {story ? (
+        <p>
+          <strong>{story.title}</strong>
+        </p>
+      ) : null}
+
+      <p className="passage-text" data-testid="passage-text">
+        {tokens.map((token, index) => {
+          if (!token.isWord) {
+            return <span key={`${token.text}-${index}`}>{token.text}</span>
+          }
+
+          const glowing = tappableVocabulary && glow.has(token.word)
+          const highlighted = highlightWords && index === currentTokenIndex
+          const missed = missedWordIndexes.includes(index)
+          const className = [
+            'passage-word',
+            glowing ? 'glow' : '',
+            highlighted ? 'lit-word' : '',
+            missed ? 'missed-word' : '',
+          ]
+            .filter(Boolean)
+            .join(' ')
+
+          return (
+            <button
+              key={`${token.word}-${index}`}
+              className={className}
+              type="button"
+              data-testid={
+                glowing && firstGlowIndex.get(token.word) === index ? `vocab-${token.word}` : undefined
+              }
+              onClick={() => handleWordTap(index, token.word)}
+            >
+              {token.text}
+            </button>
+          )
+        })}
+      </p>
+
+      {pairedText ? <p className="paired-text">{pairedText}</p> : null}
+
+      {meaning ? (
+        <p className="word-meaning" data-testid="word-meaning" role="status">
+          {meaning}
+        </p>
+      ) : null}
+
+      <div className="actions passage-actions">
+        <button
+          className="secondary"
+          type="button"
+          data-testid="speak-passage"
+          onClick={() => speakText([text, pairedText].filter(Boolean).join(' '))}
+        >
+          {speakerLabel}
+        </button>
+        {highlightWords && wordIndexes.length > 0 ? (
+          <button
+            className="secondary"
+            type="button"
+            data-testid="next-word"
+            onClick={() => setActiveWord((current) => Math.min(current + 1, wordIndexes.length - 1))}
+          >
+            Next word
+          </button>
+        ) : null}
+      </div>
+    </div>
+  )
+}

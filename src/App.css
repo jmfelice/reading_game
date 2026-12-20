@@ -161,6 +161,14 @@ h1 {
   color: #fff8ea;
 }
 
+.answer-choices .choice,
+.picture-choices .choice {
+  min-height: 3.6rem;
+  background: #fff8ea;
+  color: #1c5e68;
+  font-size: 1.2rem;
+}
+
 .choice.selected {
   background: #fff8ea;
   color: #1c5e68;
@@ -240,6 +248,11 @@ h1 {
 
 .book-page p {
   margin: 0;
+}
+
+.book-page .secondary {
+  background: #1c5e68;
+  color: #fff8ea;
 }
 
 .map-header {
@@ -339,6 +352,78 @@ h1 {
   padding-left: 1.2rem;
   color: #fff8ea;
   font-size: 1.15rem;
+}
+
+.challenge-tools {
+  margin-bottom: 1.25rem;
+}
+
+.passage-text {
+  font-size: 1.35rem;
+  line-height: 1.7;
+}
+
+.passage-word {
+  display: inline;
+  margin: 0;
+  padding: 0.05rem 0.12rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.passage-word.glow {
+  color: #9a5b00;
+  background: #ffe7a8;
+  box-shadow: 0 0 0 2px #f4c56a;
+}
+
+.passage-word.lit-word {
+  background: #f4c56a;
+  color: #1c3f46;
+}
+
+.passage-word.missed-word {
+  background: #f6c7b8;
+  color: #7a2e22;
+}
+
+.word-meaning,
+.paired-text,
+.trail-progress,
+.quiet-note {
+  margin: 0;
+}
+
+.word-meaning {
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.8rem;
+  background: #fff4d4;
+}
+
+.question-block {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0 0 1.25rem;
+}
+
+.question-block h2 {
+  margin: 0;
+  color: #fff8ea;
+  font-size: 1.45rem;
+}
+
+.answer-choices,
+.picture-choices {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.picture-hint {
+  font-size: 1rem;
+  text-transform: capitalize;
 }
 
 @media (max-width: 36rem) {

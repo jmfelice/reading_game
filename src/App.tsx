@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { ChallengePlaceholder } from './ChallengePlaceholder.tsx'
+import { ChallengeScreen } from './challenges/ChallengeScreen.tsx'
+import type { ChallengePlayDetails } from './scoring.ts'
 import { CreateProfile } from './CreateProfile.tsx'
 import { IslandMap } from './IslandMap.tsx'
 import { KeepersBook } from './KeepersBook.tsx'
@@ -302,13 +303,23 @@ function App() {
     setPipLine(pipLockedNodeLine(neededTitle))
   }
 
-  async function finishChallenge(outcome: 'complete' | 'miss' | 'leave') {
+  async function finishChallenge(
+    outcome: 'complete' | 'miss' | 'leave',
+    details?: ChallengePlayDetails,
+  ) {
     const child = currentChild()
     if (!pack || !child || playView.kind !== 'challenge') {
       return
     }
 
-    const applied = applyChallengeOutcome(pack, child, playView.challengeId, outcome)
+    const applied = applyChallengeOutcome(
+      pack,
+      child,
+      playView.challengeId,
+      outcome,
+      undefined,
+      details,
+    )
     await persistChild(applied.child)
 
     if (applied.restoredPageId) {
@@ -441,18 +452,18 @@ function App() {
       ) : null}
 
       {screen === 'play' && pack && activeChild && playView.kind === 'challenge' ? (
-        <ChallengePlaceholder
+        <ChallengeScreen
           pack={pack}
           child={activeChild}
           challengeId={playView.challengeId}
           onLeave={() => {
             void finishChallenge('leave')
           }}
-          onFinish={() => {
-            void finishChallenge('complete')
+          onFinish={(details) => {
+            void finishChallenge('complete', details)
           }}
-          onMiss={() => {
-            void finishChallenge('miss')
+          onMiss={(details) => {
+            void finishChallenge('miss', details)
           }}
         />
       ) : null}
