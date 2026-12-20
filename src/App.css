@@ -443,6 +443,16 @@ h1 {
   text-transform: capitalize;
 }
 
+.picture-choices .choice {
+  min-height: 7.5rem;
+  gap: 0.45rem;
+}
+
+.picture-glyph {
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
 @media (max-width: 36rem) {
   .avatars,
   .grades,

@@ -11,6 +11,7 @@ import {
 import { avatarById, type ChildSave } from './profile.ts'
 import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
+import { speakText } from './speech.ts'
 
 type IslandMapProps = {
   pack: ContentPack
@@ -85,6 +86,14 @@ export function IslandMap({
     currentNodeRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' })
   }, [child.progress.currentMapNode, islandId])
 
+  const spokenPip = pipLine ?? defaultPip
+  const early = child.grade === 'K' || child.grade === '1'
+  useEffect(() => {
+    if (early) {
+      speakText(spokenPip)
+    }
+  }, [early, spokenPip])
+
   return (
     <section className="map-shell" aria-labelledby="island-heading" data-testid="island-map">
       <header className="map-header">
@@ -101,8 +110,13 @@ export function IslandMap({
       </header>
 
       <p className="pip-line" data-testid="pip-line" role="status">
-        Pip: {pipLine ?? defaultPip}
+        Pip: {spokenPip}
       </p>
+      {early ? (
+        <button className="secondary" type="button" data-testid="speak-pip" onClick={() => speakText(spokenPip)}>
+          Hear Pip
+        </button>
+      ) : null}
 
       {nodes.length === 0 ? (
         <p className="empty-note">This path has no sample challenges yet.</p>

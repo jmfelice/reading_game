@@ -23,6 +23,10 @@ function loadPack(): ContentPack {
     'content/examples/challenges.json',
     'content/blend-bay/stories.json',
     'content/blend-bay/challenges.json',
+    'content/letter-lagoon/stories.json',
+    'content/letter-lagoon/challenges.json',
+    'content/sound-shore/stories.json',
+    'content/sound-shore/challenges.json',
   ].map((path) => ({
     path: `../${path}`,
     data: JSON.parse(readFileSync(join(root, path), 'utf8')) as unknown,

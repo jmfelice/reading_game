@@ -1,0 +1,5756 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "challenge-1-p1-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p1-rain-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-1-p1-sound-trail",
+      "orderOnPath": 1,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "opensNodes": [
+          "challenge-1-p1-page-read"
+        ],
+        "notes": "First node on Sound Shore is open."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p1-trail-rain",
+            "task": "Blend and read the vowel-team word.",
+            "target": "rain",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "rain-0",
+                "label": "rain",
+                "correct": true,
+                "pictureHint": "rain"
+              },
+              {
+                "id": "ran-1",
+                "label": "ran",
+                "correct": false,
+                "pictureHint": "ran"
+              },
+              {
+                "id": "run-2",
+                "label": "run",
+                "correct": false,
+                "pictureHint": "run"
+              }
+            ]
+          },
+          {
+            "id": "1-p1-trail-ship",
+            "task": "Read the word with sh.",
+            "target": "ship",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ship-0",
+                "label": "ship",
+                "correct": true,
+                "pictureHint": "ship"
+              },
+              {
+                "id": "sip-1",
+                "label": "sip",
+                "correct": false,
+                "pictureHint": "sip"
+              },
+              {
+                "id": "shop-2",
+                "label": "shop",
+                "correct": false,
+                "pictureHint": "shop"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p1-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p1-rain-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-1-p1-page-read",
+      "orderOnPath": 2,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.1",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-1",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p1-word-chest",
+          "challenge-1-p1-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p1-page-check",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What hits the ship?",
+          "spokenPrompt": "What hits the ship?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the rain",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p1-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p1-rain-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-1-p1-word-chest",
+      "orderOnPath": 3,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p1-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p1-chest-rain",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rain is water that falls from ____.",
+          "spokenPrompt": "Rain is water that falls from ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "clouds",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p1-chest-ship",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A ship is a ____ that can carry people.",
+          "spokenPrompt": "A ship is a ____ that can carry people.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "boat",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "fox",
+              "correct": false,
+              "pictureHint": "fox"
+            }
+          ]
+        },
+        {
+          "id": "1-p1-chest-sand",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Sand is on the ____.",
+          "spokenPrompt": "Sand is on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "beach",
+              "correct": true,
+              "pictureHint": "sand"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "rain",
+          "ship",
+          "sand"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p1-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p1-rain-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-1-p1-meaning-check",
+      "orderOnPath": 4,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p1-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p1-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p1-meaning-1",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What hits the ship?",
+          "spokenPrompt": "What hits the ship?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the rain",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong",
+              "label": "Pip",
+              "correct": false,
+              "pictureHint": "fox"
+            }
+          ]
+        },
+        {
+          "id": "1-p1-meaning-2",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Where is Pip?",
+          "spokenPrompt": "Where is Pip?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on the sand",
+              "correct": true,
+              "pictureHint": "sand"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-1-p1-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p1-rain-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-1-p1-glow-read",
+      "orderOnPath": 5,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p1-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p2-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p2-what-rain-is",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-1-p2-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p1-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p2-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p2-trail-cloud",
+            "task": "Read the vowel-team word.",
+            "target": "cloud",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "cloud-0",
+                "label": "cloud",
+                "correct": true,
+                "pictureHint": "cloud"
+              },
+              {
+                "id": "clad-1",
+                "label": "clad",
+                "correct": false,
+                "pictureHint": "clad"
+              },
+              {
+                "id": "click-2",
+                "label": "click",
+                "correct": false,
+                "pictureHint": "click"
+              }
+            ]
+          },
+          {
+            "id": "1-p2-trail-water",
+            "task": "Read the two-part word.",
+            "target": "water",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "water-0",
+                "label": "water",
+                "correct": true,
+                "pictureHint": "water"
+              },
+              {
+                "id": "waiter-1",
+                "label": "waiter",
+                "correct": false,
+                "pictureHint": "waiter"
+              },
+              {
+                "id": "winter-2",
+                "label": "winter",
+                "correct": false,
+                "pictureHint": "winter"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p2-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p2-what-rain-is",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-1-p2-page-read",
+      "orderOnPath": 7,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RI.1",
+        "1.RI.2",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p2-word-chest",
+          "challenge-1-p2-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p2-page-check",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is rain?",
+          "spokenPrompt": "What is rain?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "water from a cloud",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong-a",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p2-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p2-what-rain-is",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-1-p2-word-chest",
+      "orderOnPath": 8,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p2-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p2-chest-cloud",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A cloud is a puff in the ____.",
+          "spokenPrompt": "A cloud is a puff in the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sky",
+              "correct": true,
+              "pictureHint": "cloud"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p2-chest-water",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rain is ____.",
+          "spokenPrompt": "Rain is ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "water",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p2-chest-rain",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rain can hit a ____.",
+          "spokenPrompt": "Rain can hit a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "ship",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "fox",
+              "correct": false,
+              "pictureHint": "fox"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "cloud",
+          "water",
+          "rain"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p2-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p2-what-rain-is",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-1-p2-meaning-check",
+      "orderOnPath": 9,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RI.1",
+        "1.RI.2",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p2-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p2-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p2-meaning-1",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rain Is Water",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong",
+              "label": "The Ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p2-meaning-2",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can rain hit?",
+          "spokenPrompt": "What can rain hit?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a ship",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "a fox",
+              "correct": false,
+              "pictureHint": "fox"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-1-p2-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p2-what-rain-is",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-1-p2-glow-read",
+      "orderOnPath": 10,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p2-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p3-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p3-note-sand",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-1-p3-sound-trail",
+      "orderOnPath": 11,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p2-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p3-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p3-trail-note",
+            "task": "Read the silent-e word.",
+            "target": "note",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "note-0",
+                "label": "note",
+                "correct": true,
+                "pictureHint": "note"
+              },
+              {
+                "id": "not-1",
+                "label": "not",
+                "correct": false,
+                "pictureHint": "not"
+              },
+              {
+                "id": "nut-2",
+                "label": "nut",
+                "correct": false,
+                "pictureHint": "nut"
+              }
+            ]
+          },
+          {
+            "id": "1-p3-trail-read",
+            "task": "Read the vowel-team word.",
+            "target": "read",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "read-0",
+                "label": "read",
+                "correct": true,
+                "pictureHint": "read"
+              },
+              {
+                "id": "red-1",
+                "label": "red",
+                "correct": false,
+                "pictureHint": "red"
+              },
+              {
+                "id": "rid-2",
+                "label": "rid",
+                "correct": false,
+                "pictureHint": "rid"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p3-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p3-note-sand",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-1-p3-page-read",
+      "orderOnPath": 12,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.1",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-1",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p3-word-chest",
+          "challenge-1-p3-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p3-page-check",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can Pip read?",
+          "spokenPrompt": "What can Pip read?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p3-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p3-note-sand",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-1-p3-word-chest",
+      "orderOnPath": 13,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p3-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p3-chest-note",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A note is a short written ____.",
+          "spokenPrompt": "A note is a short written ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "message",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p3-chest-read",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Read means to look at ____.",
+          "spokenPrompt": "Read means to look at ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "words",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p3-chest-sand",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The note is on the ____.",
+          "spokenPrompt": "The note is on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sand",
+              "correct": true,
+              "pictureHint": "sand"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "note",
+          "read",
+          "sand"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p3-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p3-note-sand",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-1-p3-meaning-check",
+      "orderOnPath": 14,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p3-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p3-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p3-meaning-1",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Who can read a note?",
+          "spokenPrompt": "Who can read a note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "a ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p3-meaning-2",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the note?",
+          "spokenPrompt": "Where is the note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on the sand",
+              "correct": true,
+              "pictureHint": "sand"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-1-p3-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p3-note-sand",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-1-p3-glow-read",
+      "orderOnPath": 15,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p3-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p4-a-note",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-1-p4-sound-trail",
+      "orderOnPath": 16,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p3-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p4-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p4-trail-shore",
+            "task": "Read the word with sh.",
+            "target": "shore",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "shore-0",
+                "label": "shore",
+                "correct": true,
+                "pictureHint": "shore"
+              },
+              {
+                "id": "sore-1",
+                "label": "sore",
+                "correct": false,
+                "pictureHint": "sore"
+              },
+              {
+                "id": "share-2",
+                "label": "share",
+                "correct": false,
+                "pictureHint": "share"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p4-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p4-a-note",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-1-p4-page-read",
+      "orderOnPath": 17,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RI.1",
+        "1.RI.2",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p4-word-chest",
+          "challenge-1-p4-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p4-page-check",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does a note have?",
+          "spokenPrompt": "What does a note have?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "words",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong-a",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p4-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p4-a-note",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-1-p4-word-chest",
+      "orderOnPath": 18,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p4-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p4-chest-note",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip can read the ____.",
+          "spokenPrompt": "Pip can read the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p4-chest-shore",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A shore is land beside the ____.",
+          "spokenPrompt": "A shore is land beside the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "water",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "fox",
+              "correct": false,
+              "pictureHint": "fox"
+            }
+          ]
+        },
+        {
+          "id": "1-p4-chest-words",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A note has ____ a keeper can read.",
+          "spokenPrompt": "A note has ____ a keeper can read.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "words",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "note",
+          "shore",
+          "words"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p4-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p4-a-note",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-1-p4-meaning-check",
+      "orderOnPath": 19,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RI.1",
+        "1.RI.2",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p4-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p4-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p4-meaning-1",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Note Has Words",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "Rain Is Water",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        },
+        {
+          "id": "1-p4-meaning-2",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Who can read the note?",
+          "spokenPrompt": "Who can read the note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "a ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-1-p4-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p4-a-note",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-1-p4-glow-read",
+      "orderOnPath": 20,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p4-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-cluster-1-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p4-a-note",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": null,
+      "cluster": 1,
+      "mapNodeId": "node-1-cluster-1-review-gate",
+      "orderOnPath": 21,
+      "prompt": "Read the new short page and tap the answers.",
+      "spokenPrompt": "Read the new short page and tap the answers.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.RI.1",
+        "1.RV.1",
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-ri-1",
+        "skill-1-rv-1",
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p1-meaning-check",
+          "challenge-1-p2-meaning-check",
+          "challenge-1-p3-meaning-check",
+          "challenge-1-p4-meaning-check"
+        ],
+        "retryChallengeId": "challenge-1-p3-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "1-gate-1-1",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Which word means a short written message?",
+          "spokenPrompt": "Which word means a short written message?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-gate-1-2",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the note?",
+          "spokenPrompt": "Where is the note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on the sand",
+              "correct": true,
+              "pictureHint": "sand"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        },
+        {
+          "id": "1-gate-1-3",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What hits the ship?",
+          "spokenPrompt": "What hits the ship?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the rain",
+              "correct": true,
+              "pictureHint": "rain"
+            },
+            {
+              "id": "wrong",
+              "label": "the fog",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-1-p1-rain-ship",
+          "story-1-p2-what-rain-is",
+          "story-1-p3-note-sand",
+          "story-1-p4-a-note"
+        ],
+        "newPageText": "Pip can read a note on the sand. The rain hits the ship.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-1-p5-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p5-dim-shore",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-1-p5-sound-trail",
+      "orderOnPath": 22,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p4-meaning-check",
+          "challenge-1-cluster-1-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-1-p5-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p5-trail-lamp",
+            "task": "Read the word with the ending blend.",
+            "target": "lamp",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lamp-0",
+                "label": "lamp",
+                "correct": true,
+                "pictureHint": "lamp"
+              },
+              {
+                "id": "limp-1",
+                "label": "limp",
+                "correct": false,
+                "pictureHint": "limp"
+              },
+              {
+                "id": "lump-2",
+                "label": "lump",
+                "correct": false,
+                "pictureHint": "lump"
+              }
+            ]
+          },
+          {
+            "id": "1-p5-trail-dim",
+            "task": "Read the short word.",
+            "target": "dim",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dim-0",
+                "label": "dim",
+                "correct": true,
+                "pictureHint": "dim"
+              },
+              {
+                "id": "dam-1",
+                "label": "dam",
+                "correct": false,
+                "pictureHint": "dam"
+              },
+              {
+                "id": "dome-2",
+                "label": "dome",
+                "correct": false,
+                "pictureHint": "dome"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p5-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p5-dim-shore",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-1-p5-page-read",
+      "orderOnPath": 23,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.1",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-1",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p5-word-chest",
+          "challenge-1-p5-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p5-page-check",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the shore lamp?",
+          "spokenPrompt": "How is the shore lamp?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "dim",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong-a",
+              "label": "hot",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p5-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p5-dim-shore",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-1-p5-word-chest",
+      "orderOnPath": 24,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p5-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p5-chest-lamp",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A lamp is a ____ with a wick.",
+          "spokenPrompt": "A lamp is a ____ with a wick.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "light",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p5-chest-dim",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Dim means not ____.",
+          "spokenPrompt": "Dim means not ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "bright",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        },
+        {
+          "id": "1-p5-chest-shore",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The lamp is on the ____.",
+          "spokenPrompt": "The lamp is on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shore",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "lamp",
+          "dim",
+          "shore"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p5-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p5-dim-shore",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-1-p5-meaning-check",
+      "orderOnPath": 25,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p5-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p5-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p5-meaning-1",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What is dim?",
+          "spokenPrompt": "What is dim?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the shore lamp",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "the rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        },
+        {
+          "id": "1-p5-meaning-2",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What can Pip read?",
+          "spokenPrompt": "What can Pip read?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "the sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-1-p5-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p5-dim-shore",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-1-p5-glow-read",
+      "orderOnPath": 26,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p5-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p6-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p6-shore-lamps",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-1-p6-sound-trail",
+      "orderOnPath": 27,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p5-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p6-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p6-trail-wick",
+            "task": "Read the word with ck.",
+            "target": "wick",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "wick-0",
+                "label": "wick",
+                "correct": true,
+                "pictureHint": "wick"
+              },
+              {
+                "id": "week-1",
+                "label": "week",
+                "correct": false,
+                "pictureHint": "week"
+              },
+              {
+                "id": "wake-2",
+                "label": "wake",
+                "correct": false,
+                "pictureHint": "wake"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p6-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p6-shore-lamps",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-1-p6-page-read",
+      "orderOnPath": 28,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RI.1",
+        "1.RI.2",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p6-word-chest",
+          "challenge-1-p6-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p6-page-check",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does a shore lamp have?",
+          "spokenPrompt": "What does a shore lamp have?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a wick",
+              "correct": true,
+              "pictureHint": "wick"
+            },
+            {
+              "id": "wrong-a",
+              "label": "a note",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p6-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p6-shore-lamps",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-1-p6-word-chest",
+      "orderOnPath": 29,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p6-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p6-chest-wick",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A wick is the string that ____ in a lamp.",
+          "spokenPrompt": "A wick is the string that ____ in a lamp.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "burns",
+              "correct": true,
+              "pictureHint": "wick"
+            },
+            {
+              "id": "wrong",
+              "label": "sits",
+              "correct": false,
+              "pictureHint": "fox-on-mat"
+            }
+          ]
+        },
+        {
+          "id": "1-p6-chest-lamp",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A shore lamp has a ____.",
+          "spokenPrompt": "A shore lamp has a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "wick",
+              "correct": true,
+              "pictureHint": "wick"
+            },
+            {
+              "id": "wrong",
+              "label": "note",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        },
+        {
+          "id": "1-p6-chest-lit",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A wick can keep the lamp ____.",
+          "spokenPrompt": "A wick can keep the lamp ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "wick",
+          "lamp",
+          "lit"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p6-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p6-shore-lamps",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-1-p6-meaning-check",
+      "orderOnPath": 30,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RI.1",
+        "1.RI.2",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p6-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p6-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p6-meaning-1",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Lamp Needs a Wick",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "A Note Has Words",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        },
+        {
+          "id": "1-p6-meaning-2",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can keep the lamp lit?",
+          "spokenPrompt": "What can keep the lamp lit?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the wick",
+              "correct": true,
+              "pictureHint": "wick"
+            },
+            {
+              "id": "wrong",
+              "label": "the rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-1-p6-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p6-shore-lamps",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-1-p6-glow-read",
+      "orderOnPath": 31,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p6-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p7-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p7-fog-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-1-p7-sound-trail",
+      "orderOnPath": 32,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p6-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p7-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p7-trail-fog",
+            "task": "Read the short word.",
+            "target": "fog",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "fog-0",
+                "label": "fog",
+                "correct": true,
+                "pictureHint": "fog"
+              },
+              {
+                "id": "fig-1",
+                "label": "fig",
+                "correct": false,
+                "pictureHint": "fig"
+              },
+              {
+                "id": "fan-2",
+                "label": "fan",
+                "correct": false,
+                "pictureHint": "fan"
+              }
+            ]
+          },
+          {
+            "id": "1-p7-trail-hid",
+            "task": "Read the short word.",
+            "target": "hid",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "hid-0",
+                "label": "hid",
+                "correct": true,
+                "pictureHint": "hid"
+              },
+              {
+                "id": "had-1",
+                "label": "had",
+                "correct": false,
+                "pictureHint": "had"
+              },
+              {
+                "id": "hod-2",
+                "label": "hod",
+                "correct": false,
+                "pictureHint": "hod"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p7-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p7-fog-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-1-p7-page-read",
+      "orderOnPath": 33,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.1",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-1",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p7-word-chest",
+          "challenge-1-p7-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p7-page-check",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What hid the ship?",
+          "spokenPrompt": "What hid the ship?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the fog",
+              "correct": true,
+              "pictureHint": "fog"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p7-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p7-fog-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-1-p7-word-chest",
+      "orderOnPath": 34,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p7-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p7-chest-fog",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Fog can hide a ____.",
+          "spokenPrompt": "Fog can hide a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "ship",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "note",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        },
+        {
+          "id": "1-p7-chest-hid",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Hid means kept out of ____.",
+          "spokenPrompt": "Hid means kept out of ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sight",
+              "correct": true,
+              "pictureHint": "fog"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p7-chest-ship",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The fog hid the ____.",
+          "spokenPrompt": "The fog hid the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "ship",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "fox",
+              "correct": false,
+              "pictureHint": "fox"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "fog",
+          "hid",
+          "ship"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p7-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p7-fog-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-1-p7-meaning-check",
+      "orderOnPath": 35,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p7-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p7-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p7-meaning-1",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What is the problem?",
+          "spokenPrompt": "What is the problem?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The fog hid the ship.",
+              "correct": true,
+              "pictureHint": "fog"
+            },
+            {
+              "id": "wrong",
+              "label": "Pip sat on a mat.",
+              "correct": false,
+              "pictureHint": "fox-on-mat"
+            }
+          ]
+        },
+        {
+          "id": "1-p7-meaning-2",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What can Pip read?",
+          "spokenPrompt": "What can Pip read?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "the sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-1-p7-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p7-fog-ship",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-1-p7-glow-read",
+      "orderOnPath": 36,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p7-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p8-fog",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-1-p8-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p7-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p8-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p8-trail-hide",
+            "task": "Read the silent-e word.",
+            "target": "hide",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "hide-0",
+                "label": "hide",
+                "correct": true,
+                "pictureHint": "hide"
+              },
+              {
+                "id": "hid-1",
+                "label": "hid",
+                "correct": false,
+                "pictureHint": "hid"
+              },
+              {
+                "id": "had-2",
+                "label": "had",
+                "correct": false,
+                "pictureHint": "had"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p8-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p8-fog",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-1-p8-page-read",
+      "orderOnPath": 38,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RI.1",
+        "1.RI.2",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p8-word-chest",
+          "challenge-1-p8-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p8-page-check",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is fog?",
+          "spokenPrompt": "What is fog?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a thick cloud",
+              "correct": true,
+              "pictureHint": "fog"
+            },
+            {
+              "id": "wrong-a",
+              "label": "a ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p8-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p8-fog",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-1-p8-word-chest",
+      "orderOnPath": 39,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p8-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p8-chest-fog",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Fog is a thick ____.",
+          "spokenPrompt": "Fog is a thick ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "cloud",
+              "correct": true,
+              "pictureHint": "cloud"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p8-chest-hide",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Fog can ____ a ship.",
+          "spokenPrompt": "Fog can ____ a ship.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "hide",
+              "correct": true,
+              "pictureHint": "fog"
+            },
+            {
+              "id": "wrong",
+              "label": "read",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        },
+        {
+          "id": "1-p8-chest-shore",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A ship can sit on the ____.",
+          "spokenPrompt": "A ship can sit on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shore",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "fog",
+          "hide",
+          "shore"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p8-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p8-fog",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-1-p8-meaning-check",
+      "orderOnPath": 40,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RI.1",
+        "1.RI.2",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p8-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p8-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p8-meaning-1",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Fog Can Hide",
+              "correct": true,
+              "pictureHint": "fog"
+            },
+            {
+              "id": "wrong",
+              "label": "Shore Lamps",
+              "correct": false,
+              "pictureHint": "lamp"
+            }
+          ]
+        },
+        {
+          "id": "1-p8-meaning-2",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can fog hide?",
+          "spokenPrompt": "What can fog hide?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a ship",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "a note",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-1-p8-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p8-fog",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-1-p8-glow-read",
+      "orderOnPath": 41,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p8-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-cluster-2-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p8-fog",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": null,
+      "cluster": 2,
+      "mapNodeId": "node-1-cluster-2-review-gate",
+      "orderOnPath": 42,
+      "prompt": "Read the new short page and tap the answers.",
+      "spokenPrompt": "Read the new short page and tap the answers.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.RI.1",
+        "1.RV.1",
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-ri-1",
+        "skill-1-rv-1",
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p5-meaning-check",
+          "challenge-1-p6-meaning-check",
+          "challenge-1-p7-meaning-check",
+          "challenge-1-p8-meaning-check"
+        ],
+        "retryChallengeId": "challenge-1-p7-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "1-gate-2-1",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Which word means not bright?",
+          "spokenPrompt": "Which word means not bright?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "dim",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "lit",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "1-gate-2-2",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can fog hide?",
+          "spokenPrompt": "What can fog hide?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a ship",
+              "correct": true,
+              "pictureHint": "ship"
+            },
+            {
+              "id": "wrong",
+              "label": "a note",
+              "correct": false,
+              "pictureHint": "note"
+            }
+          ]
+        },
+        {
+          "id": "1-gate-2-3",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the shore lamp?",
+          "spokenPrompt": "How is the shore lamp?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "dim",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "lit",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-1-p5-dim-shore",
+          "story-1-p6-shore-lamps",
+          "story-1-p7-fog-ship",
+          "story-1-p8-fog"
+        ],
+        "newPageText": "The shore lamp is dim. The fog can hide a ship.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-1-p9-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p9-keeper-lamp",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-1-p9-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p8-meaning-check",
+          "challenge-1-cluster-2-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-1-p9-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p9-trail-keeper",
+            "task": "Read the two-part word.",
+            "target": "keeper",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "keeper-0",
+                "label": "keeper",
+                "correct": true,
+                "pictureHint": "keeper"
+              },
+              {
+                "id": "kicker-1",
+                "label": "kicker",
+                "correct": false,
+                "pictureHint": "kicker"
+              },
+              {
+                "id": "copper-2",
+                "label": "copper",
+                "correct": false,
+                "pictureHint": "copper"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p9-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p9-keeper-lamp",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-1-p9-page-read",
+      "orderOnPath": 44,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.1",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-1",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p9-word-chest",
+          "challenge-1-p9-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p9-page-check",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who can read the note?",
+          "spokenPrompt": "Who can read the note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the keeper",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p9-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p9-keeper-lamp",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-1-p9-word-chest",
+      "orderOnPath": 45,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p9-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p9-chest-keeper",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper cares for a ____.",
+          "spokenPrompt": "A keeper cares for a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lantern",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p9-chest-note",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The keeper can read the ____.",
+          "spokenPrompt": "The keeper can read the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "fog",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        },
+        {
+          "id": "1-p9-chest-lit",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The shore lamp is ____.",
+          "spokenPrompt": "The shore lamp is ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "keeper",
+          "note",
+          "lit"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p9-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p9-keeper-lamp",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-1-p9-meaning-check",
+      "orderOnPath": 46,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p9-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p9-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p9-meaning-1",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Who can read the note?",
+          "spokenPrompt": "Who can read the note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the keeper",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "the fog",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        },
+        {
+          "id": "1-p9-meaning-2",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "How is the shore lamp?",
+          "spokenPrompt": "How is the shore lamp?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-1-p9-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p9-keeper-lamp",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-1-p9-glow-read",
+      "orderOnPath": 47,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p9-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p10-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p10-keepers",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-1-p10-sound-trail",
+      "orderOnPath": 48,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p9-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p10-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p10-trail-help",
+            "task": "Read the short word with the ending blend.",
+            "target": "help",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "help-0",
+                "label": "help",
+                "correct": true,
+                "pictureHint": "help"
+              },
+              {
+                "id": "held-1",
+                "label": "held",
+                "correct": false,
+                "pictureHint": "held"
+              },
+              {
+                "id": "heap-2",
+                "label": "heap",
+                "correct": false,
+                "pictureHint": "heap"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p10-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p10-keepers",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-1-p10-page-read",
+      "orderOnPath": 49,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RI.1",
+        "1.RI.2",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p10-word-chest",
+          "challenge-1-p10-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p10-page-check",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who can read a note?",
+          "spokenPrompt": "Who can read a note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a keeper",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong-a",
+              "label": "a ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p10-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p10-keepers",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-1-p10-word-chest",
+      "orderOnPath": 50,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p10-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p10-chest-keeper",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper can read a ____.",
+          "spokenPrompt": "A keeper can read a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "note",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "fog",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        },
+        {
+          "id": "1-p10-chest-note",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A note has ____.",
+          "spokenPrompt": "A note has ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "words",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p10-chest-help",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A lit lamp can ____ the shore.",
+          "spokenPrompt": "A lit lamp can ____ the shore.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "help",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "keeper",
+          "note",
+          "help"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p10-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p10-keepers",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-1-p10-meaning-check",
+      "orderOnPath": 51,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RI.1",
+        "1.RI.2",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p10-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p10-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p10-meaning-1",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Keepers Read",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "Fog Can Hide",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        },
+        {
+          "id": "1-p10-meaning-2",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can a lit lamp do?",
+          "spokenPrompt": "What can a lit lamp do?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "help the shore",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "hide the ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-1-p10-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p10-keepers",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-1-p10-glow-read",
+      "orderOnPath": 52,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p10-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p11-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p11-voices",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-1-p11-sound-trail",
+      "orderOnPath": 53,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p10-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p11-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p11-trail-voice",
+            "task": "Read the silent-e word with oi.",
+            "target": "voice",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "voice-0",
+                "label": "voice",
+                "correct": true,
+                "pictureHint": "voice"
+              },
+              {
+                "id": "vice-1",
+                "label": "vice",
+                "correct": false,
+                "pictureHint": "vice"
+              },
+              {
+                "id": "vase-2",
+                "label": "vase",
+                "correct": false,
+                "pictureHint": "vase"
+              }
+            ]
+          },
+          {
+            "id": "1-p11-trail-hear",
+            "task": "Read the vowel-team word.",
+            "target": "hear",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "hear-0",
+                "label": "hear",
+                "correct": true,
+                "pictureHint": "hear"
+              },
+              {
+                "id": "her-1",
+                "label": "her",
+                "correct": false,
+                "pictureHint": "her"
+              },
+              {
+                "id": "hair-2",
+                "label": "hair",
+                "correct": false,
+                "pictureHint": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p11-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p11-voices",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-1-p11-page-read",
+      "orderOnPath": 54,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.1",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-1",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p11-word-chest",
+          "challenge-1-p11-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p11-page-check",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can Pip hear?",
+          "spokenPrompt": "What can Pip hear?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a voice",
+              "correct": true,
+              "pictureHint": "voice"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the rain",
+              "correct": false,
+              "pictureHint": "rain"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p11-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p11-voices",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-1-p11-word-chest",
+      "orderOnPath": 55,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p11-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p11-chest-voice",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A voice is a sound a person makes when ____.",
+          "spokenPrompt": "A voice is a sound a person makes when ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "speaking",
+              "correct": true,
+              "pictureHint": "voice"
+            },
+            {
+              "id": "wrong",
+              "label": "sitting",
+              "correct": false,
+              "pictureHint": "fox-on-mat"
+            }
+          ]
+        },
+        {
+          "id": "1-p11-chest-hear",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Hear means to take in a ____.",
+          "spokenPrompt": "Hear means to take in a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sound",
+              "correct": true,
+              "pictureHint": "voice"
+            },
+            {
+              "id": "wrong",
+              "label": "sand",
+              "correct": false,
+              "pictureHint": "sand"
+            }
+          ]
+        },
+        {
+          "id": "1-p11-chest-shore",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The voice is on the ____.",
+          "spokenPrompt": "The voice is on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shore",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "voice",
+          "hear",
+          "shore"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p11-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p11-voices",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-1-p11-meaning-check",
+      "orderOnPath": 56,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p11-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p11-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p11-meaning-1",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Who can hear a voice?",
+          "spokenPrompt": "Who can hear a voice?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "the ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-p11-meaning-2",
+          "solCodes": [
+            "1.RL.1",
+            "1.DSR"
+          ],
+          "skillIds": [
+            "skill-1-rl-1",
+            "skill-1-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the voice?",
+          "spokenPrompt": "Where is the voice?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on the shore",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-1-p11-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p11-voices",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-1-p11-glow-read",
+      "orderOnPath": 57,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p11-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p12-shore-lit",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-1-p12-sound-trail",
+      "orderOnPath": 58,
+      "prompt": "Blend the sounds and read the word.",
+      "spokenPrompt": "Blend the sounds and read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p11-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-1-p12-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "blend-word",
+        "items": [
+          {
+            "id": "1-p12-trail-read",
+            "task": "Read the vowel-team word again.",
+            "target": "read",
+            "solCodes": [
+              "1.FFR.2",
+              "1.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "read-0",
+                "label": "read",
+                "correct": true,
+                "pictureHint": "read"
+              },
+              {
+                "id": "red-1",
+                "label": "red",
+                "correct": false,
+                "pictureHint": "red"
+              },
+              {
+                "id": "rid-2",
+                "label": "rid",
+                "correct": false,
+                "pictureHint": "rid"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-1-p12-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p12-shore-lit",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-1-p12-page-read",
+      "orderOnPath": 59,
+      "prompt": "Read this page. Tap Listen if a word needs help.",
+      "spokenPrompt": "Read this page. Tap Listen if a word needs help.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RI.1",
+        "1.RI.2",
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-1-p12-word-chest",
+          "challenge-1-p12-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "1-p12-page-check",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the shore lamp?",
+          "spokenPrompt": "How is the shore lamp?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong-a",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-with-support",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-1-p12-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p12-shore-lit",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-1-p12-word-chest",
+      "orderOnPath": 60,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RV.1"
+      ],
+      "skillIds": [
+        "skill-1-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p12-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "1-p12-chest-lit",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The shore lamp is ____.",
+          "spokenPrompt": "The shore lamp is ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "1-p12-chest-shore",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip can read on the ____.",
+          "spokenPrompt": "Pip can read on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shore",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        },
+        {
+          "id": "1-p12-chest-read",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip can ____ on the shore.",
+          "spokenPrompt": "Pip can ____ on the shore.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "read",
+              "correct": true,
+              "pictureHint": "note"
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "lit",
+          "shore",
+          "read"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-1-p12-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p12-shore-lit",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-1-p12-meaning-check",
+      "orderOnPath": 61,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.RI.1",
+        "1.RI.2",
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-ri-1",
+        "skill-1-ri-2",
+        "skill-1-dsr"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p12-page-read"
+        ],
+        "opensNodes": [
+          "challenge-1-p12-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "1-p12-meaning-1",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Shore Is Lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "Fog Can Hide",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        },
+        {
+          "id": "1-p12-meaning-2",
+          "solCodes": [
+            "1.RI.1",
+            "1.RI.2"
+          ],
+          "skillIds": [
+            "skill-1-ri-1",
+            "skill-1-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Where can Pip read?",
+          "spokenPrompt": "Where can Pip read?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on the shore",
+              "correct": true,
+              "pictureHint": "shore"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-1-p12-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p12-shore-lit",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-1-p12-glow-read",
+      "orderOnPath": 62,
+      "prompt": "Read this page again with a smooth voice.",
+      "spokenPrompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "1.DSR"
+      ],
+      "skillIds": [
+        "skill-1-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p12-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-1-cluster-3-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "1",
+      "island": "sound-shore",
+      "storyId": "story-1-p12-shore-lit",
+      "storyBeat": "sound-shore-voices-return",
+      "pageNumber": null,
+      "cluster": 3,
+      "mapNodeId": "node-1-cluster-3-review-gate",
+      "orderOnPath": 63,
+      "prompt": "Read the new short page and tap the answers.",
+      "spokenPrompt": "Read the new short page and tap the answers.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "1.RL.1",
+        "1.RI.1",
+        "1.RV.1",
+        "1.FFR.2",
+        "1.FFR.3"
+      ],
+      "skillIds": [
+        "skill-1-rl-1",
+        "skill-1-ri-1",
+        "skill-1-rv-1",
+        "skill-1-ffr-2",
+        "skill-1-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-1-p9-meaning-check",
+          "challenge-1-p10-meaning-check",
+          "challenge-1-p11-meaning-check",
+          "challenge-1-p12-meaning-check"
+        ],
+        "retryChallengeId": "challenge-1-p11-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "1-gate-3-1",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "skillIds": [
+            "skill-1-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Which word means a person who cares for a lantern?",
+          "spokenPrompt": "Which word means a person who cares for a lantern?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "keeper",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "ship",
+              "correct": false,
+              "pictureHint": "ship"
+            }
+          ]
+        },
+        {
+          "id": "1-gate-3-2",
+          "solCodes": [
+            "1.RL.1"
+          ],
+          "skillIds": [
+            "skill-1-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who can read the note?",
+          "spokenPrompt": "Who can read the note?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the keeper",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "the fog",
+              "correct": false,
+              "pictureHint": "fog"
+            }
+          ]
+        },
+        {
+          "id": "1-gate-3-3",
+          "solCodes": [
+            "1.RI.1"
+          ],
+          "skillIds": [
+            "skill-1-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the shore lamp?",
+          "spokenPrompt": "How is the shore lamp?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "lamp"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-1-p9-keeper-lamp",
+          "story-1-p10-keepers",
+          "story-1-p11-voices",
+          "story-1-p12-shore-lit"
+        ],
+        "newPageText": "The keeper can read the note. The shore lamp is lit.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    }
+  ]
+}

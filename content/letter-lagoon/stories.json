@@ -1,0 +1,1583 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "story-k-p1-pip-mat",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "Pip sits on a mat so the child can follow the first readable marks.",
+      "title": "Pip on the Mat",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "heading": null,
+        "text": "Pip sat on a mat. I see Pip.",
+        "sentences": [
+          "Pip sat on a mat.",
+          "I see Pip."
+        ],
+        "tappableWords": [
+          {
+            "word": "mat",
+            "kidMeaning": "A mat is a small rug on the floor.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "mat",
+          "kidMeaning": "A mat is a small rug on the floor.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "sat",
+          "kidMeaning": "Sat means the fox is sitting now.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "see",
+          "kidMeaning": "See means to look with your eyes.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "pip",
+          "sat",
+          "on",
+          "a",
+          "mat",
+          "i",
+          "see",
+          "the",
+          "sun",
+          "is",
+          "hot",
+          "hat",
+          "can",
+          "sit"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.FFR.3",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RL.1"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-ffr-3",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-rl-1"
+      ]
+    },
+    {
+      "id": "story-k-p2-a-mat",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 2,
+      "cluster": 1,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "An informational page uses a heading to tell what a mat is.",
+      "title": "A Mat",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Mat",
+        "text": "A Mat A mat is a rug. Pip can sit on a mat.",
+        "sentences": [
+          "A Mat",
+          "A mat is a rug.",
+          "Pip can sit on a mat."
+        ],
+        "tappableWords": [
+          {
+            "word": "rug",
+            "kidMeaning": "A rug is a small cloth on the floor.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "rug",
+          "kidMeaning": "A rug is a small cloth on the floor.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "mat",
+          "kidMeaning": "A mat is a small rug on the floor.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "sit",
+          "kidMeaning": "Sit means to rest on a seat or the floor.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "mat",
+          "is",
+          "rug",
+          "pip",
+          "can",
+          "sit",
+          "on",
+          "sat",
+          "the",
+          "sun",
+          "hot",
+          "hat"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RI.1",
+        "K.RI.2"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2"
+      ]
+    },
+    {
+      "id": "story-k-p3-hot-sun",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 3,
+      "cluster": 1,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "The sun is hot, so Pip sits in a hat on the mat.",
+      "title": "The Hot Sun",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "heading": null,
+        "text": "The sun is hot. Pip sat in a hat.",
+        "sentences": [
+          "The sun is hot.",
+          "Pip sat in a hat."
+        ],
+        "tappableWords": [
+          {
+            "word": "hot",
+            "kidMeaning": "Hot means the sun feels warm.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "hot",
+          "kidMeaning": "Hot means the sun feels warm.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "sun",
+          "kidMeaning": "The sun is the bright star in the sky.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "hat",
+          "kidMeaning": "A hat is a cover for the head.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "sun",
+          "is",
+          "hot",
+          "pip",
+          "sat",
+          "in",
+          "a",
+          "hat",
+          "on",
+          "mat",
+          "can",
+          "sit"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.FFR.3",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RL.1"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-ffr-3",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-rl-1"
+      ]
+    },
+    {
+      "id": "story-k-p4-the-sun",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 4,
+      "cluster": 1,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "An informational page tells that the sun is hot and a hat can sit on a head.",
+      "title": "The Sun",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "The Sun",
+        "text": "The Sun The sun is hot. A hat can sit.",
+        "sentences": [
+          "The Sun",
+          "The sun is hot.",
+          "A hat can sit."
+        ],
+        "tappableWords": [
+          {
+            "word": "hat",
+            "kidMeaning": "A hat is a cover for the head.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "sun",
+          "kidMeaning": "The sun is the bright star in the sky.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hat",
+          "kidMeaning": "A hat is a cover for the head.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hot",
+          "kidMeaning": "Hot means the sun feels warm.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "sun",
+          "is",
+          "hot",
+          "a",
+          "hat",
+          "can",
+          "sit",
+          "pip",
+          "sat",
+          "on",
+          "mat"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RI.1",
+        "K.RI.2"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2"
+      ]
+    },
+    {
+      "id": "story-k-p5-pin-map",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 5,
+      "cluster": 2,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "Pip taps a pin on a map so the first lagoon marks can be read.",
+      "title": "A Pin on the Map",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "Pip can tap a pin. The pin is on a map.",
+        "sentences": [
+          "Pip can tap a pin.",
+          "The pin is on a map."
+        ],
+        "tappableWords": [
+          {
+            "word": "pin",
+            "kidMeaning": "A pin is a small pointed marker.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          },
+          {
+            "word": "map",
+            "kidMeaning": "A map is a drawing that shows a place.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "pin",
+          "kidMeaning": "A pin is a small pointed marker.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "map",
+          "kidMeaning": "A map is a drawing that shows a place.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "tap",
+          "kidMeaning": "Tap means to touch lightly.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "pip",
+          "can",
+          "tap",
+          "a",
+          "pin",
+          "the",
+          "is",
+          "on",
+          "map",
+          "bug",
+          "log",
+          "see"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.FFR.3",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RL.1"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-ffr-3",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-rl-1"
+      ]
+    },
+    {
+      "id": "story-k-p6-a-pin",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 6,
+      "cluster": 2,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "An informational page tells how a pin can mark a map.",
+      "title": "A Pin",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Pin",
+        "text": "A Pin A pin can tap a map. The pin is on the mat.",
+        "sentences": [
+          "A Pin",
+          "A pin can tap a map.",
+          "The pin is on the mat."
+        ],
+        "tappableWords": [
+          {
+            "word": "pin",
+            "kidMeaning": "A pin is a small pointed marker.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "pin",
+          "kidMeaning": "A pin is a small pointed marker.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "map",
+          "kidMeaning": "A map is a drawing that shows a place.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "mat",
+          "kidMeaning": "A mat is a small rug on the floor.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "pin",
+          "can",
+          "tap",
+          "map",
+          "the",
+          "is",
+          "on",
+          "mat",
+          "bug",
+          "log",
+          "pip",
+          "see"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RI.1",
+        "K.RI.2"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2"
+      ]
+    },
+    {
+      "id": "story-k-p7-bug-log",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 7,
+      "cluster": 2,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "Pip sees a bug on a log and reads the short words on the page.",
+      "title": "A Bug on a Log",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "passage": {
+        "heading": null,
+        "text": "A bug is on a log. Pip can see the bug.",
+        "sentences": [
+          "A bug is on a log.",
+          "Pip can see the bug."
+        ],
+        "tappableWords": [
+          {
+            "word": "bug",
+            "kidMeaning": "A bug is a small insect.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          },
+          {
+            "word": "log",
+            "kidMeaning": "A log is a piece of wood.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "bug",
+          "kidMeaning": "A bug is a small insect.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "log",
+          "kidMeaning": "A log is a piece of wood.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "see",
+          "kidMeaning": "See means to look with your eyes.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "bug",
+          "is",
+          "on",
+          "log",
+          "pip",
+          "can",
+          "see",
+          "the",
+          "pin",
+          "map"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.FFR.3",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RL.1"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-ffr-3",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-rl-1"
+      ]
+    },
+    {
+      "id": "story-k-p8-a-bug",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 8,
+      "cluster": 2,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "An informational page tells that a bug can sit on a log.",
+      "title": "A Bug",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Bug",
+        "text": "A Bug A bug can sit on a log. The bug is not a fish.",
+        "sentences": [
+          "A Bug",
+          "A bug can sit on a log.",
+          "The bug is not a fish."
+        ],
+        "tappableWords": [
+          {
+            "word": "fish",
+            "kidMeaning": "A fish is an animal that lives in water.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "bug",
+          "kidMeaning": "A bug is a small insect.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "fish",
+          "kidMeaning": "A fish is an animal that lives in water.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "log",
+          "kidMeaning": "A log is a piece of wood.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "bug",
+          "can",
+          "sit",
+          "on",
+          "log",
+          "the",
+          "is",
+          "not",
+          "fish",
+          "pin",
+          "map",
+          "pip",
+          "see"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RI.1",
+        "K.RI.2"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2"
+      ]
+    },
+    {
+      "id": "story-k-p9-dim-hut",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 9,
+      "cluster": 3,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "A small hut is dim, and Pip can sit by the first lagoon marks.",
+      "title": "The Dim Hut",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The hut is dim. Pip sat in the hut.",
+        "sentences": [
+          "The hut is dim.",
+          "Pip sat in the hut."
+        ],
+        "tappableWords": [
+          {
+            "word": "hut",
+            "kidMeaning": "A hut is a small house.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          },
+          {
+            "word": "dim",
+            "kidMeaning": "Dim means not bright.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "hut",
+          "kidMeaning": "A hut is a small house.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "dim",
+          "kidMeaning": "Dim means not bright.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "sat",
+          "kidMeaning": "Sat means the fox is sitting now.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "hut",
+          "is",
+          "dim",
+          "pip",
+          "sat",
+          "in",
+          "lit",
+          "we",
+          "can",
+          "see"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.FFR.3",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RL.1"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-ffr-3",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-rl-1"
+      ]
+    },
+    {
+      "id": "story-k-p10-a-lid",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 10,
+      "cluster": 3,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "An informational page tells that a lid can sit on a pot.",
+      "title": "A Lid",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Lid",
+        "text": "A Lid A lid is on a pot. Pip can tap the lid.",
+        "sentences": [
+          "A Lid",
+          "A lid is on a pot.",
+          "Pip can tap the lid."
+        ],
+        "tappableWords": [
+          {
+            "word": "lid",
+            "kidMeaning": "A lid is a cover for a pot.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          },
+          {
+            "word": "pot",
+            "kidMeaning": "A pot is a deep dish for cooking.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lid",
+          "kidMeaning": "A lid is a cover for a pot.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "pot",
+          "kidMeaning": "A pot is a deep dish for cooking.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "tap",
+          "kidMeaning": "Tap means to touch lightly.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "lid",
+          "is",
+          "on",
+          "pot",
+          "pip",
+          "can",
+          "tap",
+          "the",
+          "hut",
+          "lit",
+          "we",
+          "see",
+          "sat",
+          "in"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RI.1",
+        "K.RI.2"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2"
+      ]
+    },
+    {
+      "id": "story-k-p11-we-lit",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 11,
+      "cluster": 3,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "Pip and the child light the first small lagoon lantern marks.",
+      "title": "We Lit It",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "Pip and I lit the hut. The hut is not dim.",
+        "sentences": [
+          "Pip and I lit the hut.",
+          "The hut is not dim."
+        ],
+        "tappableWords": [
+          {
+            "word": "lit",
+            "kidMeaning": "Lit means giving light.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lit",
+          "kidMeaning": "Lit means giving light.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "dim",
+          "kidMeaning": "Dim means not bright.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hut",
+          "kidMeaning": "A hut is a small house.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "pip",
+          "and",
+          "i",
+          "lit",
+          "the",
+          "hut",
+          "is",
+          "not",
+          "dim",
+          "we",
+          "can",
+          "see",
+          "sat",
+          "in"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.FFR.3",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RL.1"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-ffr-3",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-rl-1"
+      ]
+    },
+    {
+      "id": "story-k-p12-hut-lit",
+      "kind": "story",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "chapter": 1,
+      "pageNumber": 12,
+      "cluster": 3,
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageBeat": "The last lagoon page tells that the small hut is lit.",
+      "title": "The Hut Is Lit",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "The Hut Is Lit",
+        "text": "The Hut Is Lit The hut is lit. We can see.",
+        "sentences": [
+          "The Hut Is Lit",
+          "The hut is lit.",
+          "We can see."
+        ],
+        "tappableWords": [
+          {
+            "word": "lit",
+            "kidMeaning": "Lit means giving light.",
+            "solCodes": [
+              "K.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lit",
+          "kidMeaning": "Lit means giving light.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hut",
+          "kidMeaning": "A hut is a small house.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "see",
+          "kidMeaning": "See means to look with your eyes.",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "letter-names",
+          "consonant-sounds",
+          "short-vowels",
+          "cvc",
+          "cv",
+          "vc",
+          "digraphs-ch-sh-th-wh"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "me",
+          "we",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "hut",
+          "is",
+          "lit",
+          "we",
+          "can",
+          "see",
+          "pip",
+          "sat",
+          "in"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "required",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "K.FFR.1",
+        "K.DSR.1",
+        "K.RV.1",
+        "K.RI.1",
+        "K.RI.2"
+      ],
+      "skillIds": [
+        "skill-k-ffr-1",
+        "skill-k-dsr-1",
+        "skill-k-rv-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2"
+      ]
+    }
+  ]
+}

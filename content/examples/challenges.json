@@ -2,304 +2,85 @@
   "solYear": 2024,
   "records": [
     {
-      "id": "challenge-k-p1-sound-trail",
+      "id": "challenge-k-library-fish-mat",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "library-page",
       "grade": "K",
-      "island": "letter-lagoon",
-      "storyId": "story-k-p1-pip-mat",
-      "storyBeat": "letter-lagoon-first-marks",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-k-p1-sound-trail",
+      "island": "home-harbor",
+      "storyId": "story-k-library-fish-mat",
+      "storyBeat": "harbor-library-free-page",
+      "pageNumber": null,
+      "cluster": null,
+      "mapNodeId": "node-harbor-library-k",
       "orderOnPath": 1,
-      "prompt": "Find the letter that starts mat.",
-      "spokenPrompt": "Find the letter that starts mat.",
-      "required": true,
+      "prompt": "Listen to this free page if you want.",
+      "spokenPrompt": "Listen to this free page if you want.",
+      "required": false,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
-      ],
-      "solCodes": [
-        "K.FFR.1",
-        "K.FFR.3"
-      ],
-      "skillIds": [
-        "skill-k-ffr-1",
-        "skill-k-ffr-3"
-      ],
-      "records": [
-        "foundations-accuracy"
-      ],
-      "unlock": {
-        "opensAfter": [],
-        "opensNodes": [
-          "challenge-k-p1-page-read"
-        ],
-        "notes": "First node on Letter Lagoon is open."
-      },
-      "payload": {
-        "trailKind": "letter-sound",
-        "items": [
-          {
-            "id": "k-p1-trail-m",
-            "task": "Match the starting sound of mat to a letter.",
-            "target": "m",
-            "solCodes": [
-              "K.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "letter-m",
-                "label": "m",
-                "pictureHint": "mat",
-                "correct": true
-              },
-              {
-                "id": "letter-s",
-                "label": "s",
-                "pictureHint": "sun",
-                "correct": false
-              },
-              {
-                "id": "letter-t",
-                "label": "t",
-                "pictureHint": "top",
-                "correct": false
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "challenge-k-p1-page-read",
-      "kind": "challenge",
-      "challengeType": "page-read",
-      "grade": "K",
-      "island": "letter-lagoon",
-      "storyId": "story-k-p1-pip-mat",
-      "storyBeat": "letter-lagoon-first-marks",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-k-p1-page-read",
-      "orderOnPath": 2,
-      "prompt": "Listen and follow the page.",
-      "spokenPrompt": "Listen and follow the page.",
-      "required": true,
-      "passCondition": "comprehension",
-      "learningGoals": [
-        "comprehension",
-        "vocabulary"
-      ],
-      "solCodes": [
-        "K.FFR.1",
-        "K.DSR.1",
-        "K.RL.1"
-      ],
-      "skillIds": [
-        "skill-k-ffr-1",
-        "skill-k-dsr-1",
-        "skill-k-rl-1"
-      ],
-      "records": [
-        "literal-accuracy",
-        "words-met"
-      ],
-      "unlock": {
-        "opensAfter": [
-          "challenge-k-p1-sound-trail"
-        ],
-        "opensNodes": [
-          "challenge-k-p1-meaning-check"
-        ]
-      },
-      "questions": [
-        {
-          "id": "k-p1-what-happened",
-          "solCodes": [
-            "K.RL.1"
-          ],
-          "skillIds": [
-            "skill-k-rl-1"
-          ],
-          "kind": "literal",
-          "prompt": "What did Pip do?",
-          "spokenPrompt": "What did Pip do?",
-          "responseType": "picture-choice",
-          "choices": [
-            {
-              "id": "sat-mat",
-              "label": "Pip sat on a mat.",
-              "pictureHint": "fox-on-mat",
-              "correct": true
-            },
-            {
-              "id": "ran-hill",
-              "label": "Pip ran up a hill.",
-              "pictureHint": "fox-on-hill",
-              "correct": false
-            }
-          ]
-        }
-      ],
-      "payload": {
-        "mode": "listen-and-follow",
-        "highlightWords": true,
-        "tappableVocabulary": true,
-        "closingCheck": true
-      }
-    },
-    {
-      "id": "challenge-k-p1-meaning-check",
-      "kind": "challenge",
-      "challengeType": "meaning-check",
-      "grade": "K",
-      "island": "letter-lagoon",
-      "storyId": "story-k-p1-pip-mat",
-      "storyBeat": "letter-lagoon-first-marks",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-k-p1-meaning-check",
-      "orderOnPath": 3,
-      "prompt": "Tap who sat on the mat.",
-      "spokenPrompt": "Tap who sat on the mat.",
-      "required": true,
-      "passCondition": "comprehension",
-      "learningGoals": [
+        "fun",
         "comprehension"
       ],
       "solCodes": [
-        "K.RL.1",
-        "K.DSR.1"
+        "K.DSR.1",
+        "K.RL.3"
       ],
       "skillIds": [
-        "skill-k-rl-1",
-        "skill-k-dsr-1"
+        "skill-k-dsr-1",
+        "skill-k-rl-3"
       ],
       "records": [
-        "literal-accuracy"
-      ],
-      "unlock": {
-        "opensAfter": [
-          "challenge-k-p1-page-read"
-        ]
-      },
-      "questions": [
-        {
-          "id": "k-p1-who-sat",
-          "solCodes": [
-            "K.RL.1"
-          ],
-          "skillIds": [
-            "skill-k-rl-1"
-          ],
-          "kind": "literal",
-          "prompt": "Who sat on the mat?",
-          "spokenPrompt": "Who sat on the mat?",
-          "responseType": "picture-choice",
-          "choices": [
-            {
-              "id": "pip",
-              "label": "Pip",
-              "pictureHint": "fox",
-              "correct": true
-            },
-            {
-              "id": "sun",
-              "label": "the sun",
-              "pictureHint": "sun",
-              "correct": false
-            },
-            {
-              "id": "mat-only",
-              "label": "the mat",
-              "pictureHint": "mat",
-              "correct": false
-            }
-          ]
-        }
-      ],
-      "payload": {
-        "focus": "who-where-what"
-      }
-    },
-    {
-      "id": "challenge-1-p1-page-read",
-      "kind": "challenge",
-      "challengeType": "page-read",
-      "grade": "1",
-      "island": "sound-shore",
-      "storyId": "story-1-p1-rain-ship",
-      "storyBeat": "sound-shore-voices-return",
-      "pageNumber": 1,
-      "cluster": 1,
-      "mapNodeId": "node-1-p1-page-read",
-      "orderOnPath": 1,
-      "prompt": "Read this page.",
-      "spokenPrompt": "Read this page.",
-      "required": true,
-      "passCondition": "comprehension",
-      "learningGoals": [
-        "comprehension",
-        "fluency",
-        "vocabulary"
-      ],
-      "solCodes": [
-        "1.DSR",
-        "1.RL.1",
-        "1.FFR.3"
-      ],
-      "skillIds": [
-        "skill-1-dsr",
-        "skill-1-rl-1",
-        "skill-1-ffr-3"
-      ],
-      "records": [
-        "literal-accuracy",
-        "words-met"
+        "library-pages-read"
       ],
       "unlock": {
         "opensAfter": [],
-        "notes": "Opens first if no new pattern needs a Sound Trail."
+        "notes": "Opens for the day after one required page is restored. It does not skip required island nodes."
       },
-      "questions": [
-        {
-          "id": "g1-p1-what-hits",
-          "solCodes": [
-            "1.RL.1"
-          ],
-          "skillIds": [
-            "skill-1-rl-1"
-          ],
-          "kind": "literal",
-          "prompt": "What hits the ship?",
-          "spokenPrompt": "What hits the ship?",
-          "responseType": "text-choice",
-          "choices": [
-            {
-              "id": "rain",
-              "label": "the rain",
-              "correct": true
-            },
-            {
-              "id": "sand",
-              "label": "the sand",
-              "correct": false
-            },
-            {
-              "id": "pip",
-              "label": "Pip",
-              "correct": false
-            }
-          ]
-        }
-      ],
       "payload": {
-        "mode": "read-with-support",
-        "highlightWords": true,
-        "tappableVocabulary": true,
-        "closingCheck": true
+        "opensAfterPagesRestoredToday": 1,
+        "skipsRequiredNodes": false,
+        "reward": "star-or-creature"
+      }
+    },
+    {
+      "id": "challenge-1-library-shore-read",
+      "kind": "challenge",
+      "challengeType": "library-page",
+      "grade": "1",
+      "island": "home-harbor",
+      "storyId": "story-1-library-shore-read",
+      "storyBeat": "harbor-library-free-page",
+      "pageNumber": null,
+      "cluster": null,
+      "mapNodeId": "node-harbor-library-1",
+      "orderOnPath": 1,
+      "prompt": "Read this free page if you want.",
+      "spokenPrompt": "Read this free page if you want.",
+      "required": false,
+      "passCondition": "completion",
+      "learningGoals": [
+        "fun",
+        "comprehension"
+      ],
+      "solCodes": [
+        "1.DSR",
+        "1.RL.3"
+      ],
+      "skillIds": [
+        "skill-1-dsr",
+        "skill-1-rl-3"
+      ],
+      "records": [
+        "library-pages-read"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "notes": "Opens for the day after one required page is restored. It does not skip required island nodes."
+      },
+      "payload": {
+        "opensAfterPagesRestoredToday": 1,
+        "skipsRequiredNodes": false,
+        "reward": "star-or-creature"
       }
     },
     {

@@ -20,6 +20,10 @@ function loadPack(): ContentPack {
     'content/examples/challenges.json',
     'content/blend-bay/stories.json',
     'content/blend-bay/challenges.json',
+    'content/letter-lagoon/stories.json',
+    'content/letter-lagoon/challenges.json',
+    'content/sound-shore/stories.json',
+    'content/sound-shore/challenges.json',
   ].map((path) => ({
     path: `../${path}`,
     data: JSON.parse(readFileSync(join(root, path), 'utf8')) as unknown,
@@ -160,4 +164,79 @@ test('passing the last Blend Bay Review Gate lights the lantern and opens the ne
   assert.ok(child.progress.pagesRestored.includes('chapter:blend-bay'))
   assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-2-p')).length, 12)
   assert.equal(isIslandOpen(pack, '2', child.progress.lanternsLit, 'story-grove'), true)
+})
+
+function playChapter(pack: ContentPack, child: ChildSave, prefix: string, today: string): ChildSave {
+  let next = child
+  for (const page of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
+    for (const type of ['sound-trail', 'page-read', 'meaning-check']) {
+      next = applyChallengeOutcome(pack, next, `challenge-${prefix}-p${page}-${type}`, 'complete', today).child
+    }
+    if (page % 4 === 0) {
+      next = applyChallengeOutcome(
+        pack,
+        next,
+        `challenge-${prefix}-cluster-${page / 4}-review-gate`,
+        'complete',
+        today,
+      ).child
+    }
+  }
+  return next
+}
+
+test('a new kindergarten child starts with only the first Letter Lagoon Sound Trail open', () => {
+  const pack = loadPack()
+  const child = createChildSave({ nickname: 'Kim', avatar: 'shell', grade: 'K' })
+  const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
+
+  assert.deepEqual(
+    unlocked.filter((id) => id.startsWith('challenge-k-p') || id.startsWith('challenge-k-cluster')),
+    ['challenge-k-p1-sound-trail'],
+  )
+  assert.equal(isIslandOpen(pack, 'K', [], 'letter-lagoon'), true)
+  assert.equal(isIslandOpen(pack, 'K', [], 'sound-shore'), false)
+})
+
+test('passing the last Letter Lagoon Review Gate lights the lantern and opens Sound Shore', () => {
+  const pack = loadPack()
+  const child = playChapter(
+    pack,
+    createChildSave({ nickname: 'Kim', avatar: 'shell', grade: 'K' }),
+    'k',
+    '2026-12-20',
+  )
+
+  assert.ok(child.progress.lanternsLit.includes('letter-lagoon'))
+  assert.ok(child.progress.pagesRestored.includes('chapter:letter-lagoon'))
+  assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-k-p')).length, 12)
+  assert.equal(isIslandOpen(pack, 'K', child.progress.lanternsLit, 'sound-shore'), true)
+})
+
+test('a new grade 1 child starts with only the first Sound Shore Sound Trail open', () => {
+  const pack = loadPack()
+  const child = createChildSave({ nickname: 'Sam', avatar: 'boat', grade: '1' })
+  const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
+
+  assert.deepEqual(
+    unlocked.filter((id) => id.startsWith('challenge-1-p') || id.startsWith('challenge-1-cluster')),
+    ['challenge-1-p1-sound-trail'],
+  )
+  assert.equal(isIslandOpen(pack, '1', [], 'sound-shore'), true)
+  assert.equal(isIslandOpen(pack, '1', [], 'blend-bay'), false)
+})
+
+test('passing the last Sound Shore Review Gate lights the lantern and opens Blend Bay', () => {
+  const pack = loadPack()
+  const child = playChapter(
+    pack,
+    createChildSave({ nickname: 'Sam', avatar: 'boat', grade: '1' }),
+    '1',
+    '2026-12-20',
+  )
+
+  assert.ok(child.progress.lanternsLit.includes('sound-shore'))
+  assert.ok(child.progress.pagesRestored.includes('chapter:sound-shore'))
+  assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-1-p')).length, 12)
+  assert.equal(isIslandOpen(pack, '1', child.progress.lanternsLit, 'blend-bay'), true)
 })

@@ -1,24 +1,55 @@
 import type { ChoiceRecord } from '../content.ts'
 
-const PICTURE_HINTS: Record<string, string> = {
-  mat: 'mat',
-  sun: 'sun',
-  top: 'top',
-  'fox-on-mat': 'fox on a mat',
-  'fox-on-hill': 'fox on a hill',
-  fox: 'fox',
-  'beach-sand': 'beach',
-  beach: 'beach',
-  forest: 'forest',
-  cave: 'cave',
+const PICTURE_GLYPHS: Record<string, string> = {
+  mat: '🟫',
+  sun: '☀️',
+  top: '🎩',
+  hat: '🎩',
+  'fox-on-mat': '🦊🟫',
+  'fox-on-hill': '🦊⛰️',
+  fox: '🦊',
+  rug: '🟫',
+  pin: '📌',
+  map: '🗺️',
+  pan: '🍳',
+  mop: '🧹',
+  bug: '🐛',
+  bag: '👜',
+  log: '🪵',
+  fish: '🐟',
+  hut: '🛖',
+  lid: '⭕',
+  pot: '🍲',
+  lad: '👦',
+  dam: '💧',
+  rain: '🌧️',
+  ran: '🏃',
+  run: '🏃',
+  ship: '🚢',
+  sip: '🥤',
+  shop: '🏪',
+  sand: '🏖️',
+  'beach-sand': '🏖️',
+  beach: '🏖️',
+  forest: '🌲',
+  cave: '🕳️',
+  cloud: '☁️',
+  water: '💧',
+  note: '📝',
+  shore: '🏖️',
+  lamp: '🪔',
+  wick: '🕯️',
+  fog: '🌫️',
+  voice: '🗣️',
+  lantern: '🏮',
 }
 
 function pictureForHint(hint: string | null): string {
   if (!hint) {
-    return 'picture'
+    return '🖼️'
   }
 
-  return PICTURE_HINTS[hint] ?? hint.replace(/-/g, ' ')
+  return PICTURE_GLYPHS[hint] ?? '🖼️'
 }
 
 type QuestionChoicesProps = {
@@ -58,9 +89,10 @@ export function QuestionChoices({
             data-testid={`choice-${choice.id}`}
             onClick={() => onChoose(choice.id)}
           >
-            {pictureChoices &&
-            pictureForHint(choice.pictureHint).toLowerCase() !== choice.label.toLowerCase() ? (
-              <span className="picture-hint">{pictureForHint(choice.pictureHint)}</span>
+            {pictureChoices ? (
+              <span className="picture-glyph" aria-hidden="true">
+                {pictureForHint(choice.pictureHint)}
+              </span>
             ) : null}
             <span>{choice.label}</span>
           </button>
