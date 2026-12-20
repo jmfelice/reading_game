@@ -1,0 +1,6388 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "challenge-5-p1-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p1-why-the-isles-need-keepers",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-5-p1-sound-trail",
+      "orderOnPath": 1,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "opensNodes": [
+          "challenge-5-p1-page-read"
+        ],
+        "notes": "First node on Theme Peak is open."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p1-trail-keepers",
+            "task": "Use the suffix -ers to read the word.",
+            "target": "keepers",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "keep-ers-0",
+                "label": "keep-ers",
+                "correct": true
+              },
+              {
+                "id": "kee-pers-1",
+                "label": "kee-pers",
+                "correct": false
+              },
+              {
+                "id": "k-eepers-2",
+                "label": "k-eepers",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p1-trail-theme",
+            "task": "Read the Greek-rooted word and name its meaning.",
+            "target": "theme",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "theme-0",
+                "label": "theme",
+                "correct": true
+              },
+              {
+                "id": "them-1",
+                "label": "them",
+                "correct": false
+              },
+              {
+                "id": "these-2",
+                "label": "these",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p1-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p1-why-the-isles-need-keepers",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-5-p1-page-read",
+      "orderOnPath": 2,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.1",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-1",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p1-word-chest",
+          "challenge-5-p1-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p1-page-check",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "When does the harbor stay bright, according to the page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "when keepers read each story and carry its meaning home",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "when keepers race through the words",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "when the Hush covers every lantern",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p1-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p1-why-the-isles-need-keepers",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-5-p1-word-chest",
+      "orderOnPath": 3,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p1-chest-faintly",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The pages glowed faintly, so the light was ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "weak",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "blinding",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p1-chest-theme",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A theme is the big ____ of the last pages.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "idea",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "map color",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p1-chest-keepers",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Keepers care for lanterns and ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "stories",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "empty bowls only",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p1-chest-meaning",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A rushed keeper who missed the ____ left the lantern dim.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "point",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil smell",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "faintly",
+          "theme",
+          "keepers",
+          "meaning"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p1-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p1-why-the-isles-need-keepers",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-5-p1-meaning-check",
+      "orderOnPath": 4,
+      "prompt": "Trace the theme and quote a line that supports it.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RL.1",
+        "5.RL.2",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-rl-1",
+        "skill-5-rl-2",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p1-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p1-meaning-1",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the theme of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The isles need keepers who read for meaning, not just speed.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fastest reader always lights the harbor.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The Hush should cover every story forever.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p1-meaning-2",
+          "solCodes": [
+            "5.RL.1",
+            "5.RL.2"
+          ],
+          "skillIds": [
+            "skill-5-rl-1",
+            "skill-5-rl-2"
+          ],
+          "kind": "literal",
+          "prompt": "How does the child connect this page to earlier islands?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A finished page without understanding did not restore the light.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Earlier islands never asked for meaning.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child had never seen a dim lantern.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p1-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states why keepers are needed?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Keepers are needed because stories hold the isles together, and only careful reading can lift those stories out of the fog.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip set the lantern on a flat stone and waited while the child read the opening.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip's tail flicked once.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Keepers are needed because stories hold the isles together, and only careful reading can lift those stories out of the fog."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-5-p1-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p1-why-the-isles-need-keepers",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-5-p1-glow-read",
+      "orderOnPath": 5,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p2-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p2-greek-and-latin-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-5-p2-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p2-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p2-trail-transport",
+            "task": "Use the Latin root port, which means carry.",
+            "target": "transport",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "trans-port-0",
+                "label": "trans-port",
+                "correct": true
+              },
+              {
+                "id": "tran-sport-1",
+                "label": "tran-sport",
+                "correct": false
+              },
+              {
+                "id": "tra-nsport-2",
+                "label": "tra-nsport",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p2-trail-predict",
+            "task": "Use the Latin root dict, which means say.",
+            "target": "predict",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "pre-dict-0",
+                "label": "pre-dict",
+                "correct": true
+              },
+              {
+                "id": "pred-ict-1",
+                "label": "pred-ict",
+                "correct": false
+              },
+              {
+                "id": "predi-ct-2",
+                "label": "predi-ct",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p2-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p2-greek-and-latin-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-5-p2-page-read",
+      "orderOnPath": 7,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RI.1",
+        "5.RI.2",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p2-word-chest",
+          "challenge-5-p2-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p2-page-check",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the Latin root port mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "carry",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "light",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "fog",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p2-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p2-greek-and-latin-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-5-p2-word-chest",
+      "orderOnPath": 8,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p2-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p2-chest-transport",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Transport means to ____ across.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "carry",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p2-chest-predict",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Predict means to say ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "beforehand",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "never",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p2-chest-structure",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Structure is the way a text is ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "built",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "erased",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p2-chest-contradict",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Contradict means to say ____ a statement.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "against",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "under",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "transport",
+          "predict",
+          "structure",
+          "contradict"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p2-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p2-greek-and-latin-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-5-p2-meaning-check",
+      "orderOnPath": 9,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RI.1",
+        "5.RV.1",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-ri-1",
+        "skill-5-rv-1",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p2-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p2-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p2-meaning-1",
+          "solCodes": [
+            "5.RI.1",
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1",
+            "skill-5-rv-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Greek and Latin word parts help a keeper read hard peak words, together with context.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Word parts should replace reading the sentence.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Peak pages should use only short words.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p2-meaning-2",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does predict mean if dict means say?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "say beforehand",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "carry across",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "write with light",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p2-meaning-3",
+          "solCodes": [
+            "5.RV.1",
+            "5.DSR"
+          ],
+          "skillIds": [
+            "skill-5-rv-1",
+            "skill-5-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that word parts work with context?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Word parts do not replace context. They work with context.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Peak pages use long words built from Greek and Latin parts.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A keeper who knows these parts can decode a hard word and then test the meaning in the sentence.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Word parts do not replace context. They work with context."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-5-p2-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p2-greek-and-latin-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-5-p2-glow-read",
+      "orderOnPath": 10,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p2-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p3-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p3-the-keeper-who-changed",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-5-p3-sound-trail",
+      "orderOnPath": 11,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p2-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p3-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p3-trail-resisted",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "resisted",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "resist-ed-0",
+                "label": "resist-ed",
+                "correct": true
+              },
+              {
+                "id": "resi-sted-1",
+                "label": "resi-sted",
+                "correct": false
+              },
+              {
+                "id": "re-sisted-2",
+                "label": "re-sisted",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p3-trail-quoted",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "quoted",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "quot-ed-0",
+                "label": "quot-ed",
+                "correct": true
+              },
+              {
+                "id": "quo-ted-1",
+                "label": "quo-ted",
+                "correct": false
+              },
+              {
+                "id": "q-uoted-2",
+                "label": "q-uoted",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p3-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p3-the-keeper-who-changed",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-5-p3-page-read",
+      "orderOnPath": 12,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.1",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-1",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p3-word-chest",
+          "challenge-5-p3-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p3-page-check",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What could Rhee not do at the start of the tale?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "say what any tale was about",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "repeat the last sentence",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "race across the peak",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p3-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p3-the-keeper-who-changed",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-5-p3-word-chest",
+      "orderOnPath": 13,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p3-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p3-chest-resisted",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rhee resisted, so Rhee ____ doing the reread at first.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "pushed back against",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "enjoyed",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p3-chest-quoted",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The older keeper asked for a ____ line.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "quoted",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invented",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p3-chest-plot",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The plot is the ____ of events.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sequence",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cover",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p3-chest-theme",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rhee finally named the ____ of the tale.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "theme",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil price",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "resisted",
+          "quoted",
+          "plot",
+          "theme"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p3-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p3-the-keeper-who-changed",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-5-p3-meaning-check",
+      "orderOnPath": 14,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RL.1",
+        "5.RL.2",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-rl-1",
+        "skill-5-rl-2",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps",
+        "retell-success"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p3-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p3-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p3-meaning-1",
+          "solCodes": [
+            "5.RL.1",
+            "5.RL.2"
+          ],
+          "skillIds": [
+            "skill-5-rl-1",
+            "skill-5-rl-2"
+          ],
+          "kind": "inferential",
+          "prompt": "How does Rhee change?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee stops treating speed as the only proof of reading and learns to quote meaning.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee races even faster and ignores every question.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee leaves the peak and never reads again.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p3-meaning-2",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "retell",
+          "prompt": "What is the plot structure of this tale?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee rushes, the lantern fails, and Rhee changes after rereading for evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee lights the lantern first and then refuses to read.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The tale has no problem and no change.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p3-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows Rhee's new understanding?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee finally said the tale was about carrying meaning, not winning a race.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Years ago a young keeper named Rhee raced across Theme Peak to be first.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee blamed the oil, then the wind, then Pip.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Rhee finally said the tale was about carrying meaning, not winning a race."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-5-p3-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p3-the-keeper-who-changed",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-5-p3-glow-read",
+      "orderOnPath": 15,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p3-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-5-p4-sound-trail",
+      "orderOnPath": 16,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p3-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p4-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p4-trail-structure",
+            "task": "Use the Latin root struct, which means build.",
+            "target": "structure",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "struct-ure-0",
+                "label": "struct-ure",
+                "correct": true
+              },
+              {
+                "id": "struc-ture-1",
+                "label": "struc-ture",
+                "correct": false
+              },
+              {
+                "id": "stru-cture-2",
+                "label": "stru-cture",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p4-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p4-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-5-p4-page-read",
+      "orderOnPath": 17,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RI.1",
+        "5.RI.2",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p4-word-chest",
+          "challenge-5-p4-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p4-page-check",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is a claim?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a statement that needs support",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the last word on a page",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a lantern wick",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p4-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-5-p4-word-chest",
+      "orderOnPath": 18,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p4-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p4-chest-claim",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A claim is a statement that needs ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "support",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a race",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p4-chest-reason",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A reason explains ____ a claim is true.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "why",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "never",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p4-chest-evidence",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Evidence is the ____ line that supports a reason.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "quoted",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p4-chest-opinion",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A reason without evidence is only an ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "opinion",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil measurement",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "claim",
+          "reason",
+          "evidence",
+          "opinion"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p4-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-5-p4-meaning-check",
+      "orderOnPath": 19,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RI.1",
+        "5.RI.2",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p4-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p4-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p4-meaning-1",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper matches each reason to quoted evidence that supports a claim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Opinions should replace quoted lines.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Claims never need reasons.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p4-meaning-2",
+          "solCodes": [
+            "5.RI.2",
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-2",
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What makes thinking easier to check?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Listing the claim, the reason, and the quoted line in order.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Hiding the evidence.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Speaking louder than the text.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p4-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that a reason without evidence is weak?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A reason without evidence is only an opinion.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "On Theme Peak a keeper often makes a claim, which is a statement that needs support.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Keepers list the claim, the reason, and the quoted line in that order.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "A reason without evidence is only an opinion."
+        }
+      ],
+      "payload": {
+        "focus": "evidence-line"
+      }
+    },
+    {
+      "id": "challenge-5-p4-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-5-p4-glow-read",
+      "orderOnPath": 20,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p4-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-cluster-1-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": null,
+      "cluster": 1,
+      "mapNodeId": "node-5-cluster-1-review-gate",
+      "orderOnPath": 21,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1",
+        "5.DSR",
+        "5.RI.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1",
+        "skill-5-dsr",
+        "skill-5-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-meaning-check",
+          "challenge-5-p2-meaning-check",
+          "challenge-5-p3-meaning-check",
+          "challenge-5-p4-meaning-check"
+        ],
+        "retryChallengeId": "challenge-5-p1-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g5-gate-1-1",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "If dict means say, predict means ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "say beforehand",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "carry across",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-gate-1-2",
+          "solCodes": [
+            "5.DSR",
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which quoted line supports the reason on the card?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A rushed keeper who missed the point left the lantern dim.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "A peak card claims that careful reading lights a lantern.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "A rushed keeper who missed the point left the lantern dim."
+        },
+        {
+          "id": "g5-gate-1-3",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the card's claim?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Careful reading lights a lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "Speed alone lights a lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-5-p1-why-the-isles-need-keepers",
+          "story-5-p2-greek-and-latin-on-the-peak",
+          "story-5-p3-the-keeper-who-changed",
+          "story-5-p4-reasons-and-evidence"
+        ],
+        "newPageText": "A peak card claims that careful reading lights a lantern. The reason is that meaning, not speed, restores a page. The quoted line says a rushed keeper who missed the point left the lantern dim.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-5-p5-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p5-two-voices-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-5-p5-sound-trail",
+      "orderOnPath": 22,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p4-meaning-check",
+          "challenge-5-cluster-1-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-5-p5-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p5-trail-purpose",
+            "task": "Break purpose into syllables.",
+            "target": "purpose",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "pur-pose-0",
+                "label": "pur-pose",
+                "correct": true
+              },
+              {
+                "id": "purp-ose-1",
+                "label": "purp-ose",
+                "correct": false
+              },
+              {
+                "id": "pu-rpose-2",
+                "label": "pu-rpose",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p5-trail-account",
+            "task": "Break account into syllables.",
+            "target": "account",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ac-count-0",
+                "label": "ac-count",
+                "correct": true
+              },
+              {
+                "id": "acc-ount-1",
+                "label": "acc-ount",
+                "correct": false
+              },
+              {
+                "id": "a-ccount-2",
+                "label": "a-ccount",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p5-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p5-two-voices-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-5-p5-page-read",
+      "orderOnPath": 23,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.1",
+        "5.RV.1",
+        "5.RL.3"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-1",
+        "skill-5-rv-1",
+        "skill-5-rl-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p5-word-chest",
+          "challenge-5-p5-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p5-page-check",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does Rhee treat as the prize?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "reaching the peak first and seeing the view",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "naming the theme",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "quoting a line",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p5-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p5-two-voices-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-5-p5-word-chest",
+      "orderOnPath": 24,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p5-chest-prize",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Rhee thinks the view is the ____ for winning.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reward",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "fog",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p5-chest-voices",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Two voices tell the climb in ____ ways.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "different",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "identical",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p5-chest-purpose",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The two tellers have different ____ for the story.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reasons",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "wicks",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p5-chest-theme",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The lantern warmed after the ____ was named.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "theme",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "race",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "prize",
+          "voices",
+          "purpose",
+          "theme"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p5-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p5-two-voices-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-5-p5-meaning-check",
+      "orderOnPath": 25,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RL.3",
+        "5.RL.1",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-rl-3",
+        "skill-5-rl-1",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p5-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p5-meaning-1",
+          "solCodes": [
+            "5.RL.3"
+          ],
+          "skillIds": [
+            "skill-5-rl-3"
+          ],
+          "kind": "inferential",
+          "prompt": "How do the two points of view differ?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee focuses on speed and winning, and the child focuses on reading and light.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Both voices say the race lit the lantern.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Neither voice mentions the climb.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p5-meaning-2",
+          "solCodes": [
+            "5.RL.3",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-3",
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Which account matches the Keeper's Book?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child's account, because the lantern warmed after the theme was named.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee's account, because finishing first always lights a lantern.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Neither account, because the lantern never warmed.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p5-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.3"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-3"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows why the child's point of view matches the book?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The lantern warmed only after the theme was named, not after the race.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "I reached the peak first, and the view was the prize.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee told the climb this way.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The lantern warmed only after the theme was named, not after the race."
+        }
+      ],
+      "payload": {
+        "focus": "compare-texts"
+      }
+    },
+    {
+      "id": "challenge-5-p5-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p5-two-voices-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-5-p5-glow-read",
+      "orderOnPath": 26,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p6-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p6-authors-purpose-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-5-p6-sound-trail",
+      "orderOnPath": 27,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p6-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p6-trail-perspective",
+            "task": "Break perspective into syllables.",
+            "target": "perspective",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "per-spec-tive-0",
+                "label": "per-spec-tive",
+                "correct": true
+              },
+              {
+                "id": "pers-pective-1",
+                "label": "pers-pective",
+                "correct": false
+              },
+              {
+                "id": "pe-rspective-2",
+                "label": "pe-rspective",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p6-trail-persuades",
+            "task": "Break persuades into syllables.",
+            "target": "persuades",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "per-suades-0",
+                "label": "per-suades",
+                "correct": true
+              },
+              {
+                "id": "pers-uades-1",
+                "label": "pers-uades",
+                "correct": false
+              },
+              {
+                "id": "pe-rsuades-2",
+                "label": "pe-rsuades",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p6-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p6-authors-purpose-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-5-p6-page-read",
+      "orderOnPath": 28,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RI.1",
+        "5.RI.2",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p6-word-chest",
+          "challenge-5-p6-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p6-page-check",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the purpose of the last Keeper's Book pages?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "to explain why the isles need keepers",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "to hide the harbor lantern",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "to list oil prices",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p6-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p6-authors-purpose-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-5-p6-word-chest",
+      "orderOnPath": 29,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p6-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p6-chest-perspective",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Perspective is the ____ of a text.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "viewpoint",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cover color",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p6-chest-persuades",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "An author persuades when trying to get a reader to ____ something.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "believe or do",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "forget",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p6-chest-informs",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The author informs the reader with ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reasons",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "only jokes",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p6-chest-purpose",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Purpose is the ____ a text was written.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reason",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "wick",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "perspective",
+          "persuades",
+          "informs",
+          "purpose"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p6-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p6-authors-purpose-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-5-p6-meaning-check",
+      "orderOnPath": 30,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RI.2",
+        "5.RI.1",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-ri-2",
+        "skill-5-ri-1",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p6-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p6-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p6-meaning-1",
+          "solCodes": [
+            "5.RI.2"
+          ],
+          "skillIds": [
+            "skill-5-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Purpose and Perspective",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Two Voices on the Peak",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Why the Isles Need Keepers",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p6-meaning-2",
+          "solCodes": [
+            "5.RI.2",
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-2",
+            "skill-5-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "How can a heading reveal purpose?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A heading that asks why keepers matter suggests the purpose is to explain.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A heading always means the text is a joke.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Headings never relate to purpose.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p6-meaning-3",
+          "solCodes": [
+            "5.RI.2",
+            "5.DSR"
+          ],
+          "skillIds": [
+            "skill-5-ri-2",
+            "skill-5-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that the author also persuades?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "If the last sentence asks the reader to carry meaning home, the author is also persuading.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Perspective is the viewpoint from which a text is told.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The last Keeper's Book pages have a purpose: to explain why the isles need keepers.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "If the last sentence asks the reader to carry meaning home, the author is also persuading."
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-5-p6-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p6-authors-purpose-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-5-p6-glow-read",
+      "orderOnPath": 31,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p6-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p7-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p7-tracing-the-theme",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-5-p7-sound-trail",
+      "orderOnPath": 32,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p6-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p7-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p7-trail-traced",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "traced",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "trac-ed-0",
+                "label": "trac-ed",
+                "correct": true
+              },
+              {
+                "id": "tra-ced-1",
+                "label": "tra-ced",
+                "correct": false
+              },
+              {
+                "id": "t-raced-2",
+                "label": "t-raced",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p7-trail-returning",
+            "task": "Use the prefix re- and the suffix -ing.",
+            "target": "returning",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-turn-ing-0",
+                "label": "re-turn-ing",
+                "correct": true
+              },
+              {
+                "id": "ret-urning-1",
+                "label": "ret-urning",
+                "correct": false
+              },
+              {
+                "id": "r-eturning-2",
+                "label": "r-eturning",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p7-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p7-tracing-the-theme",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-5-p7-page-read",
+      "orderOnPath": 33,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.1",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-1",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p7-word-chest",
+          "challenge-5-p7-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p7-page-check",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did Story Grove ask the child to find?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "what a tale was about",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "only letter sounds",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a washed-up map",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p7-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p7-tracing-the-theme",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-5-p7-word-chest",
+      "orderOnPath": 34,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p7-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p7-chest-traced",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child traced, or ____, the theme across the pages.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "followed",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hid",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p7-chest-theme",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A theme is the idea that keeps ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "returning",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "vanishing",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p7-chest-returning",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A returning idea comes ____ again.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "never",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p7-chest-quoted",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child quoted one ____ from each earlier island.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "line",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil drop",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "traced",
+          "theme",
+          "returning",
+          "quoted"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p7-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p7-tracing-the-theme",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-5-p7-meaning-check",
+      "orderOnPath": 35,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RL.1",
+        "5.RL.2",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-rl-1",
+        "skill-5-rl-2",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p7-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p7-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p7-meaning-1",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What theme does the child trace across the islands?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading restores light only when the reader understands.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fastest climb always lights the harbor.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Each island has a different idea that never returns.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p7-meaning-2",
+          "solCodes": [
+            "5.RL.1",
+            "5.RL.2"
+          ],
+          "skillIds": [
+            "skill-5-rl-1",
+            "skill-5-rl-2"
+          ],
+          "kind": "literal",
+          "prompt": "What does Pip say a theme is?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the idea that keeps returning, not a single event",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the first event in a plot only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the speed of the reread",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p7-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states the theme the child traces?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading restores light only when the reader understands.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "At a stone table on the peak, the child laid out the restored chapter pages in order.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The harbor, far below, answered with a faint gold pulse.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Reading restores light only when the reader understands."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-5-p7-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p7-tracing-the-theme",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-5-p7-glow-read",
+      "orderOnPath": 36,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p7-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-5-p8-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p7-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p8-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p8-trail-relationships",
+            "task": "Break relationships into parts.",
+            "target": "relationships",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-la-tion-ships-0",
+                "label": "re-la-tion-ships",
+                "correct": true
+              },
+              {
+                "id": "relat-ionships-1",
+                "label": "relat-ionships",
+                "correct": false
+              },
+              {
+                "id": "re-lationships-2",
+                "label": "re-lationships",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p8-trail-sequence",
+            "task": "Break sequence into syllables.",
+            "target": "sequence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "se-quence-0",
+                "label": "se-quence",
+                "correct": true
+              },
+              {
+                "id": "seq-uence-1",
+                "label": "seq-uence",
+                "correct": false
+              },
+              {
+                "id": "sequ-ence-2",
+                "label": "sequ-ence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p8-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-5-p8-page-read",
+      "orderOnPath": 38,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RI.1",
+        "5.RI.2",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p8-word-chest",
+          "challenge-5-p8-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p8-page-check",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does a cause-and-effect relationship tell?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "why something happened and what followed",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "only the color of the ink",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "how fast a keeper can run",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p8-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-5-p8-word-chest",
+      "orderOnPath": 39,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p8-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p8-chest-relationships",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Relationships are the ways ideas ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "connect",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p8-chest-sequence",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A sequence is a set ____ of steps.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "order",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "joke",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p8-chest-signal",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Because is a ____ word for cause.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "signal",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "silent",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p8-chest-structure",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Missing the relationship can make a text seem to have no ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "structure",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "lantern",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "relationships",
+          "sequence",
+          "signal",
+          "structure"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p8-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-5-p8-meaning-check",
+      "orderOnPath": 40,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RI.1",
+        "5.RI.3",
+        "5.RI.2",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-ri-1",
+        "skill-5-ri-3",
+        "skill-5-ri-2",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p8-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p8-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p8-meaning-1",
+          "solCodes": [
+            "5.RI.1",
+            "5.RI.3"
+          ],
+          "skillIds": [
+            "skill-5-ri-1",
+            "skill-5-ri-3"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Naming how ideas connect helps a keeper summarize and choose evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Signal words should be ignored.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Peak texts have no structure.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p8-meaning-2",
+          "solCodes": [
+            "5.RI.2"
+          ],
+          "skillIds": [
+            "skill-5-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Which signal words often mark comparison?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Both and unlike",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "First and last only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Wick and oil",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p8-meaning-3",
+          "solCodes": [
+            "5.RI.3",
+            "5.DSR"
+          ],
+          "skillIds": [
+            "skill-5-ri-3",
+            "skill-5-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line gives a peak example of cause and effect?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "On Theme Peak, a cause might be careless reading, and the effect might be a dim harbor lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Ideas in a peak text connect in patterns called relationships.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Signal words help.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "On Theme Peak, a cause might be careless reading, and the effect might be a dim harbor lantern."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-5-p8-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-5-p8-glow-read",
+      "orderOnPath": 41,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p8-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-cluster-2-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": null,
+      "cluster": 2,
+      "mapNodeId": "node-5-cluster-2-review-gate",
+      "orderOnPath": 42,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1",
+        "5.DSR",
+        "5.RL.3",
+        "5.RI.3"
+      ],
+      "skillIds": [
+        "skill-5-rv-1",
+        "skill-5-dsr",
+        "skill-5-rl-3",
+        "skill-5-ri-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-meaning-check",
+          "challenge-5-p6-meaning-check",
+          "challenge-5-p7-meaning-check",
+          "challenge-5-p8-meaning-check"
+        ],
+        "retryChallengeId": "challenge-5-p7-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g5-gate-2-1",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Perspective means the ____ of a text.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "viewpoint",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil level",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-gate-2-2",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.3"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-3"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows the account that matches the Keeper's Book?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The lantern warmed after the theme was named.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "The prize was finishing first.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The lantern warmed after the theme was named."
+        },
+        {
+          "id": "g5-gate-2-3",
+          "solCodes": [
+            "5.RI.3"
+          ],
+          "skillIds": [
+            "skill-5-ri-3"
+          ],
+          "kind": "inferential",
+          "prompt": "What relationship connects the two accounts?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "compare and contrast",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a list of oil prices",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-5-p5-two-voices-on-the-peak",
+          "story-5-p6-authors-purpose-on-the-peak",
+          "story-5-p7-tracing-the-theme",
+          "story-5-p8-relationships-in-a-peak-text"
+        ],
+        "newPageText": "Two keepers describe the same climb. One says the prize was finishing first. The other says the lantern warmed after the theme was named. The second account matches the Keeper's Book.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-5-p9-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p9-pip-asks-for-the-claim",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-5-p9-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p8-meaning-check",
+          "challenge-5-cluster-2-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-5-p9-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p9-trail-supported",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "supported",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "support-ed-0",
+                "label": "support-ed",
+                "correct": true
+              },
+              {
+                "id": "sup-ported-1",
+                "label": "sup-ported",
+                "correct": false
+              },
+              {
+                "id": "su-pported-2",
+                "label": "su-pported",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p9-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p9-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p9-pip-asks-for-the-claim",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-5-p9-page-read",
+      "orderOnPath": 44,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.1",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-1",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p9-word-chest",
+          "challenge-5-p9-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p9-page-check",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What claim does the child make?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "The isles need keepers who read for meaning.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The isles need keepers who race.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The isles need no keepers at all.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p9-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p9-pip-asks-for-the-claim",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-5-p9-word-chest",
+      "orderOnPath": 45,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p9-chest-claim",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child's claim is a statement that Pip asks to ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "support",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "erase",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p9-chest-quoted",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child quoted, or used the ____ words, from a peak page.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "exact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "opposite",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p9-chest-supported",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Two quotes ____ the same claim.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "backed up",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hid",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p9-chest-evidence",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip asks for evidence, or a quoted ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "line",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "race time",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "claim",
+          "quoted",
+          "supported",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p9-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p9-pip-asks-for-the-claim",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-5-p9-meaning-check",
+      "orderOnPath": 46,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RL.1",
+        "5.RI.1",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-rl-1",
+        "skill-5-ri-1",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p9-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p9-meaning-1",
+          "solCodes": [
+            "5.RL.1",
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1",
+            "skill-5-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "Why can the two quotes support the same claim?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Both show that careful reading and true lines matter more than speed or volume.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Both quotes are about winning a race.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The quotes contradict the child's claim.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p9-meaning-2",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does Pip ask for after the reason?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "evidence, as a quoted line",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a faster reread only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a new oil bowl",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p9-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line is the child's first piece of evidence?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper who rushed and missed the point left the lantern dim, even if the words were fast.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip stood beside the peak lantern and asked the child for one claim.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip's lantern brightened.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "A keeper who rushed and missed the point left the lantern dim, even if the words were fast."
+        }
+      ],
+      "payload": {
+        "focus": "evidence-line"
+      }
+    },
+    {
+      "id": "challenge-5-p9-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p9-pip-asks-for-the-claim",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-5-p9-glow-read",
+      "orderOnPath": 47,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p10-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p10-relighting-the-harbor",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-5-p10-sound-trail",
+      "orderOnPath": 48,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p10-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p10-trail-incomplete",
+            "task": "Use the prefix in-, which can mean not.",
+            "target": "incomplete",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "in-complete-0",
+                "label": "in-complete",
+                "correct": true
+              },
+              {
+                "id": "inc-omplete-1",
+                "label": "inc-omplete",
+                "correct": false
+              },
+              {
+                "id": "i-ncomplete-2",
+                "label": "i-ncomplete",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p10-trail-summarizing",
+            "task": "Break summarizing into parts.",
+            "target": "summarizing",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "sum-ma-riz-ing-0",
+                "label": "sum-ma-riz-ing",
+                "correct": true
+              },
+              {
+                "id": "su-mmarizing-1",
+                "label": "su-mmarizing",
+                "correct": false
+              },
+              {
+                "id": "summar-izing-2",
+                "label": "summar-izing",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p10-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p10-relighting-the-harbor",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-5-p10-page-read",
+      "orderOnPath": 49,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RI.1",
+        "5.RI.2",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p10-word-chest",
+          "challenge-5-p10-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p10-page-check",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "When can the harbor lantern receive the beam from Theme Peak?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "when the sixth chapter page returns",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "when one island is finished",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "when a keeper races down the peak",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p10-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p10-relighting-the-harbor",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-5-p10-word-chest",
+      "orderOnPath": 50,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p10-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p10-chest-incomplete",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A missing page leaves the harbor light ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "not finished",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "fully done",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p10-chest-restored",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A restored chapter page has been ____ to the book.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p10-chest-summarizing",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The light records reading, ____, quoting, and understanding.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "summarizing",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "skipping",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p10-chest-quoting",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Quoting means using ____ words from a text.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "exact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invented",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "incomplete",
+          "restored",
+          "summarizing",
+          "quoting"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p10-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p10-relighting-the-harbor",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-5-p10-meaning-check",
+      "orderOnPath": 51,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RI.2",
+        "5.RI.1",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-ri-2",
+        "skill-5-ri-1",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p10-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p10-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p10-meaning-1",
+          "solCodes": [
+            "5.RI.2"
+          ],
+          "skillIds": [
+            "skill-5-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "How the Harbor Lantern Returns",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Tracing the Theme",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Two Voices on the Peak",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p10-meaning-2",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the harbor light record?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reading, summarizing, quoting, and understanding",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "speed alone",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "an official test score",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p10-meaning-3",
+          "solCodes": [
+            "5.RI.1",
+            "5.DSR"
+          ],
+          "skillIds": [
+            "skill-5-ri-1",
+            "skill-5-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that one finished island is not enough?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "It does not light because one island is finished. It lights when the Keeper's Book holds every restored chapter page.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The harbor lantern is the last light on the map.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child's work on the peak is to restore the last chapter page so the harbor can shine.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "It does not light because one island is finished. It lights when the Keeper's Book holds every restored chapter page."
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-5-p10-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p10-relighting-the-harbor",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-5-p10-glow-read",
+      "orderOnPath": 52,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p10-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p11-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p11-the-child-and-pip-descend",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-5-p11-sound-trail",
+      "orderOnPath": 53,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p10-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p11-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p11-trail-shortcut",
+            "task": "Break shortcut into syllables.",
+            "target": "shortcut",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "short-cut-0",
+                "label": "short-cut",
+                "correct": true
+              },
+              {
+                "id": "shor-tcut-1",
+                "label": "shor-tcut",
+                "correct": false
+              },
+              {
+                "id": "sho-rtcut-2",
+                "label": "sho-rtcut",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p11-trail-paused",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "paused",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "paus-ed-0",
+                "label": "paus-ed",
+                "correct": true
+              },
+              {
+                "id": "pau-sed-1",
+                "label": "pau-sed",
+                "correct": false
+              },
+              {
+                "id": "pa-used-2",
+                "label": "pa-used",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p11-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p11-the-child-and-pip-descend",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-5-p11-page-read",
+      "orderOnPath": 54,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.1",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-1",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p11-word-chest",
+          "challenge-5-p11-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p11-page-check",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the child tell the younger keeper to do?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "Read until you can say what the page is about, then quote the line that proves it.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Race to the lantern and skip the questions.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Hide the page so no one else can read it.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p11-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p11-the-child-and-pip-descend",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-5-p11-word-chest",
+      "orderOnPath": 55,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p11-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p11-chest-paused",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child paused, or ____, to reread the claim.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "stopped",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "raced",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p11-chest-shortcut",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child did not hand over a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "quicker way that skips steps",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "quoted line",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p11-chest-habit",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Careful reading had become the child's own ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "regular practice",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil bowl",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p11-chest-quoted",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The younger keeper should quote the line that ____ the answer.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "proves",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hides",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "paused",
+          "shortcut",
+          "habit",
+          "quoted"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p11-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p11-the-child-and-pip-descend",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-5-p11-meaning-check",
+      "orderOnPath": 56,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RL.1",
+        "5.RL.2",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-rl-1",
+        "skill-5-rl-2",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p11-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p11-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p11-meaning-1",
+          "solCodes": [
+            "5.RL.1",
+            "5.RL.2"
+          ],
+          "skillIds": [
+            "skill-5-rl-1",
+            "skill-5-rl-2"
+          ],
+          "kind": "inferential",
+          "prompt": "How has the child changed since the first harbor day?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child now owns the habit of careful reading and can teach it without a shortcut.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child now skips every page.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child no longer needs to read at all.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p11-meaning-2",
+          "solCodes": [
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Why does the child pause on the path?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "to reread the claim and the quoted lines",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "to count how fast the climb was",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "to hide the peak page",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p11-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows the advice the child gives?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Read until you can say what the page is about, then quote the line that proves it.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "With the last peak page restored, the child and Pip started down the stone path.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The younger keeper frowned, then opened a page and tried.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Read until you can say what the page is about, then quote the line that proves it."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-5-p11-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p11-the-child-and-pip-descend",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-5-p11-glow-read",
+      "orderOnPath": 57,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p11-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-5-p12-sound-trail",
+      "orderOnPath": 58,
+      "prompt": "Use a Greek or Latin word part to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "5.FFR.3"
+      ],
+      "skillIds": [
+        "skill-5-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p11-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-5-p12-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p12-trail-restored",
+            "task": "Use the prefix re- and the suffix -ed.",
+            "target": "restored",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-stor-ed-0",
+                "label": "re-stor-ed",
+                "correct": true
+              },
+              {
+                "id": "res-tored-1",
+                "label": "res-tored",
+                "correct": false
+              },
+              {
+                "id": "r-estored-2",
+                "label": "r-estored",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p12-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-5-p12-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-5-p12-page-read",
+      "orderOnPath": 59,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RI.1",
+        "5.RI.2",
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-ri-1",
+        "skill-5-ri-2",
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-5-p12-word-chest",
+          "challenge-5-p12-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p12-page-check",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the beam from the peak travel?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "down to the harbor lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "back into the Hush only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "into the supply shed",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-5-p12-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-5-p12-word-chest",
+      "orderOnPath": 60,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p12-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g5-p12-chest-trace",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The child can ____ the theme across the islands.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "follow",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p12-chest-theme",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The journey's theme is reading with ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "understanding",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "speed only",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p12-chest-restored",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The chapter page is ____ to the Keeper's Book.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "torn out",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p12-chest-evidence",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper shows the line that ____ what a page means.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "proves",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "erases",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "trace",
+          "theme",
+          "restored",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-5-p12-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-5-p12-meaning-check",
+      "orderOnPath": 61,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "5.RI.2",
+        "5.RI.1",
+        "5.RL.1",
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-ri-2",
+        "skill-5-ri-1",
+        "skill-5-rl-1",
+        "skill-5-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p12-page-read"
+        ],
+        "opensNodes": [
+          "challenge-5-p12-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g5-p12-meaning-1",
+          "solCodes": [
+            "5.RI.2"
+          ],
+          "skillIds": [
+            "skill-5-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Lighting Theme Peak",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "How Ideas Connect",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Two Voices on the Peak",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p12-meaning-2",
+          "solCodes": [
+            "5.RI.1",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1",
+            "skill-5-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What do the lanterns ask for?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a keeper who can say what a page means and show the line that proves it",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a race down the peak",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a hidden Keeper's Book",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-p12-meaning-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states the journey's theme?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading with understanding restores the light.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A beam from the peak travels down to the harbor lantern.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child may revisit any lit island and reread a page.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Reading with understanding restores the light."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-5-p12-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-5-p12-glow-read",
+      "orderOnPath": 62,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR"
+      ],
+      "skillIds": [
+        "skill-5-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p12-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-5-cluster-3-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": null,
+      "cluster": 3,
+      "mapNodeId": "node-5-cluster-3-review-gate",
+      "orderOnPath": 63,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "5.RV.1",
+        "5.RI.1",
+        "5.DSR",
+        "5.RL.1"
+      ],
+      "skillIds": [
+        "skill-5-rv-1",
+        "skill-5-ri-1",
+        "skill-5-dsr",
+        "skill-5-rl-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-meaning-check",
+          "challenge-5-p10-meaning-check",
+          "challenge-5-p11-meaning-check",
+          "challenge-5-p12-meaning-check"
+        ],
+        "retryChallengeId": "challenge-5-p11-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g5-gate-3-1",
+          "solCodes": [
+            "5.RV.1"
+          ],
+          "skillIds": [
+            "skill-5-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Restored means the chapter page was ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "left unread",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-gate-3-2",
+          "solCodes": [
+            "5.RI.1"
+          ],
+          "skillIds": [
+            "skill-5-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the beam travel?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "toward the harbor lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "into the supply shed",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g5-gate-3-3",
+          "solCodes": [
+            "5.DSR",
+            "5.RL.1"
+          ],
+          "skillIds": [
+            "skill-5-dsr",
+            "skill-5-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line is Pip's last instruction?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Carry the meaning home.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "Theme Peak is lit.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Carry the meaning home."
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-5-p9-pip-asks-for-the-claim",
+          "story-5-p10-relighting-the-harbor",
+          "story-5-p11-the-child-and-pip-descend",
+          "story-5-p12-lighting-theme-peak"
+        ],
+        "newPageText": "Theme Peak is lit. The last chapter page is restored. Pip says, Carry the meaning home. A beam travels toward the harbor lantern.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,6383 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "challenge-4-p1-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p1-two-notes-from-the-lookout",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-4-p1-sound-trail",
+      "orderOnPath": 1,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "opensNodes": [
+          "challenge-4-p1-page-read"
+        ],
+        "notes": "First node on Evidence Ridge is open."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p1-trail-lookout",
+            "task": "Break lookout into syllables.",
+            "target": "lookout",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "look-out-0",
+                "label": "look-out",
+                "correct": true
+              },
+              {
+                "id": "loo-kout-1",
+                "label": "loo-kout",
+                "correct": false
+              },
+              {
+                "id": "lo-okout-2",
+                "label": "lo-okout",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p1-trail-accounts",
+            "task": "Split the prefix or ending.",
+            "target": "accounts",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ac-counts-0",
+                "label": "ac-counts",
+                "correct": true
+              },
+              {
+                "id": "acc-ounts-1",
+                "label": "acc-ounts",
+                "correct": false
+              },
+              {
+                "id": "account-s-2",
+                "label": "account-s",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p1-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p1-two-notes-from-the-lookout",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-4-p1-page-read",
+      "orderOnPath": 2,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1",
+        "4.RI.3"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1",
+        "skill-4-ri-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p1-word-chest",
+          "challenge-4-p1-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p1-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does note A say cracked?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the glass",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the oil bowl",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the ridge path",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p1-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p1-two-notes-from-the-lookout",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-4-p1-word-chest",
+      "orderOnPath": 3,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p1-chest-lookout",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A lookout is a high place where someone ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "watches",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "sleeps",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p1-chest-cracked",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Cracked glass has a thin ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "split",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "song",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p1-chest-accounts",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Two accounts are two ____ of what happened.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "tellings",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "lanterns",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p1-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Evidence is a line that ____ an answer.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "supports",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hides",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "lookout",
+          "cracked",
+          "accounts",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p1-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p1-two-notes-from-the-lookout",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-4-p1-meaning-check",
+      "orderOnPath": 4,
+      "prompt": "Compare the two notes and choose the line that proves an answer.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.3",
+        "4.DSR",
+        "4.RI.1"
+      ],
+      "skillIds": [
+        "skill-4-ri-3",
+        "skill-4-dsr",
+        "skill-4-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p1-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p1-meaning-1",
+          "solCodes": [
+            "4.RI.3",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-ri-3",
+            "skill-4-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "How do the two notes disagree?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Note A blames cracked glass, and note B blames an empty oil bowl.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Both notes say the wick was missing.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Both notes say the lantern never went dark.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p1-meaning-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.3"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-3"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line from note A shows why that lookout says the lantern went dark?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The ridge lantern went dark after the wind cracked the glass.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The oil bowl was empty.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The glass was still whole.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The ridge lantern went dark after the wind cracked the glass."
+        },
+        {
+          "id": "g4-p1-meaning-3",
+          "solCodes": [
+            "4.RI.3",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-3",
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What should a keeper do because the accounts disagree?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Find which lines match the lantern itself.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Throw both notes off the ridge.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Choose the shorter note without reading.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "compare-texts"
+      }
+    },
+    {
+      "id": "challenge-4-p1-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p1-two-notes-from-the-lookout",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-4-p1-glow-read",
+      "orderOnPath": 5,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p2-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p2-the-keeper-who-compared",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-4-p2-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p2-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p2-trail-compared",
+            "task": "Split the suffix from the base word.",
+            "target": "compared",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "compar-ed-0",
+                "label": "compar-ed",
+                "correct": true
+              },
+              {
+                "id": "comp-ared-1",
+                "label": "comp-ared",
+                "correct": false
+              },
+              {
+                "id": "co-mpared-2",
+                "label": "co-mpared",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p2-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p2-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p2-the-keeper-who-compared",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-4-p2-page-read",
+      "orderOnPath": 7,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RL.1",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-rl-1",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p2-word-chest",
+          "challenge-4-p2-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p2-page-check",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did Mira find in the oil bowl?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a thin gold layer of oil",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "an empty dry bowl",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a cracked wick",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p2-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p2-the-keeper-who-compared",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-4-p2-word-chest",
+      "orderOnPath": 8,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p2-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p2-chest-quoted",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Mira quoted note A, so she said the ____ words.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "exact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "opposite",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p2-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The split pane is ____ that the glass cracked.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a fact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a guess",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p2-chest-compared",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Mira compared the notes with the ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "harbor cake",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p2-chest-cause",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The true cause is ____ the lantern went dark.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "why",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "when lunch started",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "quoted",
+          "evidence",
+          "compared",
+          "cause"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p2-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p2-the-keeper-who-compared",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-4-p2-meaning-check",
+      "orderOnPath": 9,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RL.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-rl-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p2-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p2-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p2-meaning-1",
+          "solCodes": [
+            "4.RL.1",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-rl-1",
+            "skill-4-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "Why does Mira trust note A?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The cracked glass matches the lantern, and oil is still in the bowl.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Note A is shorter than note B.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip told her to ignore the lantern.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p2-meaning-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows Mira using evidence?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Mira quoted note A aloud: The wind cracked the glass. Then she pointed to the split pane.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Mira climbed Evidence Ridge with Pip and the two lookout notes.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip nodded.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Mira quoted note A aloud: The wind cracked the glass. Then she pointed to the split pane."
+        },
+        {
+          "id": "g4-p2-meaning-3",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this story mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper compares two accounts and trusts the one that matches the evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A keeper should always pick the second note.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Oil bowls should stay empty on purpose.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "evidence-line"
+      }
+    },
+    {
+      "id": "challenge-4-p2-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p2-the-keeper-who-compared",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-4-p2-glow-read",
+      "orderOnPath": 10,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p2-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p3-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p3-details-that-support-an-idea",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-4-p3-sound-trail",
+      "orderOnPath": 11,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p2-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p3-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p3-trail-supporting",
+            "task": "Split the suffix from the base word.",
+            "target": "supporting",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "support-ing-0",
+                "label": "support-ing",
+                "correct": true
+              },
+              {
+                "id": "sup-porting-1",
+                "label": "sup-porting",
+                "correct": false
+              },
+              {
+                "id": "su-pporting-2",
+                "label": "su-pporting",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p3-trail-paragraph",
+            "task": "Break paragraph into syllables.",
+            "target": "paragraph",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "par-a-graph-0",
+                "label": "par-a-graph",
+                "correct": true
+              },
+              {
+                "id": "para-graph-1",
+                "label": "para-graph",
+                "correct": false
+              },
+              {
+                "id": "p-aragraph-2",
+                "label": "p-aragraph",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p3-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p3-details-that-support-an-idea",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-4-p3-page-read",
+      "orderOnPath": 12,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p3-word-chest",
+          "challenge-4-p3-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p3-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is a main idea?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the most important point of a paragraph",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the last word on a page",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the color of the glass",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p3-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p3-details-that-support-an-idea",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-4-p3-word-chest",
+      "orderOnPath": 13,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p3-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p3-chest-supporting",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A supporting detail helps ____ the main idea.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "prove",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p3-chest-paragraph",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A paragraph is a group of sentences about one ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "idea",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p3-chest-connect",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A useful detail will ____ to the main idea.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "relate",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "run away",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p3-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Real evidence is a ____ that supports an account.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "fact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "wish",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "supporting",
+          "paragraph",
+          "connect",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p3-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p3-details-that-support-an-idea",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-4-p3-meaning-check",
+      "orderOnPath": 14,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-ri-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p3-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p3-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p3-meaning-1",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Supporting details prove a main idea and help a keeper test an account.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Lunch notes are the best evidence.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Main ideas should never be underlined.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p3-meaning-2",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Which detail supports the cracked-glass idea?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rain hissed on the broken pane.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A note about a missing lunch.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The color of Pip's lantern strap.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p3-meaning-3",
+          "solCodes": [
+            "4.RI.1",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-ri-1",
+            "skill-4-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line defines supporting details?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Supporting details are facts that explain or prove that point.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A main idea is the most important point of a paragraph.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Keepers underline the main idea, then list the details that connect to it.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Supporting details are facts that explain or prove that point."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-4-p3-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p3-details-that-support-an-idea",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-4-p3-glow-read",
+      "orderOnPath": 15,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p3-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-4-p4-sound-trail",
+      "orderOnPath": 16,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p3-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p4-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p4-trail-repaired",
+            "task": "Split the prefix from the base word.",
+            "target": "repaired",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-paired-0",
+                "label": "re-paired",
+                "correct": true
+              },
+              {
+                "id": "rep-aired-1",
+                "label": "rep-aired",
+                "correct": false
+              },
+              {
+                "id": "r-epaired-2",
+                "label": "r-epaired",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p4-trail-disagree",
+            "task": "Split the prefix from the base word.",
+            "target": "disagree",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dis-agree-0",
+                "label": "dis-agree",
+                "correct": true
+              },
+              {
+                "id": "di-sagree-1",
+                "label": "di-sagree",
+                "correct": false
+              },
+              {
+                "id": "d-isagree-2",
+                "label": "d-isagree",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p4-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-4-p4-page-read",
+      "orderOnPath": 17,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p4-word-chest",
+          "challenge-4-p4-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p4-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What are synonyms?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "words that mean nearly the same thing",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "words that always mean the opposite",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "names of lantern wicks",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p4-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-4-p4-word-chest",
+      "orderOnPath": 18,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p4-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p4-chest-precise",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Precise words are ____ words.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "exact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "guessed",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p4-chest-fractured",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A fractured pane is ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "cracked",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invisible",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p4-chest-synonyms",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Cracked and fractured are ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "synonyms",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "opposites",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p4-chest-disagree",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Disagree means ____ agree.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "not",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "always",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "precise",
+          "fractured",
+          "synonyms",
+          "disagree"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p4-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-4-p4-meaning-check",
+      "orderOnPath": 19,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.1",
+        "4.RV.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-ri-1",
+        "skill-4-rv-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p4-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p4-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p4-meaning-1",
+          "solCodes": [
+            "4.RI.1",
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1",
+            "skill-4-rv-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this page mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Using context, synonyms, and word parts to understand a repair report.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "How to hide a cracked pane.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Why reports should use no precise words.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p4-meaning-2",
+          "solCodes": [
+            "4.RV.1",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1",
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "How does the page show that fractured means cracked?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The next sentence says a thin crack ran through the glass.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The heading says the report is about lunch.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The page says synonyms mean opposites.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p4-meaning-3",
+          "solCodes": [
+            "4.RV.1",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-rv-1",
+            "skill-4-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line explains the prefix re-?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The prefix re- in repaired means again, so repaired means made usable again.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A repair report uses precise words, which means exact words.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Clear word meanings make it easier to compare two accounts later.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The prefix re- in repaired means again, so repaired means made usable again."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-4-p4-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-4-p4-glow-read",
+      "orderOnPath": 20,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p4-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-cluster-1-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": null,
+      "cluster": 1,
+      "mapNodeId": "node-4-cluster-1-review-gate",
+      "orderOnPath": 21,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1",
+        "4.DSR",
+        "4.RI.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1",
+        "skill-4-dsr",
+        "skill-4-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-meaning-check",
+          "challenge-4-p2-meaning-check",
+          "challenge-4-p3-meaning-check",
+          "challenge-4-p4-meaning-check"
+        ],
+        "retryChallengeId": "challenge-4-p1-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g4-gate-1-1",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Fractured means the pane is ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "cracked",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invisible",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-gate-1-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that oil is not the problem on this card?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The oil line on the card is still marked full.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "A second sentence says a thin crack runs through the glass.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The oil line on the card is still marked full."
+        },
+        {
+          "id": "g4-gate-1-3",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What should a keeper repair first, according to the card?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the cracked glass",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "an empty oil bowl",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-4-p1-two-notes-from-the-lookout",
+          "story-4-p2-the-keeper-who-compared",
+          "story-4-p3-details-that-support-an-idea",
+          "story-4-p4-words-in-a-ridge-report"
+        ],
+        "newPageText": "A new repair card says the pane is fractured. A second sentence says a thin crack runs through the glass. The oil line on the card is still marked full.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-4-p5-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p5-mira-and-the-second-account",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-4-p5-sound-trail",
+      "orderOnPath": 22,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p4-meaning-check",
+          "challenge-4-cluster-1-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-4-p5-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p5-trail-trimmed",
+            "task": "Split the suffix from the base word.",
+            "target": "trimmed",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "trimm-ed-0",
+                "label": "trimm-ed",
+                "correct": true
+              },
+              {
+                "id": "trim-med-1",
+                "label": "trim-med",
+                "correct": false
+              },
+              {
+                "id": "tri-mmed-2",
+                "label": "tri-mmed",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p5-trail-quoted",
+            "task": "Split the suffix from the base word.",
+            "target": "quoted",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "quot-ed-0",
+                "label": "quot-ed",
+                "correct": true
+              },
+              {
+                "id": "quo-ted-1",
+                "label": "quo-ted",
+                "correct": false
+              },
+              {
+                "id": "q-uoted-2",
+                "label": "q-uoted",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p5-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p5-mira-and-the-second-account",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-4-p5-page-read",
+      "orderOnPath": 23,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RL.1",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-rl-1",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p5-word-chest",
+          "challenge-4-p5-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p5-page-check",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did Mira ask Cal to show?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the line or the object that proved his account",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "a new lantern from the harbor",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the shortest path down the ridge",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p5-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p5-mira-and-the-second-account",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-4-p5-word-chest",
+      "orderOnPath": 24,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p5-chest-trimmed",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A trimmed wick has been cut ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "shorter",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invisible",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p5-chest-log",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A log is a written ____ of what was done.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "record",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "song",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p5-chest-proved",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Proved means showed to be ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "true",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p5-chest-quoted",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Mira quoted the log, so she read its ____ words.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "exact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "missing",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "trimmed",
+          "log",
+          "proved",
+          "quoted"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p5-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p5-mira-and-the-second-account",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-4-p5-meaning-check",
+      "orderOnPath": 25,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RL.1",
+        "4.DSR",
+        "4.RL.2"
+      ],
+      "skillIds": [
+        "skill-4-rl-1",
+        "skill-4-dsr",
+        "skill-4-rl-2"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p5-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p5-meaning-1",
+          "solCodes": [
+            "4.RL.1",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-rl-1",
+            "skill-4-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "Why does Mira reject Cal's account?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The log and the lantern show the wick was trimmed, and the glass was still cracked.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Cal spoke too quietly.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Mira never reads repair logs.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p5-meaning-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line from the story is Mira's evidence sentence?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The log says the wick was trimmed, and the glass was still cracked.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The next morning a lookout named Cal said the lantern failed.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Mira asked him to show the line or the object that proved it.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The log says the wick was trimmed, and the glass was still cracked."
+        },
+        {
+          "id": "g4-p5-meaning-3",
+          "solCodes": [
+            "4.RL.2",
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-2",
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "How does Mira respond to a spoken account?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "She asks for proof and compares it with the log and the lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "She believes every spoken account at once.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "She leaves the ridge without looking.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "evidence-line"
+      }
+    },
+    {
+      "id": "challenge-4-p5-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p5-mira-and-the-second-account",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-4-p5-glow-read",
+      "orderOnPath": 26,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p6-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p6-two-accounts-of-the-same-wind",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-4-p6-sound-trail",
+      "orderOnPath": 27,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p6-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p6-trail-focuses",
+            "task": "Split the suffix from the base word.",
+            "target": "focuses",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "focus-es-0",
+                "label": "focus-es",
+                "correct": true
+              },
+              {
+                "id": "focu-ses-1",
+                "label": "focu-ses",
+                "correct": false
+              },
+              {
+                "id": "fo-cuses-2",
+                "label": "fo-cuses",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p6-trail-compares",
+            "task": "Split the suffix from the base word.",
+            "target": "compares",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "compar-es-0",
+                "label": "compar-es",
+                "correct": true
+              },
+              {
+                "id": "comp-ares-1",
+                "label": "comp-ares",
+                "correct": false
+              },
+              {
+                "id": "co-mpares-2",
+                "label": "co-mpares",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p6-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p6-two-accounts-of-the-same-wind",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-4-p6-page-read",
+      "orderOnPath": 28,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1",
+        "4.RI.3"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1",
+        "skill-4-ri-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p6-word-chest",
+          "challenge-4-p6-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p6-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does Account A focus on?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the wind and the broken glass",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the noon oil delivery",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the spare panes in the shed",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p6-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p6-two-accounts-of-the-same-wind",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-4-p6-word-chest",
+      "orderOnPath": 29,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p6-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p6-chest-gusts",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Gusts are sudden strong rushes of ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "wind",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "oil",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p6-chest-focuses",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Account A focuses on, or pays attention to, the ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "wind",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "harbor lunch",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p6-chest-slate",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A slate is a board used for writing ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "notes",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "maps of cakes",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p6-chest-compares",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper compares accounts to see how they are alike or ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "different",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "asleep",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "gusts",
+          "focuses",
+          "slate",
+          "compares"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p6-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p6-two-accounts-of-the-same-wind",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-4-p6-meaning-check",
+      "orderOnPath": 30,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.3",
+        "4.DSR",
+        "4.RI.1"
+      ],
+      "skillIds": [
+        "skill-4-ri-3",
+        "skill-4-dsr",
+        "skill-4-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p6-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p6-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p6-meaning-1",
+          "solCodes": [
+            "4.RI.3"
+          ],
+          "skillIds": [
+            "skill-4-ri-3"
+          ],
+          "kind": "inferential",
+          "prompt": "How are the two accounts different?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Account A focuses on wind and glass, while Account B focuses on supplies.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The accounts describe two different nights.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Neither account mentions the lantern.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p6-meaning-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.3"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-3"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line from Account A helps explain why the flame died?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The cracked pane rattled until the flame died.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Oil was delivered at noon.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Two spare panes waited in the shed.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The cracked pane rattled until the flame died."
+        },
+        {
+          "id": "g4-p6-meaning-3",
+          "solCodes": [
+            "4.RI.1",
+            "4.RI.3"
+          ],
+          "skillIds": [
+            "skill-4-ri-1",
+            "skill-4-ri-3"
+          ],
+          "kind": "literal",
+          "prompt": "What should a keeper ask after comparing the accounts?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Which facts explain why the lantern went dark?",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Which slate is a nicer color?",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Which lookout wrote faster?",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "compare-texts"
+      }
+    },
+    {
+      "id": "challenge-4-p6-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p6-two-accounts-of-the-same-wind",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-4-p6-glow-read",
+      "orderOnPath": 31,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p6-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p7-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p7-the-page-mira-almost-skipped",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-4-p7-sound-trail",
+      "orderOnPath": 32,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p6-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p7-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p7-trail-realized",
+            "task": "Split the suffix from the base word.",
+            "target": "realized",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "realiz-ed-0",
+                "label": "realiz-ed",
+                "correct": true
+              },
+              {
+                "id": "rea-lized-1",
+                "label": "rea-lized",
+                "correct": false
+              },
+              {
+                "id": "re-alized-2",
+                "label": "re-alized",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p7-trail-paragraph",
+            "task": "Break paragraph into syllables.",
+            "target": "paragraph",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "par-a-graph-0",
+                "label": "par-a-graph",
+                "correct": true
+              },
+              {
+                "id": "para-graph-1",
+                "label": "para-graph",
+                "correct": false
+              },
+              {
+                "id": "p-aragraph-2",
+                "label": "p-aragraph",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p7-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p7-the-page-mira-almost-skipped",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-4-p7-page-read",
+      "orderOnPath": 33,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RL.1",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-rl-1",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p7-word-chest",
+          "challenge-4-p7-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p7-page-check",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did Pip say about a skipped paragraph?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "It cannot give evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "It is the best way to finish a page.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "It repairs cracked glass.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p7-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p7-the-page-mira-almost-skipped",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-4-p7-word-chest",
+      "orderOnPath": 34,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p7-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p7-chest-rumor",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A rumor is a story without ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "proof",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "a log",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p7-chest-claim",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A claim is a statement someone says is ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "true",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invisible",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p7-chest-realized",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Mira realized, or ____, the task.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "understood",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hid",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p7-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Evidence is a line that ____ a claim.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "proves",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "erases",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "rumor",
+          "claim",
+          "realized",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p7-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p7-the-page-mira-almost-skipped",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-4-p7-meaning-check",
+      "orderOnPath": 35,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RL.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-rl-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p7-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p7-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p7-meaning-1",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this page mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper must read the page and match a claim to evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Long sentences should always be skipped.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rumors are better than logs.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p7-meaning-2",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did the story keeper finally do?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Quoted the log and repaired the pane.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Trusted the rumor and added more oil only.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Hid the Keeper's Book.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p7-meaning-3",
+          "solCodes": [
+            "4.DSR",
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states the task Mira recognizes?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Match a claim to a line that proves it.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A Keeper's Book page on the ridge used long sentences.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip set a paw on the page.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Match a claim to a line that proves it."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-4-p7-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p7-the-page-mira-almost-skipped",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-4-p7-glow-read",
+      "orderOnPath": 36,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p7-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-4-p8-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p7-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p8-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p8-trail-inform",
+            "task": "Break inform into syllables.",
+            "target": "inform",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "in-form-0",
+                "label": "in-form",
+                "correct": true
+              },
+              {
+                "id": "inf-orm-1",
+                "label": "inf-orm",
+                "correct": false
+              },
+              {
+                "id": "i-nform-2",
+                "label": "i-nform",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p8-trail-persuade",
+            "task": "Break persuade into syllables.",
+            "target": "persuade",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "per-suade-0",
+                "label": "per-suade",
+                "correct": true
+              },
+              {
+                "id": "pers-uade-1",
+                "label": "pers-uade",
+                "correct": false
+              },
+              {
+                "id": "pe-rsuade-2",
+                "label": "pe-rsuade",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p8-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-4-p8-page-read",
+      "orderOnPath": 38,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p8-word-chest",
+          "challenge-4-p8-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p8-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is an author's purpose?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the reason a text was written",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the color of the ink",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the speed of the reader",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p8-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-4-p8-word-chest",
+      "orderOnPath": 39,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p8-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p8-chest-purpose",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Purpose is the ____ a text was written.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reason",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cover",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p8-chest-inform",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "To inform is to give ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "facts",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "only jokes",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p8-chest-persuade",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "To persuade is to try to get someone to ____ something.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "do or believe",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "forget",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p8-chest-entertain",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A tale may entertain, or hold ____ with a story.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "interest",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "the oil bowl",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "purpose",
+          "inform",
+          "persuade",
+          "entertain"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p8-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-4-p8-meaning-check",
+      "orderOnPath": 40,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.2",
+        "4.RI.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-ri-2",
+        "skill-4-ri-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p8-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p8-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p8-meaning-1",
+          "solCodes": [
+            "4.RI.2"
+          ],
+          "skillIds": [
+            "skill-4-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Why a Ridge Text Was Written",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Page Mira Almost Skipped",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Two Notes from the Lookout",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p8-meaning-2",
+          "solCodes": [
+            "4.RI.2",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-2",
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the purpose of a lookout note, according to this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "to inform, or give facts",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "to hide the lantern",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "to skip the evidence",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p8-meaning-3",
+          "solCodes": [
+            "4.RI.2",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-ri-2",
+            "skill-4-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line is a clue that a text may be meant to persuade?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "If a text repeats a request, such as Check the pane first, the purpose may be to persuade.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "An author's purpose is the reason a text was written.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A lookout note is usually written to inform, which means to give facts.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "If a text repeats a request, such as Check the pane first, the purpose may be to persuade."
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-4-p8-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-4-p8-glow-read",
+      "orderOnPath": 41,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p8-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-cluster-2-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": null,
+      "cluster": 2,
+      "mapNodeId": "node-4-cluster-2-review-gate",
+      "orderOnPath": 42,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RI.2",
+        "4.DSR",
+        "4.RI.1"
+      ],
+      "skillIds": [
+        "skill-4-ri-2",
+        "skill-4-dsr",
+        "skill-4-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-meaning-check",
+          "challenge-4-p6-meaning-check",
+          "challenge-4-p7-meaning-check",
+          "challenge-4-p8-meaning-check"
+        ],
+        "retryChallengeId": "challenge-4-p6-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g4-gate-2-1",
+          "solCodes": [
+            "4.RI.2"
+          ],
+          "skillIds": [
+            "skill-4-ri-2"
+          ],
+          "kind": "inferential",
+          "prompt": "The poster's purpose is most likely to ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "persuade keepers to check the pane",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "entertain with a long tale",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-gate-2-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line supports checking the pane even if the bowl is full?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A cracked pane can kill a flame even when the bowl is full.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "It lists no oil measurements.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "A cracked pane can kill a flame even when the bowl is full."
+        },
+        {
+          "id": "g4-gate-2-3",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the poster repeat?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Check the pane first.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "Hide the spare glass.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-4-p5-mira-and-the-second-account",
+          "story-4-p6-two-accounts-of-the-same-wind",
+          "story-4-p7-the-page-mira-almost-skipped",
+          "story-4-p8-authors-purpose-on-the-ridge"
+        ],
+        "newPageText": "A poster on the lookout wall repeats, Check the pane first. It lists no oil measurements. The last line says a cracked pane can kill a flame even when the bowl is full.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-4-p9-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p9-the-night-the-glass-was-replaced",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-4-p9-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p8-meaning-check",
+          "challenge-4-cluster-2-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-4-p9-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p9-trail-replaced",
+            "task": "Split the prefix and suffix.",
+            "target": "replaced",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-plac-ed-0",
+                "label": "re-plac-ed",
+                "correct": true
+              },
+              {
+                "id": "rep-laced-1",
+                "label": "rep-laced",
+                "correct": false
+              },
+              {
+                "id": "r-eplaced-2",
+                "label": "r-eplaced",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p9-trail-admitted",
+            "task": "Split the suffix from the base word.",
+            "target": "admitted",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "admitt-ed-0",
+                "label": "admitt-ed",
+                "correct": true
+              },
+              {
+                "id": "admit-ted-1",
+                "label": "admit-ted",
+                "correct": false
+              },
+              {
+                "id": "ad-mitted-2",
+                "label": "ad-mitted",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p9-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p9-the-night-the-glass-was-replaced",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-4-p9-page-read",
+      "orderOnPath": 44,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RL.1",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-rl-1",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p9-word-chest",
+          "challenge-4-p9-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p9-page-check",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did they replace?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the cracked glass",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the whole ridge",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip's lantern strap",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p9-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p9-the-night-the-glass-was-replaced",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-4-p9-word-chest",
+      "orderOnPath": 45,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p9-chest-admitted",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Cal admitted his wick story had been a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "guess",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "perfect proof",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p9-chest-replaced",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "They replaced the glass, so they put a ____ pane in place.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "new",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "paper",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p9-chest-restored",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The log says the lantern was ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p9-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The next keeper can test a new account against the ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "evidence",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "rumor only",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "admitted",
+          "replaced",
+          "restored",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p9-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p9-the-night-the-glass-was-replaced",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-4-p9-meaning-check",
+      "orderOnPath": 46,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RL.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-rl-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps",
+        "retell-success"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p9-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p9-meaning-1",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "retell",
+          "prompt": "Which summary fits this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "They replaced the cracked glass, lit the lantern, and recorded evidence in the log.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They emptied the oil and left the glass cracked.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Cal proved that the wick was the only problem.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p9-meaning-2",
+          "solCodes": [
+            "4.RL.1",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-rl-1",
+            "skill-4-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "Why does Mira write the final log line?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "So the next keeper can test a new account against what they saw.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "So no one will ever read the log.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "So the oil can stay hidden.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p9-meaning-3",
+          "solCodes": [
+            "4.DSR",
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line is the evidence Mira records?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Lantern restored after cracked glass was replaced. Oil was already present.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "At dusk Mira and Cal carried a spare pane up the ridge.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip watched the light reach toward Theme Peak.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Lantern restored after cracked glass was replaced. Oil was already present."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-4-p9-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p9-the-night-the-glass-was-replaced",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-4-p9-glow-read",
+      "orderOnPath": 47,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p10-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p10-how-to-quote-evidence",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-4-p10-sound-trail",
+      "orderOnPath": 48,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p10-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p10-trail-paraphrase",
+            "task": "Break paraphrase into syllables.",
+            "target": "paraphrase",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "par-a-phrase-0",
+                "label": "par-a-phrase",
+                "correct": true
+              },
+              {
+                "id": "para-phrase-1",
+                "label": "para-phrase",
+                "correct": false
+              },
+              {
+                "id": "p-araphrase-2",
+                "label": "p-araphrase",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p10-trail-located",
+            "task": "Split the suffix from the base word.",
+            "target": "located",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "locat-ed-0",
+                "label": "locat-ed",
+                "correct": true
+              },
+              {
+                "id": "loca-ted-1",
+                "label": "loca-ted",
+                "correct": false
+              },
+              {
+                "id": "lo-cated-2",
+                "label": "lo-cated",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p10-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p10-how-to-quote-evidence",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-4-p10-page-read",
+      "orderOnPath": 49,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p10-word-chest",
+          "challenge-4-p10-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p10-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does it mean to quote evidence?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "to use the exact words from a text",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "to invent a new ending",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "to skip the page",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p10-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p10-how-to-quote-evidence",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-4-p10-word-chest",
+      "orderOnPath": 50,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p10-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p10-chest-quote",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "To quote is to use the ____ words from a text.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "exact",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "opposite",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p10-chest-paraphrase",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "To paraphrase is to restate an idea in ____ words.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "new",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p10-chest-located",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A keeper tells where the line is ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "found",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "erased",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p10-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Useful evidence must ____ the question.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "match",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "ignore",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "quote",
+          "paraphrase",
+          "located",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p10-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p10-how-to-quote-evidence",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-4-p10-meaning-check",
+      "orderOnPath": 51,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-ri-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p10-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p10-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p10-meaning-1",
+          "solCodes": [
+            "4.RI.1",
+            "4.DSR"
+          ],
+          "skillIds": [
+            "skill-4-ri-1",
+            "skill-4-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper answers with a line from the text and tells where it is located.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The loudest voice is the best evidence.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Quotes should never match the question.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p10-meaning-2",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "When may a keeper paraphrase?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "when a text is long, while still pointing to the place",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "only when the keeper has not read the page",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "never, even if the text is long",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p10-meaning-3",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states what shows the truth on the ridge?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The line, not the loudest voice, shows what is true.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "To quote evidence means to use the exact words from a text.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A keeper first answers the question in a short sentence.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The line, not the loudest voice, shows what is true."
+        }
+      ],
+      "payload": {
+        "focus": "evidence-line"
+      }
+    },
+    {
+      "id": "challenge-4-p10-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p10-how-to-quote-evidence",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-4-p10-glow-read",
+      "orderOnPath": 52,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p10-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p11-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p11-comparing-a-tale-and-a-log",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-4-p11-sound-trail",
+      "orderOnPath": 53,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p10-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p11-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p11-trail-literary",
+            "task": "Break literary into syllables.",
+            "target": "literary",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lit-er-ar-y-0",
+                "label": "lit-er-ar-y",
+                "correct": true
+              },
+              {
+                "id": "lite-rary-1",
+                "label": "lite-rary",
+                "correct": false
+              },
+              {
+                "id": "li-terary-2",
+                "label": "li-terary",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p11-trail-informational",
+            "task": "Break informational into parts.",
+            "target": "informational",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "in-for-ma-tion-al-0",
+                "label": "in-for-ma-tion-al",
+                "correct": true
+              },
+              {
+                "id": "inform-ational-1",
+                "label": "inform-ational",
+                "correct": false
+              },
+              {
+                "id": "infor-mational-2",
+                "label": "infor-mational",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p11-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p11-comparing-a-tale-and-a-log",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-4-p11-page-read",
+      "orderOnPath": 54,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RL.1",
+        "4.RV.1",
+        "4.RL.3"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-rl-1",
+        "skill-4-rv-1",
+        "skill-4-rl-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p11-word-chest",
+          "challenge-4-p11-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p11-page-check",
+          "solCodes": [
+            "4.RL.1"
+          ],
+          "skillIds": [
+            "skill-4-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did both the tale and the log describe?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the same repair",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "two unrelated harbors",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a missing Keeper's Book",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p11-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p11-comparing-a-tale-and-a-log",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-4-p11-word-chest",
+      "orderOnPath": 55,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p11-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p11-chest-literary",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A literary text is a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "story",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "parts list only",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p11-chest-informational",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "An informational log gives ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "facts",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "only feelings",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p11-chest-compared",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Mira compared the tale with the ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "log",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "empty bowl",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p11-chest-account",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Together they gave a fuller ____ of the repair.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "telling",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "secret",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "literary",
+          "informational",
+          "compared",
+          "account"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p11-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p11-comparing-a-tale-and-a-log",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-4-p11-meaning-check",
+      "orderOnPath": 56,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RL.3",
+        "4.RI.3",
+        "4.DSR",
+        "4.RI.1"
+      ],
+      "skillIds": [
+        "skill-4-rl-3",
+        "skill-4-ri-3",
+        "skill-4-dsr",
+        "skill-4-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p11-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p11-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p11-meaning-1",
+          "solCodes": [
+            "4.RL.3",
+            "4.RI.3"
+          ],
+          "skillIds": [
+            "skill-4-rl-3",
+            "skill-4-ri-3"
+          ],
+          "kind": "inferential",
+          "prompt": "How do the tale and the log differ?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The tale shows why care mattered, and the log shows what was done and when.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The tale lists the hour, and the log never mentions glass.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The two texts describe different islands.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p11-meaning-2",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line from the log is evidence of the repair?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Glass replaced at dusk.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A careful keeper listened to two notes.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The tale used the word careful and never listed the hour.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Glass replaced at dusk."
+        },
+        {
+          "id": "g4-p11-meaning-3",
+          "solCodes": [
+            "4.RL.3"
+          ],
+          "skillIds": [
+            "skill-4-rl-3"
+          ],
+          "kind": "literal",
+          "prompt": "Why does Mira use both texts?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Together they give a fuller account than either text alone.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The log makes the tale unnecessary to read.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The tale erases the log.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "compare-texts"
+      }
+    },
+    {
+      "id": "challenge-4-p11-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p11-comparing-a-tale-and-a-log",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-4-p11-glow-read",
+      "orderOnPath": 57,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p11-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-4-p12-sound-trail",
+      "orderOnPath": 58,
+      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "4.FFR.3"
+      ],
+      "skillIds": [
+        "skill-4-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p11-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-4-p12-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p12-trail-disagreement",
+            "task": "Split the prefix and suffix.",
+            "target": "disagreement",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dis-agree-ment-0",
+                "label": "dis-agree-ment",
+                "correct": true
+              },
+              {
+                "id": "disag-reement-1",
+                "label": "disag-reement",
+                "correct": false
+              },
+              {
+                "id": "di-sagreement-2",
+                "label": "di-sagreement",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p12-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p12-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-4-p12-page-read",
+      "orderOnPath": 59,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RI.1",
+        "4.RI.2",
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-ri-1",
+        "skill-4-ri-2",
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-4-p12-word-chest",
+          "challenge-4-p12-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g4-p12-page-check",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the next beam point?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "toward Theme Peak",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "back to the hollow",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "into the supply shed only",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-4-p12-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-4-p12-word-chest",
+      "orderOnPath": 60,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1"
+      ],
+      "skillIds": [
+        "skill-4-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p12-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g4-p12-chest-compare",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Keepers compare accounts to see how they are alike or ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "different",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "invisible",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p12-chest-theme",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "On Theme Peak a keeper will trace a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "theme",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "lunch",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p12-chest-disagreement",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A disagreement is a ____ in what people say is true.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "difference",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "song",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p12-chest-evidence",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Evidence, not speed, ____ this lantern.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hid",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "compare",
+          "theme",
+          "disagreement",
+          "evidence"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-4-p12-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-4-p12-meaning-check",
+      "orderOnPath": 61,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "4.RI.2",
+        "4.RI.1",
+        "4.RI.3",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-ri-2",
+        "skill-4-ri-1",
+        "skill-4-ri-3",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p12-page-read"
+        ],
+        "opensNodes": [
+          "challenge-4-p12-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g4-p12-meaning-1",
+          "solCodes": [
+            "4.RI.2"
+          ],
+          "skillIds": [
+            "skill-4-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Lighting Evidence Ridge",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Lookout Notes",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The Same Night, Two Focuses",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p12-meaning-2",
+          "solCodes": [
+            "4.RI.1",
+            "4.RI.3"
+          ],
+          "skillIds": [
+            "skill-4-ri-1",
+            "skill-4-ri-3"
+          ],
+          "kind": "inferential",
+          "prompt": "What lights Evidence Ridge, according to this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Comparing accounts and quoting the lines that match what is true.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Choosing the louder lookout.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Skipping both notes.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-p12-meaning-3",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows what lit the lantern?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Speed did not light this lantern. Evidence did.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child may return to any lit ridge page and practice quoting again.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The next beam points toward Theme Peak.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Speed did not light this lantern. Evidence did."
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-4-p12-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-4-p12-glow-read",
+      "orderOnPath": 62,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p12-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-4-cluster-3-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": null,
+      "cluster": 3,
+      "mapNodeId": "node-4-cluster-3-review-gate",
+      "orderOnPath": 63,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "4.RV.1",
+        "4.RI.1",
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-rv-1",
+        "skill-4-ri-1",
+        "skill-4-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-meaning-check",
+          "challenge-4-p10-meaning-check",
+          "challenge-4-p11-meaning-check",
+          "challenge-4-p12-meaning-check"
+        ],
+        "retryChallengeId": "challenge-4-p11-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g4-gate-3-1",
+          "solCodes": [
+            "4.RV.1"
+          ],
+          "skillIds": [
+            "skill-4-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Restored means the chapter page was ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "left unread",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-gate-3-2",
+          "solCodes": [
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the beam point?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "toward Theme Peak",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "into the supply shed",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g4-gate-3-3",
+          "solCodes": [
+            "4.DSR",
+            "4.RI.1"
+          ],
+          "skillIds": [
+            "skill-4-dsr",
+            "skill-4-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that the ridge chapter is finished?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Keeper's Book shows the restored chapter page.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "A beam points toward Theme Peak.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The Keeper's Book shows the restored chapter page."
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-4-p9-the-night-the-glass-was-replaced",
+          "story-4-p10-how-to-quote-evidence",
+          "story-4-p11-comparing-a-tale-and-a-log",
+          "story-4-p12-lighting-evidence-ridge"
+        ],
+        "newPageText": "The ridge lantern is lit. The Keeper's Book shows the restored chapter page. A beam points toward Theme Peak, where keepers will trace why the isles need careful reading.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,6364 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "challenge-3-p1-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p1-tangled-path",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-3-p1-sound-trail",
+      "orderOnPath": 1,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "opensNodes": [
+          "challenge-3-p1-page-read"
+        ],
+        "notes": "First node on Story Grove is open."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p1-trail-tangled",
+            "task": "Break tangled into syllables.",
+            "target": "tangled",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "tan-gled-0",
+                "label": "tan-gled",
+                "correct": true
+              },
+              {
+                "id": "tang-led-1",
+                "label": "tang-led",
+                "correct": false
+              },
+              {
+                "id": "ta-ngled-2",
+                "label": "ta-ngled",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p1-trail-rereads",
+            "task": "Split the prefix from the base word.",
+            "target": "rereads",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-reads-0",
+                "label": "re-reads",
+                "correct": true
+              },
+              {
+                "id": "rer-eads-1",
+                "label": "rer-eads",
+                "correct": false
+              },
+              {
+                "id": "rere-ads-2",
+                "label": "rere-ads",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p1-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p1-tangled-path",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-3-p1-page-read",
+      "orderOnPath": 2,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.1",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-1",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p1-word-chest",
+          "challenge-3-p1-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p1-page-check",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Which path does the fox choose?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the path back to the dim lantern",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the path into the dark hollow",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a path out of the grove",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p1-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p1-tangled-path",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-3-p1-word-chest",
+      "orderOnPath": 3,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p1-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p1-chest-faded",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The faded words on the sign are hard to ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "see",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "eat",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p1-chest-tangled",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Tangled paths are ____ together.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "twisted",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "painted",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p1-chest-trail",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip wants the lantern ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "trail",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "pillow",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p1-chest-rereads",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "When the letters are unclear, the child ____ the sign.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reads again",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hides",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "faded",
+          "tangled",
+          "trail",
+          "rereads"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p1-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p1-tangled-path",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-3-p1-meaning-check",
+      "orderOnPath": 4,
+      "prompt": "Summarize what happened, then say what the tale is about.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RL.1",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-rl-1",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps",
+        "retell-success"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p1-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p1-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p1-meaning-1",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "retell",
+          "prompt": "Which summary tells what happened on this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The paths were tangled, the child reread the faded sign, and the fox chose the lantern path.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox ate lunch and then slept under a tree.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip left the grove without reading any sign.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p1-meaning-2",
+          "solCodes": [
+            "3.RL.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-rl-1",
+            "skill-3-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this tale mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper reads carefully before choosing a path.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fastest runner always wins the grove.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Signs should stay fallen on the ground.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p1-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows why the child reads the sign again?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The faded words are hard to see, so the child rereads the sign until the letters grow clear.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Behind them the tangled vines loosen a little.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "In Story Grove the paths twist together like yarn that no one has wound.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The faded words are hard to see, so the child rereads the sign until the letters grow clear."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p1-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p1-tangled-path",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-3-p1-glow-read",
+      "orderOnPath": 5,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p1-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p2-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p2-how-a-grove-sign-helps",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-3-p2-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p1-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p2-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p2-trail-heading",
+            "task": "Break heading into syllables.",
+            "target": "heading",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "head-ing-0",
+                "label": "head-ing",
+                "correct": true
+              },
+              {
+                "id": "hea-ding-1",
+                "label": "hea-ding",
+                "correct": false
+              },
+              {
+                "id": "he-ading-2",
+                "label": "he-ading",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p2-trail-keepers",
+            "task": "Split the suffix from the base word.",
+            "target": "keepers",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "keep-ers-0",
+                "label": "keep-ers",
+                "correct": true
+              },
+              {
+                "id": "kee-pers-1",
+                "label": "kee-pers",
+                "correct": false
+              },
+              {
+                "id": "k-eepers-2",
+                "label": "k-eepers",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p2-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p2-how-a-grove-sign-helps",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-3-p2-page-read",
+      "orderOnPath": 7,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RI.1",
+        "3.RI.2",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p2-word-chest",
+          "challenge-3-p2-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p2-page-check",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does a keeper read first on a sign?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the heading",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the last letter only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the dirt under the board",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p2-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p2-how-a-grove-sign-helps",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-3-p2-word-chest",
+      "orderOnPath": 8,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p2-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p2-chest-heading",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The heading is the ____ at the top of a page.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "title line",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p2-chest-details",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Details are facts that support a ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "main idea",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "nap",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p2-chest-topic",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A topic is what a page is ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "about",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hiding",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p2-chest-keepers",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Keepers care for lanterns and ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "stories",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "rocks",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "heading",
+          "details",
+          "topic",
+          "keepers"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p2-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p2-how-a-grove-sign-helps",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-3-p2-meaning-check",
+      "orderOnPath": 9,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RI.2",
+        "3.RI.1",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-ri-2",
+        "skill-3-ri-1",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p2-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p2-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p2-meaning-1",
+          "solCodes": [
+            "3.RI.2"
+          ],
+          "skillIds": [
+            "skill-3-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Sign Shows the Way",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Fox Naps",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A Wet Rock",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p2-meaning-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper reads a grove sign so the lantern trail can be found.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Signs should be thrown into the hollow.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Keepers never need to read headings.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p2-meaning-3",
+          "solCodes": [
+            "3.RI.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-ri-1",
+            "skill-3-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which detail supports the idea that a sign helps a keeper choose?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A clear sign helps a keeper choose the lantern trail and leave the hollow path alone.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "If fog covers a word, a keeper can guess.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A grove sign is a wooden board with words and arrows.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "A clear sign helps a keeper choose the lantern trail and leave the hollow path alone."
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-3-p2-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p2-how-a-grove-sign-helps",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-3-p2-glow-read",
+      "orderOnPath": 10,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p2-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p3-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p3-the-dim-grove-lantern",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-3-p3-sound-trail",
+      "orderOnPath": 11,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p2-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p3-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p3-trail-lantern",
+            "task": "Break lantern into syllables.",
+            "target": "lantern",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lan-tern-0",
+                "label": "lan-tern",
+                "correct": true
+              },
+              {
+                "id": "lant-ern-1",
+                "label": "lant-ern",
+                "correct": false
+              },
+              {
+                "id": "la-ntern-2",
+                "label": "la-ntern",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p3-trail-meaning",
+            "task": "Split the suffix from the base word.",
+            "target": "meaning",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "mean-ing-0",
+                "label": "mean-ing",
+                "correct": true
+              },
+              {
+                "id": "mea-ning-1",
+                "label": "mea-ning",
+                "correct": false
+              },
+              {
+                "id": "m-eaning-2",
+                "label": "m-eaning",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p3-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p3-the-dim-grove-lantern",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-3-p3-page-read",
+      "orderOnPath": 12,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.1",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-1",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p3-word-chest",
+          "challenge-3-p3-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p3-page-check",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the problem with the grove lantern?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "Its glass looks gray and the tale under the roots has gone dim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The wick is missing.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip hid the lantern in a boat.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p3-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p3-the-dim-grove-lantern",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-3-p3-word-chest",
+      "orderOnPath": 13,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p3-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p3-chest-wick",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The wick is the ____ inside a lantern.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "string",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "apple",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p3-chest-spark",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A spark is a tiny bit of ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "light",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "mud",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p3-chest-meaning",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Meaning is what a story is really ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "saying",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hiding",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p3-chest-dim",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Dim means not ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "bright",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "wet",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "wick",
+          "spark",
+          "meaning",
+          "dim"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p3-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p3-the-dim-grove-lantern",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-3-p3-meaning-check",
+      "orderOnPath": 14,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RL.1",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-rl-1",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p3-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p3-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p3-meaning-1",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the problem in this tale?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The grove lantern is dim because its tale has gone unread.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox lost a map in the sand.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip wants to leave the grove forever.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p3-meaning-2",
+          "solCodes": [
+            "3.RL.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-rl-1",
+            "skill-3-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "Why does a spark return to the glass?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child finishes the tale and understands what it is about.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child runs past the lantern without reading.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The bird takes the oil bowl away.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p3-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that the lantern waits for meaning?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip says the lantern waits for the meaning of the tale, not only for the last word.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The grove lantern hangs from a low branch, but its glass looks gray.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A page from the Keeper's Book lies under the roots.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Pip says the lantern waits for the meaning of the tale, not only for the last word."
+        }
+      ],
+      "payload": {
+        "focus": "problem"
+      }
+    },
+    {
+      "id": "challenge-3-p3-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p3-the-dim-grove-lantern",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-3-p3-glow-read",
+      "orderOnPath": 15,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p3-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p4-leaves-that-hide-a-trail",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-3-p4-sound-trail",
+      "orderOnPath": 16,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p3-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p4-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p4-trail-confusing",
+            "task": "Break confusing into syllables.",
+            "target": "confusing",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "con-fus-ing-0",
+                "label": "con-fus-ing",
+                "correct": true
+              },
+              {
+                "id": "conf-using-1",
+                "label": "conf-using",
+                "correct": false
+              },
+              {
+                "id": "co-nfusing-2",
+                "label": "co-nfusing",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p4-trail-strategy",
+            "task": "Break strategy into syllables.",
+            "target": "strategy",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "strat-e-gy-0",
+                "label": "strat-e-gy",
+                "correct": true
+              },
+              {
+                "id": "stra-tegy-1",
+                "label": "stra-tegy",
+                "correct": false
+              },
+              {
+                "id": "strategy-y-2",
+                "label": "strategy-y",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p4-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p4-leaves-that-hide-a-trail",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-3-p4-page-read",
+      "orderOnPath": 17,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RI.1",
+        "3.RI.2",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p4-word-chest",
+          "challenge-3-p4-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p4-page-check",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can a keeper do first when a sentence is confusing?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "reread the confusing sentence slowly",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "skip the rest of the page",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "cover the heading",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p4-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p4-leaves-that-hide-a-trail",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-3-p4-word-chest",
+      "orderOnPath": 18,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p4-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p4-chest-confusing",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A confusing paragraph is hard to ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "understand",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "carry",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p4-chest-strategy",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A strategy is a ____ for solving a problem.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "plan",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p4-chest-reread",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Reread means to read ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "again",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "never",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p4-chest-trail",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Fallen leaves can hide a grove ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "trail",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "cake",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "confusing",
+          "strategy",
+          "reread",
+          "trail"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p4-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p4-leaves-that-hide-a-trail",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-3-p4-meaning-check",
+      "orderOnPath": 19,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RI.1",
+        "3.DSR",
+        "3.RI.2"
+      ],
+      "skillIds": [
+        "skill-3-ri-1",
+        "skill-3-dsr",
+        "skill-3-ri-2"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p4-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p4-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p4-meaning-1",
+          "solCodes": [
+            "3.RI.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-ri-1",
+            "skill-3-dsr"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this page mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper can use fix-up steps when a paragraph is confusing.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Leaves should stay on every trail forever.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Keepers should never stop to reread.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p4-meaning-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Which step comes after rereading the confusing sentence?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Look back at the heading and the sentence before it.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Throw the page into the hollow.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Walk on without looking back.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p4-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RI.2"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-ri-2"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line names a fix-up strategy?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "First, reread the confusing sentence slowly.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Some grove trails disappear under fallen leaves.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A careful reread is stronger than a fast guess.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "First, reread the confusing sentence slowly."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p4-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p4-leaves-that-hide-a-trail",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-3-p4-glow-read",
+      "orderOnPath": 20,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p4-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-cluster-1-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p4-leaves-that-hide-a-trail",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": null,
+      "cluster": 1,
+      "mapNodeId": "node-3-cluster-1-review-gate",
+      "orderOnPath": 21,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1",
+        "3.DSR",
+        "3.RI.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1",
+        "skill-3-dsr",
+        "skill-3-ri-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p1-meaning-check",
+          "challenge-3-p2-meaning-check",
+          "challenge-3-p3-meaning-check",
+          "challenge-3-p4-meaning-check"
+        ],
+        "retryChallengeId": "challenge-3-p4-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g3-gate-1-1",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "What does unclear mean if un- means not?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "not clear",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "very bright",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-gate-1-2",
+          "solCodes": [
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-dsr"
+          ],
+          "kind": "literal",
+          "prompt": "What should a keeper do first when a card is confusing?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reread the card",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "throw the card away",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-gate-1-3",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the lantern path turn on the new card?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "left at the mossy stone",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "into the dark hollow",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-3-p1-tangled-path",
+          "story-3-p2-how-a-grove-sign-helps",
+          "story-3-p3-the-dim-grove-lantern",
+          "story-3-p4-leaves-that-hide-a-trail"
+        ],
+        "newPageText": "A new grove card says the trail is unclear. The child rereads the card, uses the heading, and finds that the lantern path turns left at the mossy stone.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-3-p5-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p5-the-owls-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-3-p5-sound-trail",
+      "orderOnPath": 22,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p4-meaning-check",
+          "challenge-3-cluster-1-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-3-p5-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p5-trail-listening",
+            "task": "Split the suffix from the base word.",
+            "target": "listening",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "listen-ing-0",
+                "label": "listen-ing",
+                "correct": true
+              },
+              {
+                "id": "list-ening-1",
+                "label": "list-ening",
+                "correct": false
+              },
+              {
+                "id": "lis-tening-2",
+                "label": "lis-tening",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p5-trail-keepers",
+            "task": "Split the ending from the base word.",
+            "target": "keepers",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "keep-ers-0",
+                "label": "keep-ers",
+                "correct": true
+              },
+              {
+                "id": "kee-pers-1",
+                "label": "kee-pers",
+                "correct": false
+              },
+              {
+                "id": "k-eepers-2",
+                "label": "k-eepers",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p5-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p5-the-owls-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-3-p5-page-read",
+      "orderOnPath": 23,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.1",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-1",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p5-word-chest",
+          "challenge-3-p5-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p5-page-check",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did the two keepers finally notice?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "Both paths met at the same lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The owl had stolen the oil.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The grove had no paths at all.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p5-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p5-the-owls-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-3-p5-word-chest",
+      "orderOnPath": 24,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p5-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p5-chest-dusk",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Dusk is when day turns to ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "night",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "noon",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p5-chest-argued",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The keepers argued, so they talked in a ____ with words.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "fight",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "song",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p5-chest-listening",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Listening means paying ____ to what someone says.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "attention",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "no mind",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p5-chest-theme",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A theme is the big ____ a tale is about.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "idea",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "rock",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "dusk",
+          "argued",
+          "listening",
+          "theme"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p5-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p5-the-owls-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-3-p5-meaning-check",
+      "orderOnPath": 25,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RL.1",
+        "3.RL.2",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-rl-1",
+        "skill-3-rl-2",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p5-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p5-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p5-meaning-1",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the theme of the owl's tale?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Listening to each other helps keepers find the same lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The shortest path is always the best path.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Owls should never tell stories at dusk.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p5-meaning-2",
+          "solCodes": [
+            "3.RL.1",
+            "3.RL.2"
+          ],
+          "skillIds": [
+            "skill-3-rl-1",
+            "skill-3-rl-2"
+          ],
+          "kind": "literal",
+          "prompt": "How did the keepers change on the second night?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "They took turns speaking and repeated what they had heard.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They stopped talking forever.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "They hid the lantern in the hollow.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p5-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows the child's understanding of the theme?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child said the tale was about listening, not about winning an argument.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "At dusk an owl settled on the lantern branch and asked the child to listen.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The owl closed the tale and waited.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The child said the tale was about listening, not about winning an argument."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-3-p5-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p5-the-owls-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-3-p5-glow-read",
+      "orderOnPath": 26,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p5-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p6-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p6-context-clues-in-the-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-3-p6-sound-trail",
+      "orderOnPath": 27,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p5-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p6-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p6-trail-unclear",
+            "task": "Split the prefix from the base word.",
+            "target": "unclear",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "un-clear-0",
+                "label": "un-clear",
+                "correct": true
+              },
+              {
+                "id": "unc-lear-1",
+                "label": "unc-lear",
+                "correct": false
+              },
+              {
+                "id": "u-nclear-2",
+                "label": "u-nclear",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p6-trail-context",
+            "task": "Break context into syllables.",
+            "target": "context",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "con-text-0",
+                "label": "con-text",
+                "correct": true
+              },
+              {
+                "id": "cont-ext-1",
+                "label": "cont-ext",
+                "correct": false
+              },
+              {
+                "id": "co-ntext-2",
+                "label": "co-ntext",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p6-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p6-context-clues-in-the-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-3-p6-page-read",
+      "orderOnPath": 28,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RI.1",
+        "3.RI.2",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p6-word-chest",
+          "challenge-3-p6-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p6-page-check",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does context mean on this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "the words and sentences around a hard word",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "the oil inside a lantern",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "the name of the owl",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p6-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p6-context-clues-in-the-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-3-p6-word-chest",
+      "orderOnPath": 29,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p6-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p6-chest-context",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Context is the words ____ a hard word.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "around",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "under the roots of",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p6-chest-luminous",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A luminous lantern is giving ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "light",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "mud",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p6-chest-prefix",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A prefix is added to the ____ of a word.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "beginning",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "picture",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p6-chest-unclear",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Unclear means ____ clear.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "not",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "very",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "context",
+          "luminous",
+          "prefix",
+          "unclear"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p6-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p6-context-clues-in-the-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-3-p6-meaning-check",
+      "orderOnPath": 30,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RI.1",
+        "3.RV.1",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-ri-1",
+        "skill-3-rv-1",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p6-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p6-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p6-meaning-1",
+          "solCodes": [
+            "3.RI.1",
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1",
+            "skill-3-rv-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the main idea of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper can use nearby words and word parts to find a hard word's meaning.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Hard words should be skipped forever.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Lanterns never grow luminous.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p6-meaning-2",
+          "solCodes": [
+            "3.RV.1",
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1",
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "How does the page show that luminous means giving light?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The next sentence says the path became easy to see.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The page says keepers skip hard words.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The heading is about lantern oil.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p6-meaning-3",
+          "solCodes": [
+            "3.RV.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-rv-1",
+            "skill-3-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line explains the prefix un-?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Unclear means not clear, because un- means not.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A keeper will meet hard words on grove pages.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Context clues turn a stuck moment into a readable one.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Unclear means not clear, because un- means not."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p6-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p6-context-clues-in-the-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-3-p6-glow-read",
+      "orderOnPath": 31,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p6-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p7-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p7-knotted-roots",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-3-p7-sound-trail",
+      "orderOnPath": 32,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p6-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p7-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p7-trail-knotted",
+            "task": "Split the suffix from the base word.",
+            "target": "knotted",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "knot-ted-0",
+                "label": "knot-ted",
+                "correct": true
+              },
+              {
+                "id": "kno-tted-1",
+                "label": "kno-tted",
+                "correct": false
+              },
+              {
+                "id": "kn-otted-2",
+                "label": "kn-otted",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p7-trail-summarized",
+            "task": "Break summarized into syllables.",
+            "target": "summarized",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "sum-ma-rized-0",
+                "label": "sum-ma-rized",
+                "correct": true
+              },
+              {
+                "id": "su-mmarized-1",
+                "label": "su-mmarized",
+                "correct": false
+              },
+              {
+                "id": "summar-ized-2",
+                "label": "summar-ized",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p7-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p7-knotted-roots",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-3-p7-page-read",
+      "orderOnPath": 33,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.1",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-1",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p7-word-chest",
+          "challenge-3-p7-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p7-page-check",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "How do they get past the knotted roots?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "They read the carved line and follow the pale ring.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "They push until the roots break.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "They turn back and leave the grove.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p7-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p7-knotted-roots",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-3-p7-word-chest",
+      "orderOnPath": 34,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p7-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p7-chest-knotted",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Knotted roots are ____ into lumps.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "twisted",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "painted",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p7-chest-grain",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Grain is the line pattern in ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "wood",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "water",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p7-chest-summarized",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Summarized means told the important parts in a ____ way.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "short",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p7-chest-clue",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A clue is a ____ that helps solve a problem.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "hint",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "snack",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "knotted",
+          "grain",
+          "summarized",
+          "clue"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p7-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p7-knotted-roots",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-3-p7-meaning-check",
+      "orderOnPath": 35,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RL.1",
+        "3.RL.2",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-rl-1",
+        "skill-3-rl-2",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps",
+        "retell-success"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p7-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p7-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p7-meaning-1",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "retell",
+          "prompt": "Which summary fits this tale?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Roots blocked the trail until the child read the carved clue and found a gap.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox built a boat and sailed away from the grove.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip hid the lantern under the roots and went home.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p7-meaning-2",
+          "solCodes": [
+            "3.RL.1",
+            "3.RL.2"
+          ],
+          "skillIds": [
+            "skill-3-rl-1",
+            "skill-3-rl-2"
+          ],
+          "kind": "inferential",
+          "prompt": "What does the fox's last line suggest?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading the clue solved a problem that pushing could not solve.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Force is always better than reading.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The roots were never really there.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p7-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line is the clue on the oldest root?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Read the grain, then follow the pale ring.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The fox pushed, but the roots only tightened.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "They stepped through one at a time.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Read the grain, then follow the pale ring."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p7-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p7-knotted-roots",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-3-p7-glow-read",
+      "orderOnPath": 36,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p7-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p8-cause-of-the-hush",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-3-p8-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p7-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p8-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p8-trail-unread",
+            "task": "Split the prefix from the base word.",
+            "target": "unread",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "un-read-0",
+                "label": "un-read",
+                "correct": true
+              },
+              {
+                "id": "unr-ead-1",
+                "label": "unr-ead",
+                "correct": false
+              },
+              {
+                "id": "u-nread-2",
+                "label": "u-nread",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p8-trail-effect",
+            "task": "Break effect into syllables.",
+            "target": "effect",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ef-fect-0",
+                "label": "ef-fect",
+                "correct": true
+              },
+              {
+                "id": "eff-ect-1",
+                "label": "eff-ect",
+                "correct": false
+              },
+              {
+                "id": "e-ffect-2",
+                "label": "e-ffect",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p8-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p8-cause-of-the-hush",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-3-p8-page-read",
+      "orderOnPath": 38,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RI.1",
+        "3.RI.2",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p8-word-chest",
+          "challenge-3-p8-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p8-page-check",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the cause of a dim grove lantern on this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "an unread page",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "too much sunlight",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "a missing trail map",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p8-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p8-cause-of-the-hush",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-3-p8-word-chest",
+      "orderOnPath": 39,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p8-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p8-chest-cause",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A cause is ____ something happens.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "why",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "never",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p8-chest-effect",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "An effect is what happens ____ a cause.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "because of",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "before",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p8-chest-thins",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "When fog thins, it becomes less ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "thick",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "bright",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p8-chest-unread",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "An unread page has ____ been read.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "not yet",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "already",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "cause",
+          "effect",
+          "thins",
+          "unread"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p8-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p8-cause-of-the-hush",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-3-p8-meaning-check",
+      "orderOnPath": 40,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RI.1",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-ri-1",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p8-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p8-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p8-meaning-1",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the cause and effect on this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "An unread page causes a dim lantern, and reading for meaning brightens it.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Fog causes keepers to stop needing stories.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A bright lantern causes the Hush to grow thicker.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p8-meaning-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What happens after a keeper reads the tale and says what it is about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The lantern brightens and the Hush thins.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The signs fall off every tree.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The owl leaves the grove forever.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p8-meaning-3",
+          "solCodes": [
+            "3.RI.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-ri-1",
+            "skill-3-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states the cause and the effect?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The cause is the unread page. The effect is a dim lantern and a foggy trail.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Hush is the soft fog that covers unread water and unread pages.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "This is why Story Grove asks for meaning, not only for finished words.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The cause is the unread page. The effect is a dim lantern and a foggy trail."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p8-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p8-cause-of-the-hush",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-3-p8-glow-read",
+      "orderOnPath": 41,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p8-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-cluster-2-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p8-cause-of-the-hush",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": null,
+      "cluster": 2,
+      "mapNodeId": "node-3-cluster-2-review-gate",
+      "orderOnPath": 42,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1",
+        "3.RI.1",
+        "3.RL.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-rl-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p5-meaning-check",
+          "challenge-3-p6-meaning-check",
+          "challenge-3-p7-meaning-check",
+          "challenge-3-p8-meaning-check"
+        ],
+        "retryChallengeId": "challenge-3-p7-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g3-gate-2-1",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "In the note, luminous means the glass grew ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "full of light",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "full of mud",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-gate-2-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What caused the lantern to dim?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the tale stayed unread",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "the owl sang too loudly",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-gate-2-3",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the note mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading and summarizing a tale can brighten a lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "Owls should hide every note.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-3-p5-the-owls-tale",
+          "story-3-p6-context-clues-in-the-grove",
+          "story-3-p7-knotted-roots",
+          "story-3-p8-cause-of-the-hush"
+        ],
+        "newPageText": "The owl left a short note: The lantern dimmed because the tale stayed unread. After the child summarized the tale, the glass grew luminous again.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-3-p9-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p9-untangling-the-last-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-3-p9-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p8-meaning-check",
+          "challenge-3-cluster-2-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-3-p9-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p9-trail-untangling",
+            "task": "Split the prefix and suffix.",
+            "target": "untangling",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "un-tangl-ing-0",
+                "label": "un-tangl-ing",
+                "correct": true
+              },
+              {
+                "id": "unt-angling-1",
+                "label": "unt-angling",
+                "correct": false
+              },
+              {
+                "id": "u-ntangling-2",
+                "label": "u-ntangling",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p9-trail-restoring",
+            "task": "Split the prefix from the base word.",
+            "target": "restoring",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-storing-0",
+                "label": "re-storing",
+                "correct": true
+              },
+              {
+                "id": "res-toring-1",
+                "label": "res-toring",
+                "correct": false
+              },
+              {
+                "id": "r-estoring-2",
+                "label": "r-estoring",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p9-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p9-untangling-the-last-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-3-p9-page-read",
+      "orderOnPath": 44,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.1",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-1",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p9-word-chest",
+          "challenge-3-p9-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p9-page-check",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Which ending does the child choose?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "The keeper reads the page aloud and carries its light to the lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The keeper hides the page so no one else can read it.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The keeper throws the page into the hollow.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p9-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p9-untangling-the-last-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-3-p9-word-chest",
+      "orderOnPath": 45,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p9-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p9-chest-copies",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Copies are extra ____ of the same text.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "writings",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "lanterns",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p9-chest-moss",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Moss is a soft green plant on ____ ground.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "damp",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "dry glass",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p9-chest-restoring",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Restoring a story means bringing it ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "to a secret hole",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p9-chest-compares",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Compares means looks at how two things are alike or ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "different",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "asleep",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "copies",
+          "moss",
+          "restoring",
+          "compares"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p9-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p9-untangling-the-last-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-3-p9-meaning-check",
+      "orderOnPath": 46,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RL.1",
+        "3.RL.3",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-rl-1",
+        "skill-3-rl-3",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps",
+        "retell-success"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p9-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p9-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p9-meaning-1",
+          "solCodes": [
+            "3.RL.1",
+            "3.RL.3"
+          ],
+          "skillIds": [
+            "skill-3-rl-1",
+            "skill-3-rl-3"
+          ],
+          "kind": "retell",
+          "prompt": "Which summary matches the true tale?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper finds a lost page, reads it, and restores the lantern's light.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A keeper hides every page so the grove stays dark.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Two copies agree that reading does not matter.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p9-meaning-2",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this tale mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Restoring a story by reading it and sharing its meaning.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Keeping every page secret under moss.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Copying tales without reading them.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p9-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line supports the ending the child chooses?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Reading and sharing the meaning brings a spark back.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "In the first copy the keeper hides the page so no one else can read it.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The last grove tale had been copied twice, and the copies did not match.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Reading and sharing the meaning brings a spark back."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p9-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p9-untangling-the-last-tale",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-3-p9-glow-read",
+      "orderOnPath": 47,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p9-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p10-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p10-sequence-of-restoring",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-3-p10-sound-trail",
+      "orderOnPath": 48,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p9-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p10-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p10-trail-sequence",
+            "task": "Break sequence into syllables.",
+            "target": "sequence",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "se-quence-0",
+                "label": "se-quence",
+                "correct": true
+              },
+              {
+                "id": "seq-uence-1",
+                "label": "seq-uence",
+                "correct": false
+              },
+              {
+                "id": "sequ-ence-2",
+                "label": "sequ-ence",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p10-trail-summarizes",
+            "task": "Break summarizes into syllables.",
+            "target": "summarizes",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "sum-ma-riz-es-0",
+                "label": "sum-ma-riz-es",
+                "correct": true
+              },
+              {
+                "id": "su-mmarizes-1",
+                "label": "su-mmarizes",
+                "correct": false
+              },
+              {
+                "id": "summar-izes-2",
+                "label": "summar-izes",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p10-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p10-sequence-of-restoring",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-3-p10-page-read",
+      "orderOnPath": 49,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RI.1",
+        "3.RI.2",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p10-word-chest",
+          "challenge-3-p10-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p10-page-check",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What does the keeper do first?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "reads the page from beginning to end",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "rereads for speed",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "skips to the last lantern",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p10-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p10-sequence-of-restoring",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-3-p10-word-chest",
+      "orderOnPath": 50,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p10-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p10-chest-sequence",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A sequence is a set ____ of steps.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "order",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "joke",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p10-chest-summarizes",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Summarizes means tells the important parts in a ____ way.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "short",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "secret",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p10-chest-proof",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Proof is ____ that shows an answer is true.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "evidence",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "fog",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p10-chest-rereads",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The last step is to ____ for a clear voice.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "reread",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hide the page",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "sequence",
+          "summarizes",
+          "proof",
+          "rereads"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p10-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p10-sequence-of-restoring",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-3-p10-meaning-check",
+      "orderOnPath": 51,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RI.1",
+        "3.RI.2",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p10-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p10-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p10-meaning-1",
+          "solCodes": [
+            "3.RI.1",
+            "3.RI.2"
+          ],
+          "skillIds": [
+            "skill-3-ri-1",
+            "skill-3-ri-2"
+          ],
+          "kind": "inferential",
+          "prompt": "What is this page mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The order a keeper follows to restore a grove page.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "How to hide a page under moss.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Why speed should replace understanding.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p10-meaning-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What should a keeper do if the summary does not match the page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Return to step one and read the page again.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Light the lantern anyway.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Skip the reread and leave.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p10-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-ri-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that meaning comes before the reread?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Last, the keeper rereads for a clear voice, because meaning is already in place.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Restoring a grove page follows a sequence, which means a set order.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "First, the keeper reads the page from beginning to end.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "Last, the keeper rereads for a clear voice, because meaning is already in place."
+        }
+      ],
+      "payload": {
+        "focus": "summary"
+      }
+    },
+    {
+      "id": "challenge-3-p10-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p10-sequence-of-restoring",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-3-p10-glow-read",
+      "orderOnPath": 52,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p10-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p11-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p11-what-the-tale-is-about",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-3-p11-sound-trail",
+      "orderOnPath": 53,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p10-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p11-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p11-trail-untangled",
+            "task": "Split the prefix and suffix.",
+            "target": "untangled",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "un-tangl-ed-0",
+                "label": "un-tangl-ed",
+                "correct": true
+              },
+              {
+                "id": "unt-angled-1",
+                "label": "unt-angled",
+                "correct": false
+              },
+              {
+                "id": "u-ntangled-2",
+                "label": "u-ntangled",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p11-trail-theme",
+            "task": "Read the word. Then name its meaning.",
+            "target": "theme",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "theme-0",
+                "label": "theme",
+                "correct": true
+              },
+              {
+                "id": "them-1",
+                "label": "them",
+                "correct": false
+              },
+              {
+                "id": "these-2",
+                "label": "these",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p11-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p11-what-the-tale-is-about",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-3-p11-page-read",
+      "orderOnPath": 54,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.1",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-1",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p11-word-chest",
+          "challenge-3-p11-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p11-page-check",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What question does Pip ask?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "What are these tales about, if you put them together?",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Where did the owl hide the oil?",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "How fast can you run the trail?",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p11-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p11-what-the-tale-is-about",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-3-p11-word-chest",
+      "orderOnPath": 55,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p11-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p11-chest-theme",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A theme is the big ____ of the tales.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "idea",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "map color",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p11-chest-untangled",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "An untangled tale is no longer ____ together.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "twisted",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "painted",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p11-chest-restored",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A restored page has been brought ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "to the hollow",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p11-chest-meaning",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Meaning is what a story is really ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "saying",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hiding",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "theme",
+          "untangled",
+          "restored",
+          "meaning"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p11-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p11-what-the-tale-is-about",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-3-p11-meaning-check",
+      "orderOnPath": 56,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RL.1",
+        "3.RL.2",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-rl-1",
+        "skill-3-rl-2",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p11-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p11-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p11-meaning-1",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What theme does the child name for the grove tales?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Read until the meaning is clear, then carry that meaning to the lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Run the trail faster than anyone else.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Hide every tale so the grove stays quiet.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p11-meaning-2",
+          "solCodes": [
+            "3.RL.1",
+            "3.RL.2"
+          ],
+          "skillIds": [
+            "skill-3-rl-1",
+            "skill-3-rl-2"
+          ],
+          "kind": "literal",
+          "prompt": "Which earlier event helps the child name the theme?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The roots opened after a clue was read.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip refused to ask any question.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The lantern stayed gray after every tale.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p11-meaning-3",
+          "solCodes": [
+            "3.DSR",
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-dsr",
+            "skill-3-rl-1"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line states the theme the child gives?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "These tales are about reading until the meaning is clear, then carrying that meaning to the lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "When the last tale was untangled, Pip sat beside the grove lantern and asked one question.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip's ears lifted.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "These tales are about reading until the meaning is clear, then carrying that meaning to the lantern."
+        }
+      ],
+      "payload": {
+        "focus": "theme"
+      }
+    },
+    {
+      "id": "challenge-3-p11-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p11-what-the-tale-is-about",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-3-p11-glow-read",
+      "orderOnPath": 57,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p11-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p12-lighting-story-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-3-p12-sound-trail",
+      "orderOnPath": 58,
+      "prompt": "Break the longer word by syllables or word parts.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "3.FFR.3"
+      ],
+      "skillIds": [
+        "skill-3-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p11-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-3-p12-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g3-p12-trail-restored",
+            "task": "Split the prefix from the base word.",
+            "target": "restored",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-stored-0",
+                "label": "re-stored",
+                "correct": true
+              },
+              {
+                "id": "res-tored-1",
+                "label": "res-tored",
+                "correct": false
+              },
+              {
+                "id": "r-estored-2",
+                "label": "r-estored",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g3-p12-trail-accounts",
+            "task": "Break accounts into syllables.",
+            "target": "accounts",
+            "solCodes": [
+              "3.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ac-counts-0",
+                "label": "ac-counts",
+                "correct": true
+              },
+              {
+                "id": "acc-ounts-1",
+                "label": "acc-ounts",
+                "correct": false
+              },
+              {
+                "id": "a-ccounts-2",
+                "label": "a-ccounts",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-3-p12-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p12-lighting-story-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-3-p12-page-read",
+      "orderOnPath": 59,
+      "prompt": "Read this page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RI.1",
+        "3.RI.2",
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-ri-1",
+        "skill-3-ri-2",
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-3-p12-word-chest",
+          "challenge-3-p12-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "g3-p12-page-check",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the beam of light point when Story Grove is bright?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "toward Evidence Ridge",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "back into the hollow",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "under the moss",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "read-alone",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-3-p12-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p12-lighting-story-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-3-p12-word-chest",
+      "orderOnPath": 60,
+      "prompt": "Use the word in context.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p12-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "g3-p12-chest-restored",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A restored page has been ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p12-chest-accounts",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Accounts are ____ of what happened.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "tellings",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "lantern wicks",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p12-chest-proof",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Proof is ____ that something is true.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "evidence",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "fog",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p12-chest-summarized",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The tales were read, ____, and understood.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "summarized",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "skipped",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "restored",
+          "accounts",
+          "proof",
+          "summarized"
+        ],
+        "task": "context-or-word-part"
+      }
+    },
+    {
+      "id": "challenge-3-p12-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p12-lighting-story-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-3-p12-meaning-check",
+      "orderOnPath": 61,
+      "prompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "3.RI.2",
+        "3.RI.1",
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-ri-2",
+        "skill-3-ri-1",
+        "skill-3-dsr"
+      ],
+      "records": [
+        "literal-accuracy",
+        "inferential-accuracy",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p12-page-read"
+        ],
+        "opensNodes": [
+          "challenge-3-p12-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "g3-p12-meaning-1",
+          "solCodes": [
+            "3.RI.2"
+          ],
+          "skillIds": [
+            "skill-3-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Lighting Story Grove",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Owl's Tale",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Knotted Roots",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p12-meaning-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What lights a grove lantern, according to this page?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A chapter page that was read, summarized, and understood.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A fast race along the trail.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Hiding the Keeper's Book under moss.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-p12-meaning-3",
+          "solCodes": [
+            "3.RI.1",
+            "3.DSR"
+          ],
+          "skillIds": [
+            "skill-3-ri-1",
+            "skill-3-dsr"
+          ],
+          "kind": "evidence",
+          "prompt": "Which line shows that light comes from meaning?",
+          "responseType": "evidence-tap",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The light does not come from speed. It comes from meaning that a keeper can explain.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child can return to any lit grove page and read it again.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "When Story Grove is bright, a beam of light points toward Evidence Ridge.",
+              "correct": false
+            }
+          ],
+          "evidenceSpan": "The light does not come from speed. It comes from meaning that a keeper can explain."
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-3-p12-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p12-lighting-story-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-3-p12-glow-read",
+      "orderOnPath": 62,
+      "prompt": "Read this page again with a smooth voice.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "3.DSR"
+      ],
+      "skillIds": [
+        "skill-3-dsr"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p12-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-3-cluster-3-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "3",
+      "island": "story-grove",
+      "storyId": "story-3-p12-lighting-story-grove",
+      "storyBeat": "story-grove-tangled-tales",
+      "pageNumber": null,
+      "cluster": 3,
+      "mapNodeId": "node-3-cluster-3-review-gate",
+      "orderOnPath": 63,
+      "prompt": "Read the new short page and answer the mixed questions.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "3.RV.1",
+        "3.RI.1",
+        "3.RL.1"
+      ],
+      "skillIds": [
+        "skill-3-rv-1",
+        "skill-3-ri-1",
+        "skill-3-rl-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later",
+        "evidence-taps"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-3-p9-meaning-check",
+          "challenge-3-p10-meaning-check",
+          "challenge-3-p11-meaning-check",
+          "challenge-3-p12-meaning-check"
+        ],
+        "retryChallengeId": "challenge-3-p11-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "g3-gate-3-1",
+          "solCodes": [
+            "3.RV.1"
+          ],
+          "skillIds": [
+            "skill-3-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Restored means the page was ____.",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "brought back",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "hidden under moss",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-gate-3-2",
+          "solCodes": [
+            "3.RI.1"
+          ],
+          "skillIds": [
+            "skill-3-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where does the beam point?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "toward Evidence Ridge",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "into the dark hollow",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "g3-gate-3-3",
+          "solCodes": [
+            "3.RL.1"
+          ],
+          "skillIds": [
+            "skill-3-rl-1"
+          ],
+          "kind": "inferential",
+          "prompt": "What is the new card mostly about?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A restored grove chapter lights the way to the next island.",
+              "correct": true
+            },
+            {
+              "id": "wrong",
+              "label": "The grove should stay tangled forever.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-3-p9-untangling-the-last-tale",
+          "story-3-p10-sequence-of-restoring",
+          "story-3-p11-what-the-tale-is-about",
+          "story-3-p12-lighting-story-grove"
+        ],
+        "newPageText": "The last grove card says the chapter page is restored. Story Grove is bright, and a beam points toward Evidence Ridge, where two accounts wait to be compared.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    }
+  ]
+}

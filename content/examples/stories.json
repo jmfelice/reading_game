@@ -205,249 +205,6 @@
       ]
     },
     {
-      "id": "story-3-p1-tangled-tale",
-      "kind": "story",
-      "grade": "3",
-      "island": "story-grove",
-      "chapter": 4,
-      "pageNumber": 1,
-      "cluster": 1,
-      "storyBeat": "story-grove-tangled-tales",
-      "pageBeat": "A tangled grove tale has two paths, and the child must say what happened.",
-      "title": "The Tangled Path",
-      "textType": "literary",
-      "genre": "folklore",
-      "passage": {
-        "text": "In Story Grove the paths twist together. Pip wants the lantern trail, but a fallen sign points both ways. The fox reads the faded words and chooses the path that leads back to the dim lantern.",
-        "sentences": [
-          "In Story Grove the paths twist together.",
-          "Pip wants the lantern trail, but a fallen sign points both ways.",
-          "The fox reads the faded words and chooses the path that leads back to the dim lantern."
-        ],
-        "tappableWords": [
-          {
-            "word": "faded",
-            "kidMeaning": "Faded means the color or writing has grown weak.",
-            "solCodes": [
-              "3.RV.1"
-            ]
-          }
-        ]
-      },
-      "vocabulary": [
-        {
-          "word": "faded",
-          "kidMeaning": "Faded means the color or writing has grown weak.",
-          "solCodes": [
-            "3.RV.1"
-          ],
-          "returnsLater": true
-        },
-        {
-          "word": "tangled",
-          "kidMeaning": "Tangled means twisted together so it is hard to follow.",
-          "solCodes": [
-            "3.RV.1"
-          ]
-        },
-        {
-          "word": "trail",
-          "kidMeaning": "A trail is a path through the woods.",
-          "solCodes": [
-            "3.RV.1"
-          ]
-        }
-      ],
-      "decodable": {
-        "required": false,
-        "taughtPatterns": [],
-        "irregularWords": [],
-        "highFrequencyWords": [],
-        "allowedWords": []
-      },
-      "audioCues": {
-        "readAloud": "optional",
-        "speakerOnEveryPage": false,
-        "highlightWords": true,
-        "captions": true
-      },
-      "challengeTypes": [
-        "meaning-check"
-      ],
-      "solCodes": [
-        "3.DSR",
-        "3.RV.1",
-        "3.RL.1"
-      ],
-      "skillIds": [
-        "skill-3-dsr",
-        "skill-3-rv-1",
-        "skill-3-rl-1"
-      ]
-    },
-    {
-      "id": "story-4-p1-two-accounts",
-      "kind": "story",
-      "grade": "4",
-      "island": "evidence-ridge",
-      "chapter": 5,
-      "pageNumber": 1,
-      "cluster": 1,
-      "storyBeat": "evidence-ridge-two-accounts",
-      "pageBeat": "Two ridge notes disagree about why the lookout lantern went dark.",
-      "title": "Two Notes from the Ridge",
-      "textType": "informational",
-      "genre": "informational",
-      "passage": {
-        "text": "Lookout note A: The ridge lantern went dark after the wind cracked the glass. Oil still sat in the bowl.",
-        "pairedText": "Lookout note B: The ridge lantern went dark because the oil bowl was empty. The glass was still whole.",
-        "sentences": [
-          "Lookout note A: The ridge lantern went dark after the wind cracked the glass.",
-          "Oil still sat in the bowl."
-        ],
-        "tappableWords": [
-          {
-            "word": "lookout",
-            "kidMeaning": "A lookout is a high place where someone watches.",
-            "solCodes": [
-              "4.RV.1"
-            ]
-          }
-        ]
-      },
-      "vocabulary": [
-        {
-          "word": "lookout",
-          "kidMeaning": "A lookout is a high place where someone watches.",
-          "solCodes": [
-            "4.RV.1"
-          ]
-        },
-        {
-          "word": "cracked",
-          "kidMeaning": "Cracked means broken with a thin split.",
-          "solCodes": [
-            "4.RV.1"
-          ]
-        },
-        {
-          "word": "account",
-          "kidMeaning": "An account is one person's telling of what happened.",
-          "solCodes": [
-            "4.RV.1"
-          ],
-          "returnsLater": true
-        }
-      ],
-      "decodable": {
-        "required": false,
-        "taughtPatterns": [],
-        "irregularWords": [],
-        "highFrequencyWords": [],
-        "allowedWords": []
-      },
-      "audioCues": {
-        "readAloud": "optional",
-        "speakerOnEveryPage": false,
-        "highlightWords": true,
-        "captions": true
-      },
-      "challengeTypes": [
-        "meaning-check"
-      ],
-      "solCodes": [
-        "4.DSR",
-        "4.RI.1",
-        "4.RI.3"
-      ],
-      "skillIds": [
-        "skill-4-dsr",
-        "skill-4-ri-1",
-        "skill-4-ri-3"
-      ]
-    },
-    {
-      "id": "story-5-p1-why-keepers",
-      "kind": "story",
-      "grade": "5",
-      "island": "theme-peak",
-      "chapter": 6,
-      "pageNumber": 1,
-      "cluster": 1,
-      "storyBeat": "theme-peak-why-keepers",
-      "pageBeat": "The last peak page explains why the isles need keepers who read with care.",
-      "title": "Why the Isles Need Keepers",
-      "textType": "literary",
-      "genre": "fantasy",
-      "passage": {
-        "text": "On Theme Peak the last pages glowed faintly. Pip said the harbor stayed bright only when keepers read each story and carried its meaning home. A keeper who rushed and missed the point left the lantern dim, even if the words were fast.",
-        "sentences": [
-          "On Theme Peak the last pages glowed faintly.",
-          "Pip said the harbor stayed bright only when keepers read each story and carried its meaning home.",
-          "A keeper who rushed and missed the point left the lantern dim, even if the words were fast."
-        ],
-        "tappableWords": [
-          {
-            "word": "faintly",
-            "kidMeaning": "Faintly means only a little, not strongly.",
-            "solCodes": [
-              "5.RV.1"
-            ]
-          }
-        ]
-      },
-      "vocabulary": [
-        {
-          "word": "faintly",
-          "kidMeaning": "Faintly means only a little, not strongly.",
-          "solCodes": [
-            "5.RV.1"
-          ]
-        },
-        {
-          "word": "keepers",
-          "kidMeaning": "Keepers are people who care for the lanterns and stories.",
-          "solCodes": [
-            "5.RV.1"
-          ],
-          "returnsLater": true
-        },
-        {
-          "word": "meaning",
-          "kidMeaning": "Meaning is what a story is really saying.",
-          "solCodes": [
-            "5.RV.1"
-          ]
-        }
-      ],
-      "decodable": {
-        "required": false,
-        "taughtPatterns": [],
-        "irregularWords": [],
-        "highFrequencyWords": [],
-        "allowedWords": []
-      },
-      "audioCues": {
-        "readAloud": "optional",
-        "speakerOnEveryPage": false,
-        "highlightWords": true,
-        "captions": true
-      },
-      "challengeTypes": [
-        "meaning-check"
-      ],
-      "solCodes": [
-        "5.DSR",
-        "5.RL.1",
-        "5.RV.1"
-      ],
-      "skillIds": [
-        "skill-5-dsr",
-        "skill-5-rl-1",
-        "skill-5-rv-1"
-      ]
-    },
-    {
       "id": "story-2-library-shell-path",
       "kind": "story",
       "grade": "2",
@@ -550,6 +307,247 @@
       "skillIds": [
         "skill-2-dsr",
         "skill-2-rl-3"
+      ]
+    },
+    {
+      "id": "story-3-library-grove-read",
+      "kind": "story",
+      "grade": "3",
+      "island": "home-harbor",
+      "chapter": 0,
+      "pageNumber": null,
+      "cluster": null,
+      "storyBeat": "harbor-library-free-page",
+      "pageBeat": "An optional harbor page the grade 3 child may read for pleasure after restoring one required page.",
+      "title": "A Quiet Grove Page",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "libraryPage": true,
+      "passage": {
+        "text": "After the grove pages are restored, a keeper may sit in the harbor and read one free tale. The tale is about a fox who shares a lantern with a tired gull. No gate waits at the end. The reading is for pleasure, and the required path stays the same.",
+        "sentences": [
+          "After the grove pages are restored, a keeper may sit in the harbor and read one free tale.",
+          "The tale is about a fox who shares a lantern with a tired gull.",
+          "No gate waits at the end.",
+          "The reading is for pleasure, and the required path stays the same."
+        ],
+        "tappableWords": [
+          {
+            "word": "pleasure",
+            "kidMeaning": "Pleasure means enjoyment.",
+            "solCodes": [
+              "3.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "pleasure",
+          "kidMeaning": "Pleasure means enjoyment.",
+          "solCodes": [
+            "3.RV.1"
+          ]
+        },
+        {
+          "word": "shares",
+          "kidMeaning": "Shares means gives part of something to someone else.",
+          "solCodes": [
+            "3.RV.1"
+          ]
+        },
+        {
+          "word": "harbor",
+          "kidMeaning": "A harbor is a safe place for boats.",
+          "solCodes": [
+            "3.RV.1"
+          ]
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "library-page"
+      ],
+      "solCodes": [
+        "3.DSR",
+        "3.RL.3"
+      ],
+      "skillIds": [
+        "skill-3-dsr",
+        "skill-3-rl-3"
+      ]
+    },
+    {
+      "id": "story-4-library-ridge-read",
+      "kind": "story",
+      "grade": "4",
+      "island": "home-harbor",
+      "chapter": 0,
+      "pageNumber": null,
+      "cluster": null,
+      "storyBeat": "harbor-library-free-page",
+      "pageBeat": "An optional harbor page the grade 4 child may read for pleasure after restoring one required page.",
+      "title": "Notes by the Harbor",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "libraryPage": true,
+      "passage": {
+        "text": "A free harbor page tells of two gulls who watched the same boat come in. One gull noticed the torn sail. The other noticed the quiet crew. The child may read both notes for pleasure. The free page does not skip a required ridge lantern.",
+        "sentences": [
+          "A free harbor page tells of two gulls who watched the same boat come in.",
+          "One gull noticed the torn sail.",
+          "The other noticed the quiet crew.",
+          "The child may read both notes for pleasure.",
+          "The free page does not skip a required ridge lantern."
+        ],
+        "tappableWords": [
+          {
+            "word": "noticed",
+            "kidMeaning": "Noticed means saw and paid attention.",
+            "solCodes": [
+              "4.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "noticed",
+          "kidMeaning": "Noticed means saw and paid attention.",
+          "solCodes": [
+            "4.RV.1"
+          ]
+        },
+        {
+          "word": "sail",
+          "kidMeaning": "A sail is the cloth that catches wind on a boat.",
+          "solCodes": [
+            "4.RV.1"
+          ]
+        },
+        {
+          "word": "crew",
+          "kidMeaning": "A crew is the people who work on a boat.",
+          "solCodes": [
+            "4.RV.1"
+          ]
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "library-page"
+      ],
+      "solCodes": [
+        "4.DSR",
+        "4.RL.3"
+      ],
+      "skillIds": [
+        "skill-4-dsr",
+        "skill-4-rl-3"
+      ]
+    },
+    {
+      "id": "story-5-library-peak-read",
+      "kind": "story",
+      "grade": "5",
+      "island": "home-harbor",
+      "chapter": 0,
+      "pageNumber": null,
+      "cluster": null,
+      "storyBeat": "harbor-library-free-page",
+      "pageBeat": "An optional harbor page the grade 5 child may read for pleasure after restoring one required page.",
+      "title": "Carry a Story Home",
+      "textType": "literary",
+      "genre": "realistic-fiction",
+      "libraryPage": true,
+      "passage": {
+        "text": "A free harbor page follows a keeper who reads a short tale on the dock and then tells a friend what the tale is about. The friend asks for the line that proves it. They sit with the lantern and talk. The free page does not skip a required peak lantern.",
+        "sentences": [
+          "A free harbor page follows a keeper who reads a short tale on the dock and then tells a friend what the tale is about.",
+          "The friend asks for the line that proves it.",
+          "They sit with the lantern and talk.",
+          "The free page does not skip a required peak lantern."
+        ],
+        "tappableWords": [
+          {
+            "word": "dock",
+            "kidMeaning": "A dock is a platform where boats tie up.",
+            "solCodes": [
+              "5.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "dock",
+          "kidMeaning": "A dock is a platform where boats tie up.",
+          "solCodes": [
+            "5.RV.1"
+          ]
+        },
+        {
+          "word": "proves",
+          "kidMeaning": "Proves means shows to be true.",
+          "solCodes": [
+            "5.RV.1"
+          ]
+        },
+        {
+          "word": "keeper",
+          "kidMeaning": "A keeper is a person who cares for lanterns and stories.",
+          "solCodes": [
+            "5.RV.1"
+          ]
+        }
+      ],
+      "decodable": {
+        "required": false,
+        "taughtPatterns": [],
+        "irregularWords": [],
+        "highFrequencyWords": [],
+        "allowedWords": []
+      },
+      "audioCues": {
+        "readAloud": "optional",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "library-page"
+      ],
+      "solCodes": [
+        "5.DSR",
+        "5.RL.3"
+      ],
+      "skillIds": [
+        "skill-5-dsr",
+        "skill-5-rl-3"
       ]
     }
   ]

@@ -24,6 +24,12 @@ function loadPack(): ContentPack {
     'content/letter-lagoon/challenges.json',
     'content/sound-shore/stories.json',
     'content/sound-shore/challenges.json',
+    'content/story-grove/stories.json',
+    'content/story-grove/challenges.json',
+    'content/evidence-ridge/stories.json',
+    'content/evidence-ridge/challenges.json',
+    'content/theme-peak/stories.json',
+    'content/theme-peak/challenges.json',
   ].map((path) => ({
     path: `../${path}`,
     data: JSON.parse(readFileSync(join(root, path), 'utf8')) as unknown,
@@ -239,4 +245,87 @@ test('passing the last Sound Shore Review Gate lights the lantern and opens Blen
   assert.ok(child.progress.pagesRestored.includes('chapter:sound-shore'))
   assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-1-p')).length, 12)
   assert.equal(isIslandOpen(pack, '1', child.progress.lanternsLit, 'blend-bay'), true)
+})
+
+test('a new grade 3 child starts with only the first Story Grove Sound Trail open', () => {
+  const pack = loadPack()
+  const child = createChildSave({ nickname: 'Rio', avatar: 'owl', grade: '3' })
+  const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
+
+  assert.deepEqual(
+    unlocked.filter((id) => id.startsWith('challenge-3-p') || id.startsWith('challenge-3-cluster')),
+    ['challenge-3-p1-sound-trail'],
+  )
+  assert.equal(isIslandOpen(pack, '3', [], 'story-grove'), true)
+  assert.equal(isIslandOpen(pack, '3', [], 'blend-bay'), true)
+  assert.equal(isIslandOpen(pack, '3', [], 'evidence-ridge'), false)
+})
+
+test('passing the last Story Grove Review Gate lights the lantern and opens Evidence Ridge', () => {
+  const pack = loadPack()
+  const child = playChapter(
+    pack,
+    createChildSave({ nickname: 'Rio', avatar: 'owl', grade: '3' }),
+    '3',
+    '2026-12-20',
+  )
+
+  assert.ok(child.progress.lanternsLit.includes('story-grove'))
+  assert.ok(child.progress.pagesRestored.includes('chapter:story-grove'))
+  assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-3-p')).length, 12)
+  assert.equal(isIslandOpen(pack, '3', child.progress.lanternsLit, 'evidence-ridge'), true)
+})
+
+test('a new grade 4 child starts with only the first Evidence Ridge Sound Trail open', () => {
+  const pack = loadPack()
+  const child = createChildSave({ nickname: 'Nia', avatar: 'star', grade: '4' })
+  const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
+
+  assert.deepEqual(
+    unlocked.filter((id) => id.startsWith('challenge-4-p') || id.startsWith('challenge-4-cluster')),
+    ['challenge-4-p1-sound-trail'],
+  )
+  assert.equal(isIslandOpen(pack, '4', [], 'evidence-ridge'), true)
+  assert.equal(isIslandOpen(pack, '4', [], 'theme-peak'), false)
+})
+
+test('passing the last Evidence Ridge Review Gate lights the lantern and opens Theme Peak', () => {
+  const pack = loadPack()
+  const child = playChapter(
+    pack,
+    createChildSave({ nickname: 'Nia', avatar: 'star', grade: '4' }),
+    '4',
+    '2026-12-20',
+  )
+
+  assert.ok(child.progress.lanternsLit.includes('evidence-ridge'))
+  assert.ok(child.progress.pagesRestored.includes('chapter:evidence-ridge'))
+  assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-4-p')).length, 12)
+  assert.equal(isIslandOpen(pack, '4', child.progress.lanternsLit, 'theme-peak'), true)
+})
+
+test('a new grade 5 child starts with only the first Theme Peak Sound Trail open', () => {
+  const pack = loadPack()
+  const child = createChildSave({ nickname: 'Ash', avatar: 'lantern', grade: '5' })
+  const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
+
+  assert.deepEqual(
+    unlocked.filter((id) => id.startsWith('challenge-5-p') || id.startsWith('challenge-5-cluster')),
+    ['challenge-5-p1-sound-trail'],
+  )
+  assert.equal(isIslandOpen(pack, '5', [], 'theme-peak'), true)
+})
+
+test('passing the last Theme Peak Review Gate lights the lantern', () => {
+  const pack = loadPack()
+  const child = playChapter(
+    pack,
+    createChildSave({ nickname: 'Ash', avatar: 'lantern', grade: '5' }),
+    '5',
+    '2026-12-20',
+  )
+
+  assert.ok(child.progress.lanternsLit.includes('theme-peak'))
+  assert.ok(child.progress.pagesRestored.includes('chapter:theme-peak'))
+  assert.equal(child.progress.pagesRestored.filter((id) => id.startsWith('story-5-p')).length, 12)
 })
