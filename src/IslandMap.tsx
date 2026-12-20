@@ -11,6 +11,7 @@ import {
 import { avatarById, type ChildSave } from './profile.ts'
 import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
+import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { speakText } from './speech.ts'
 
 type IslandMapProps = {
@@ -117,6 +118,8 @@ export function IslandMap({
           Hear Pip
         </button>
       ) : null}
+
+      <ReadingGrowth progress={child.progress} />
 
       {nodes.length === 0 ? (
         <p className="empty-note">This path has no sample challenges yet.</p>

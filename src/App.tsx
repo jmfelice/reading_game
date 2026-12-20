@@ -471,6 +471,10 @@ function App() {
       {screen === 'play' && playView.kind === 'result' ? (
         <SessionResult
           message={playView.message}
+          progress={activeChild?.progress ?? null}
+          showGlowNote={
+            pack ? challengeById(pack, playView.challengeId)?.challengeType === 'glow-read' : false
+          }
           retryLabel={playView.retryChallengeId ? 'Practice that skill again' : null}
           onContinue={() => {
             void handleResultContinue()

@@ -399,7 +399,7 @@ function withRecordedDetails(
     }
   }
 
-  if (details.glowRead) {
+  if (details.glowRead && challenge.challengeType === 'glow-read') {
     const recordedAt = new Date().toISOString()
     next = {
       ...next,

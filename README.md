@@ -16,7 +16,7 @@ Local play does not need GitHub. GitHub Pages publishing comes later, after loca
 
 A grown-up can add each child with a nickname, an avatar, and a grade. Several children can share one device. There are no child accounts, emails, or real full names.
 
-Each child's save stays in the browser: nickname, avatar, grade, map position, unlocked challenges, and restored pages.
+Each child's save stays in the browser: nickname, avatar, grade, map position, unlocked challenges, restored pages, comprehension, and the latest Glow Read words correct per minute.
 
 ## Map and session loop
 
@@ -28,7 +28,7 @@ Each node asks one reading job:
 - **Page Read** follows a Keeper's Book page, lets the child tap a glowing word, and asks one meaning check.
 - **Word Chest** uses 3 to 5 story words in a new sentence.
 - **Meaning Check** asks what the page said. Comprehension is the pass condition.
-- **Glow Read** rereads a page the child already understands and records words correct per minute. Speed does not unlock the next node.
+- **Glow Read** rereads a page the child already understands and records words correct per minute from the time spent reading. A rushed finish cannot invent a high rate. The child sees that speed beside comprehension. A timer stays quiet. Speed is not a race and does not unlock the next node. The latest reread saves on the selected child's profile.
 - **Review Gate** reads a new short page and answers mixed questions. A miss keeps the gate closed.
 - **Library Page** is optional free reading after one required page is restored that day.
 

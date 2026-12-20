@@ -11,13 +11,15 @@ import {
 import type { ChildSave, Grade } from '../profile.ts'
 import {
   allQuestionsCorrect,
+  glowReadBodyText,
   isCorrectChoice,
   minutesFromMs,
+  minimumRereadMs,
+  missedWordCount,
   passageWordCount,
-  rereadAccuracy,
+  scoreGlowRead,
   scoreQuestions,
   scoreTrail,
-  wordsCorrectPerMinute,
   type AnswerMap,
   type ChallengePlayDetails,
 } from '../scoring.ts'
@@ -382,20 +384,28 @@ function GlowReadPlay({
     challenge.payload.passageSource === 'twin-passage' && challenge.payload.twinPassage
       ? challenge.payload.twinPassage
       : [story?.passageText ?? '', story?.pairedText ?? ''].filter(Boolean).join(' ')
-  const displayPassage =
-    story?.heading && passage.startsWith(story.heading)
-      ? passage.slice(story.heading.length).trim()
-      : passage
+  const displayPassage = glowReadBodyText(passage, story?.heading)
   const totalWords = passageWordCount(displayPassage)
   const [startedAt, setStartedAt] = useState<number | null>(null)
+  const [canFinish, setCanFinish] = useState(false)
   const [missed, setMissed] = useState<number[]>([])
+
+  useEffect(() => {
+    if (startedAt === null) {
+      return
+    }
+
+    const waitMs = Math.max(minimumRereadMs(totalWords) - (Date.now() - startedAt), 0)
+    const timer = window.setTimeout(() => setCanFinish(true), waitMs)
+    return () => window.clearTimeout(timer)
+  }, [startedAt, totalWords])
 
   return (
     <div data-testid="glow-read">
       <p className="lede">
         {grade === 'K'
-          ? 'Listen and follow the page again. Speed does not open the next lantern.'
-          : 'Read for a clear voice. Tap any word that felt bumpy. Speed does not open the next lantern.'}
+          ? 'Listen and follow the page again. A timer stays quiet. Speed is not a race, and it does not open the next lantern.'
+          : 'Read for a clear voice. Tap any word that felt bumpy. A timer stays quiet. Speed is not a race, and it does not open the next lantern.'}
       </p>
       <PassageView
         story={story}
@@ -418,31 +428,39 @@ function GlowReadPlay({
           className="primary"
           type="button"
           data-testid="start-reread"
-          onClick={() => setStartedAt(Date.now())}
+          onClick={() => {
+            setCanFinish(false)
+            setStartedAt(Date.now())
+          }}
         >
           Start the reread
         </button>
-      ) : (
+      ) : canFinish ? (
         <button
           className="primary"
           type="button"
           data-testid="finish-reread"
           onClick={() => {
             const elapsedMs = Date.now() - startedAt
-            const wordsCorrect = Math.max(totalWords - missed.length, 0)
+            const wordsCorrect = Math.max(totalWords - missedWordCount(displayPassage, missed), 0)
+            const scored = scoreGlowRead(wordsCorrect, totalWords, elapsedMs)
             onFinish({
-              minutesRead: minutesFromMs(elapsedMs),
+              minutesRead: minutesFromMs(scored.elapsedMs),
               skillIds: challenge.skillIds,
               glowRead: {
                 challengeId: challenge.id,
-                wordsCorrectPerMinute: wordsCorrectPerMinute(wordsCorrect, elapsedMs),
-                accuracy: rereadAccuracy(wordsCorrect, totalWords),
+                wordsCorrectPerMinute: scored.wordsCorrectPerMinute,
+                accuracy: scored.accuracy,
               },
             })
           }}
         >
           I finished the reread
         </button>
+      ) : (
+        <p className="status" data-testid="reread-in-progress" role="status">
+          Keep reading the page. The finish button appears when the reread has had time.
+        </p>
       )}
     </div>
   )

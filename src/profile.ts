@@ -235,6 +235,41 @@ function asStringArray(value: unknown): string[] {
   return value.filter((item): item is string => typeof item === 'string')
 }
 
+function asGlowReads(value: unknown): GlowReadRecord[] {
+  if (!Array.isArray(value)) {
+    return []
+  }
+
+  return value.flatMap((item) => {
+    if (!item || typeof item !== 'object') {
+      return []
+    }
+
+    const record = item as Partial<GlowReadRecord>
+    if (
+      typeof record.challengeId !== 'string' ||
+      typeof record.wordsCorrectPerMinute !== 'number' ||
+      typeof record.accuracy !== 'number' ||
+      typeof record.recordedAt !== 'string'
+    ) {
+      return []
+    }
+
+    return [
+      {
+        challengeId: record.challengeId,
+        wordsCorrectPerMinute: record.wordsCorrectPerMinute,
+        accuracy: record.accuracy,
+        recordedAt: record.recordedAt,
+      },
+    ]
+  })
+}
+
+function asNullableNumber(value: unknown): number | null {
+  return typeof value === 'number' && Number.isFinite(value) ? value : null
+}
+
 export function hydrateProgress(grade: Grade, stored: unknown): ChildProgress {
   const empty = emptyProgress(grade)
   if (!stored || typeof stored !== 'object') {
@@ -277,11 +312,11 @@ export function hydrateProgress(grade: Grade, stored: unknown): ChildProgress {
       ...(progress.comprehension ?? {}),
     },
     readingSpeed: {
-      ...empty.readingSpeed,
-      ...(progress.readingSpeed ?? {}),
-      recentGlowReads: Array.isArray(progress.readingSpeed?.recentGlowReads)
-        ? progress.readingSpeed.recentGlowReads
-        : [],
+      latestWordsCorrectPerMinute: asNullableNumber(
+        progress.readingSpeed?.latestWordsCorrectPerMinute,
+      ),
+      latestAccuracy: asNullableNumber(progress.readingSpeed?.latestAccuracy),
+      recentGlowReads: asGlowReads(progress.readingSpeed?.recentGlowReads).slice(-8),
     },
     vocabulary: {
       wordsMet: asStringArray(progress.vocabulary?.wordsMet),

@@ -1,4 +1,5 @@
 import { storyById, type ContentPack } from './content.ts'
+import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { stopOfferLine } from './story.ts'
 import type { ChildSave } from './profile.ts'
 
@@ -22,6 +23,7 @@ export function SessionStop({
       <p className="eyebrow">Keeper’s Book</p>
       <h1 id="stop-heading">Pages restored</h1>
       <p className="lede">{stopOfferLine()}</p>
+      <ReadingGrowth progress={child.progress} />
       {sessionPageIds.length === 0 ? (
         <p className="empty-note">{child.nickname} did not restore a new page in this stretch.</p>
       ) : (

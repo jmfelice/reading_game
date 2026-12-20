@@ -5,6 +5,7 @@ import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { packFromLoadedFiles, type ContentPack } from './content.ts'
 import { createChildSave, type ChildSave } from './profile.ts'
+import { scoreQuestions } from './scoring.ts'
 import {
   applyChallengeOutcome,
   isIslandOpen,
@@ -80,6 +81,76 @@ test('finishing a node opens the next Blend Bay challenges by the plan rules', (
   assert.equal(afterMeaning.includes('challenge-2-cluster-1-review-gate'), false)
   assert.ok(afterMeaning.includes('challenge-2-library-shell-path'))
   assert.ok(child.progress.pagesRestored.includes('story-2-p1-map-in-sand'))
+})
+
+test('a missed Meaning Check keeps Glow Read locked even if speed is already saved', () => {
+  const pack = loadPack()
+  let child = gradeTwoChild()
+  const today = '2026-12-20'
+
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-sound-trail', 'complete', today).child
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-page-read', 'complete', today, {
+    comprehension: scoreQuestions(
+      pack.challenges.find((item) => item.id === 'challenge-2-p1-page-read')?.questions ?? [],
+      { 'g2-p1-page-check': 'correct' },
+    ),
+  }).child
+
+  const missed = applyChallengeOutcome(pack, child, 'challenge-2-p1-meaning-check', 'miss', today, {
+    comprehension: scoreQuestions(
+      pack.challenges.find((item) => item.id === 'challenge-2-p1-meaning-check')?.questions ?? [],
+      { 'g2-p1-where-map': 'forest' },
+    ),
+  })
+
+  const unlocked = unlockedChallengeIds(pack, missed.child, today)
+  assert.equal(unlocked.includes('challenge-2-p1-glow-read'), false)
+  assert.equal(unlocked.includes('challenge-2-p2-sound-trail'), false)
+  assert.equal(missed.child.progress.pagesRestored.includes('story-2-p1-map-in-sand'), false)
+  assert.equal(missed.child.progress.comprehension.recentAccuracy, 0.5)
+})
+
+test('speed alone does not unlock the next node or restore a page', () => {
+  const pack = loadPack()
+  let child = gradeTwoChild()
+  const today = '2026-12-20'
+
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-sound-trail', 'complete', today).child
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-page-read', 'complete', today).child
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-meaning-check', 'miss', today).child
+
+  const raced = applyChallengeOutcome(pack, child, 'challenge-2-p1-glow-read', 'complete', today, {
+    glowRead: {
+      challengeId: 'challenge-2-p1-glow-read',
+      wordsCorrectPerMinute: 180,
+      accuracy: 1,
+    },
+  })
+
+  const unlocked = unlockedChallengeIds(pack, raced.child, today)
+  assert.equal(raced.child.progress.readingSpeed.latestWordsCorrectPerMinute, 180)
+  assert.equal(unlocked.includes('challenge-2-p2-sound-trail'), false)
+  assert.equal(raced.child.progress.pagesRestored.includes('story-2-p1-map-in-sand'), false)
+  assert.equal(raced.child.progress.lanternsLit.includes('blend-bay'), false)
+})
+
+test('passing Meaning Check opens the next page even before Glow Read', () => {
+  const pack = loadPack()
+  let child = gradeTwoChild()
+  const today = '2026-12-20'
+
+  for (const id of [
+    'challenge-2-p1-sound-trail',
+    'challenge-2-p1-page-read',
+    'challenge-2-p1-meaning-check',
+  ]) {
+    child = applyChallengeOutcome(pack, child, id, 'complete', today).child
+  }
+
+  const unlocked = unlockedChallengeIds(pack, child, today)
+  assert.ok(unlocked.includes('challenge-2-p1-glow-read'))
+  assert.ok(unlocked.includes('challenge-2-p2-sound-trail'))
+  assert.equal(child.progress.challengesCompleted.includes('challenge-2-p1-glow-read'), false)
 })
 
 test('leaving a challenge early keeps the node unfinished', () => {
