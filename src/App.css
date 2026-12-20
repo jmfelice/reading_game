@@ -276,6 +276,57 @@ h1 {
   font-size: 1.1rem;
 }
 
+.reading-growth {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: 1rem;
+  background: rgba(255, 248, 234, 0.16);
+}
+
+.reading-growth h2 {
+  margin: 0;
+  color: #fff8ea;
+  font-size: 1.15rem;
+}
+
+.growth-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.growth-facts div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.growth-facts dt {
+  color: #f4c56a;
+  font-size: 0.9rem;
+}
+
+.growth-facts dd {
+  margin: 0;
+  color: #fff8ea;
+  font-size: 1.05rem;
+}
+
+.growth-note {
+  margin: 0;
+  color: #fff8ea;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 36rem) {
+  .growth-facts {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+
 .world-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

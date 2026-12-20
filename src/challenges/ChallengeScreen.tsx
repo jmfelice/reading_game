@@ -11,8 +11,10 @@ import {
 import type { ChildSave, Grade } from '../profile.ts'
 import {
   allQuestionsCorrect,
+  glowReadBodyText,
   isCorrectChoice,
   minutesFromMs,
+  missedWordCount,
   passageWordCount,
   rereadAccuracy,
   scoreQuestions,
@@ -382,10 +384,7 @@ function GlowReadPlay({
     challenge.payload.passageSource === 'twin-passage' && challenge.payload.twinPassage
       ? challenge.payload.twinPassage
       : [story?.passageText ?? '', story?.pairedText ?? ''].filter(Boolean).join(' ')
-  const displayPassage =
-    story?.heading && passage.startsWith(story.heading)
-      ? passage.slice(story.heading.length).trim()
-      : passage
+  const displayPassage = glowReadBodyText(passage, story?.heading)
   const totalWords = passageWordCount(displayPassage)
   const [startedAt, setStartedAt] = useState<number | null>(null)
   const [missed, setMissed] = useState<number[]>([])
@@ -394,8 +393,8 @@ function GlowReadPlay({
     <div data-testid="glow-read">
       <p className="lede">
         {grade === 'K'
-          ? 'Listen and follow the page again. Speed does not open the next lantern.'
-          : 'Read for a clear voice. Tap any word that felt bumpy. Speed does not open the next lantern.'}
+          ? 'Listen and follow the page again. A timer stays quiet. Speed is not a race, and it does not open the next lantern.'
+          : 'Read for a clear voice. Tap any word that felt bumpy. A timer stays quiet. Speed is not a race, and it does not open the next lantern.'}
       </p>
       <PassageView
         story={story}
@@ -429,7 +428,7 @@ function GlowReadPlay({
           data-testid="finish-reread"
           onClick={() => {
             const elapsedMs = Date.now() - startedAt
-            const wordsCorrect = Math.max(totalWords - missed.length, 0)
+            const wordsCorrect = Math.max(totalWords - missedWordCount(displayPassage, missed), 0)
             onFinish({
               minutesRead: minutesFromMs(elapsedMs),
               skillIds: challenge.skillIds,

@@ -3,6 +3,7 @@ import { isIslandOpen } from './unlocks.ts'
 import { pipWorldLine } from './story.ts'
 import { useEffect } from 'react'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
+import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { speakText } from './speech.ts'
 
 type WorldMapProps = {
@@ -55,6 +56,8 @@ export function WorldMap({
           Hear Pip
         </button>
       ) : null}
+
+      <ReadingGrowth progress={child.progress} />
 
       <div className="world-grid">
         <button

@@ -4,12 +4,17 @@ import { dirname, join } from 'node:path'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { packFromLoadedFiles, type ContentPack } from './content.ts'
-import { createChildSave } from './profile.ts'
+import { createChildSave, hydrateProgress } from './profile.ts'
 import {
   allQuestionsCorrect,
+  formatPercent,
+  formatWordsCorrectPerMinute,
+  glowReadBodyText,
+  missedWordCount,
   passageWordCount,
   rereadAccuracy,
   scoreQuestions,
+  smootherRereadNote,
   wordsCorrectPerMinute,
 } from './scoring.ts'
 import { applyChallengeOutcome } from './unlocks.ts'
@@ -99,6 +104,75 @@ test('Glow Read records words correct per minute without using speed as the pass
   assert.equal(finished.child.progress.readingSpeed.latestWordsCorrectPerMinute, 42)
   assert.equal(finished.child.progress.readingSpeed.latestAccuracy, 0.9)
   assert.ok(finished.child.progress.challengesCompleted.includes('challenge-2-p1-glow-read'))
+})
+
+test('the latest Glow Read overwrites the selected child speed and keeps earlier rereads', () => {
+  const pack = loadPack()
+  let child = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
+  for (const id of [
+    'challenge-2-p1-sound-trail',
+    'challenge-2-p1-page-read',
+    'challenge-2-p1-meaning-check',
+  ]) {
+    child = applyChallengeOutcome(pack, child, id, 'complete', '2026-12-20').child
+  }
+
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-glow-read', 'complete', '2026-12-20', {
+    glowRead: {
+      challengeId: 'challenge-2-p1-glow-read',
+      wordsCorrectPerMinute: 36,
+      accuracy: 0.8,
+    },
+  }).child
+
+  const later = applyChallengeOutcome(pack, child, 'challenge-2-p1-glow-read', 'complete', '2026-12-20', {
+    glowRead: {
+      challengeId: 'challenge-2-p1-glow-read',
+      wordsCorrectPerMinute: 41,
+      accuracy: 0.95,
+    },
+  })
+
+  assert.equal(later.child.progress.readingSpeed.latestWordsCorrectPerMinute, 41)
+  assert.equal(later.child.progress.readingSpeed.latestAccuracy, 0.95)
+  assert.equal(later.child.progress.readingSpeed.recentGlowReads.length, 2)
+  assert.equal(later.child.progress.readingSpeed.recentGlowReads[0]?.wordsCorrectPerMinute, 36)
+  assert.equal(
+    smootherRereadNote(0.8, 0.95),
+    'This reread was smoother than the last one.',
+  )
+})
+
+test('a saved child keeps the latest Glow Read beside comprehension after hydrate', () => {
+  const restored = hydrateProgress('2', {
+    comprehension: { recentAccuracy: 1, literalAccuracy: 1, inferentialAccuracy: null },
+    readingSpeed: {
+      latestWordsCorrectPerMinute: 38.5,
+      latestAccuracy: 0.92,
+      recentGlowReads: [
+        {
+          challengeId: 'challenge-2-p1-glow-read',
+          wordsCorrectPerMinute: 38.5,
+          accuracy: 0.92,
+          recordedAt: '2026-12-20T19:00:00.000Z',
+        },
+      ],
+    },
+  })
+
+  assert.equal(restored.comprehension.recentAccuracy, 1)
+  assert.equal(restored.readingSpeed.latestWordsCorrectPerMinute, 38.5)
+  assert.equal(restored.readingSpeed.latestAccuracy, 0.92)
+  assert.equal(formatPercent(restored.comprehension.recentAccuracy), '100%')
+  assert.equal(formatWordsCorrectPerMinute(restored.readingSpeed.latestWordsCorrectPerMinute), '38.5 words correct per minute')
+})
+
+test('Glow Read counts only tapped words and strips a heading before scoring', () => {
+  const text = glowReadBodyText('The Map\nThe fox finds a map.', 'The Map')
+  assert.equal(text, 'The fox finds a map.')
+  assert.equal(passageWordCount(text), 5)
+  assert.equal(missedWordCount(text, [0, 1]), 1)
+  assert.equal(rereadAccuracy(4, 5), 0.8)
 })
 
 test('Word Chest writes recognized and shaky words onto the child save', () => {

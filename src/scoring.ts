@@ -74,6 +74,50 @@ export function rereadAccuracy(wordsCorrect: number, totalWords: number): number
   return Math.round((Math.max(wordsCorrect, 0) / totalWords) * 1000) / 1000
 }
 
+export function glowReadBodyText(passage: string, heading?: string | null): string {
+  if (heading && passage.startsWith(heading)) {
+    return passage.slice(heading.length).trim()
+  }
+
+  return passage
+}
+
+export function missedWordCount(text: string, missedTokenIndexes: number[]): number {
+  const tokens = tokenizePassage(text)
+  return missedTokenIndexes.filter((index) => tokens[index]?.isWord).length
+}
+
+export function formatPercent(value: number | null): string {
+  if (value === null) {
+    return 'Not yet'
+  }
+
+  return `${Math.round(value * 100)}%`
+}
+
+export function formatWordsCorrectPerMinute(value: number | null): string {
+  if (value === null) {
+    return 'Not yet'
+  }
+
+  return `${value} words correct per minute`
+}
+
+export function smootherRereadNote(
+  previousAccuracy: number | null,
+  nextAccuracy: number,
+): string | null {
+  if (previousAccuracy === null) {
+    return null
+  }
+
+  if (nextAccuracy > previousAccuracy) {
+    return 'This reread was smoother than the last one.'
+  }
+
+  return 'Pip saved this reread. You can try the page again for a clearer voice.'
+}
+
 export function minutesFromMs(elapsedMs: number): number {
   return Math.round((Math.max(elapsedMs, 0) / 60000) * 100) / 100
 }
