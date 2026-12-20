@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { glowingWords, kidMeaningForWord, type StoryRecord } from '../content.ts'
 import { tokenizePassage } from '../scoring.ts'
-import { speakText } from '../speech.ts'
+import { speakPassage, speakText, stopSpeaking } from '../speech.ts'
 
 type PassageViewProps = {
   story?: StoryRecord
@@ -15,6 +15,8 @@ type PassageViewProps = {
   onToggleMiss?: (index: number) => void
   onWordMet?: (word: string) => void
   speakerLabel?: string
+  listenAlong?: boolean
+  autoListen?: boolean
 }
 
 export function PassageView({
@@ -29,6 +31,8 @@ export function PassageView({
   onToggleMiss,
   onWordMet,
   speakerLabel = 'Listen',
+  listenAlong = false,
+  autoListen = false,
 }: PassageViewProps) {
   const bodyText =
     story?.heading && text.startsWith(story.heading) ? text.slice(story.heading.length).trim() : text
@@ -46,6 +50,22 @@ export function PassageView({
   const [activeWord, setActiveWord] = useState(0)
   const [meaning, setMeaning] = useState<string | null>(null)
   const currentTokenIndex = wordIndexes[Math.min(activeWord, Math.max(wordIndexes.length - 1, 0))]
+  const spokenText = [story?.heading, bodyText, pairedText].filter(Boolean).join(' ')
+
+  function startListenAlong() {
+    speakPassage(spokenText, (wordIndex) => {
+      setActiveWord(wordIndex)
+    })
+  }
+
+  useEffect(() => {
+    if (autoListen) {
+      startListenAlong()
+    }
+    return () => stopSpeaking()
+    // Start listen-along once when this page opens for a pre-reader.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoListen, spokenText])
 
   function handleWordTap(tokenIndex: number, word: string) {
     if (markMisses) {
@@ -60,6 +80,7 @@ export function PassageView({
     const kidMeaning = kidMeaningForWord(story, word) ?? `${word} is a story word.`
     setMeaning(kidMeaning)
     onWordMet?.(word)
+    speakText(`${word}. ${kidMeaning}`)
   }
 
   return (
@@ -123,11 +144,17 @@ export function PassageView({
           className="secondary"
           type="button"
           data-testid="speak-passage"
-          onClick={() => speakText([story?.heading, bodyText, pairedText].filter(Boolean).join(' '))}
+          onClick={() => {
+            if (listenAlong) {
+              startListenAlong()
+              return
+            }
+            speakText(spokenText)
+          }}
         >
           {speakerLabel}
         </button>
-        {highlightWords && wordIndexes.length > 0 ? (
+        {highlightWords && wordIndexes.length > 0 && !listenAlong ? (
           <button
             className="secondary"
             type="button"

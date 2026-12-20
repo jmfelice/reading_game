@@ -2,28 +2,29 @@
   "solYear": 2024,
   "records": [
     {
-      "id": "story-k-p1-pip-mat",
+      "id": "story-k-library-fish-mat",
       "kind": "story",
       "grade": "K",
-      "island": "letter-lagoon",
-      "chapter": 1,
-      "pageNumber": 1,
-      "cluster": 1,
-      "storyBeat": "letter-lagoon-first-marks",
-      "pageBeat": "Pip sits on a mat so the child can follow the first readable marks.",
-      "title": "Pip on the Mat",
+      "island": "home-harbor",
+      "chapter": 0,
+      "pageNumber": null,
+      "cluster": null,
+      "storyBeat": "harbor-library-free-page",
+      "pageBeat": "An optional harbor page the kindergarten child may hear for pleasure after restoring one required page.",
+      "title": "A Fish on a Mat",
       "textType": "literary",
       "genre": "realistic-fiction",
+      "libraryPage": true,
       "passage": {
-        "text": "Pip sat on a mat. I see Pip.",
+        "text": "A fish is on a mat. Pip can see the fish.",
         "sentences": [
-          "Pip sat on a mat.",
-          "I see Pip."
+          "A fish is on a mat.",
+          "Pip can see the fish."
         ],
         "tappableWords": [
           {
-            "word": "mat",
-            "kidMeaning": "A mat is a small rug on the floor.",
+            "word": "fish",
+            "kidMeaning": "A fish is an animal that lives in water.",
             "solCodes": [
               "K.RV.1"
             ]
@@ -32,16 +33,15 @@
       },
       "vocabulary": [
         {
-          "word": "mat",
-          "kidMeaning": "A mat is a small rug on the floor.",
+          "word": "fish",
+          "kidMeaning": "A fish is an animal that lives in water.",
           "solCodes": [
             "K.RV.1"
-          ],
-          "returnsLater": true
+          ]
         },
         {
-          "word": "sat",
-          "kidMeaning": "Sat means the fox is sitting now.",
+          "word": "mat",
+          "kidMeaning": "A mat is a small rug on the floor.",
           "solCodes": [
             "K.RV.1"
           ]
@@ -59,76 +59,73 @@
         "taughtPatterns": [
           "short-vowels",
           "cvc",
-          "cv"
+          "digraphs-ch-sh-th-wh"
         ],
         "irregularWords": [
-          "a",
-          "I"
+          "the",
+          "a"
         ],
         "highFrequencyWords": [
+          "is",
           "on",
-          "see"
+          "can",
+          "see",
+          "pip"
         ],
         "allowedWords": [
-          "pip",
-          "sat",
-          "on",
           "a",
+          "fish",
+          "is",
+          "on",
           "mat",
-          "i",
-          "see"
+          "pip",
+          "can",
+          "see",
+          "the"
         ]
       },
       "audioCues": {
         "readAloud": "required",
         "speakerOnEveryPage": true,
         "highlightWords": true,
-        "captions": true,
-        "promptAudioKey": "k-p1-read"
+        "captions": true
       },
       "challengeTypes": [
-        "sound-trail",
-        "page-read",
-        "meaning-check"
+        "library-page"
       ],
       "solCodes": [
-        "K.FFR.1",
-        "K.FFR.3",
         "K.DSR.1",
-        "K.RV.1",
-        "K.RL.1"
+        "K.RL.3"
       ],
       "skillIds": [
-        "skill-k-ffr-1",
-        "skill-k-ffr-3",
         "skill-k-dsr-1",
-        "skill-k-rv-1",
-        "skill-k-rl-1"
+        "skill-k-rl-3"
       ]
     },
     {
-      "id": "story-1-p1-rain-ship",
+      "id": "story-1-library-shore-read",
       "kind": "story",
       "grade": "1",
-      "island": "sound-shore",
-      "chapter": 2,
-      "pageNumber": 1,
-      "cluster": 1,
-      "storyBeat": "sound-shore-voices-return",
-      "pageBeat": "Rain on the shore uncovers a small ship the child can read about.",
-      "title": "Rain on the Ship",
+      "island": "home-harbor",
+      "chapter": 0,
+      "pageNumber": null,
+      "cluster": null,
+      "storyBeat": "harbor-library-free-page",
+      "pageBeat": "An optional harbor page the grade 1 child may read for pleasure after restoring one required page.",
+      "title": "Read on the Shore",
       "textType": "literary",
-      "genre": "fantasy",
+      "genre": "realistic-fiction",
+      "libraryPage": true,
       "passage": {
-        "text": "The rain hits the ship. Pip is on the sand.",
+        "text": "Pip can read on the shore. A ship is on the sand.",
         "sentences": [
-          "The rain hits the ship.",
-          "Pip is on the sand."
+          "Pip can read on the shore.",
+          "A ship is on the sand."
         ],
         "tappableWords": [
           {
-            "word": "rain",
-            "kidMeaning": "Rain is water that falls from clouds.",
+            "word": "shore",
+            "kidMeaning": "A shore is the land beside the water.",
             "solCodes": [
               "1.RV.1"
             ]
@@ -137,23 +134,22 @@
       },
       "vocabulary": [
         {
-          "word": "rain",
-          "kidMeaning": "Rain is water that falls from clouds.",
-          "solCodes": [
-            "1.RV.1"
-          ],
-          "returnsLater": true
-        },
-        {
-          "word": "ship",
-          "kidMeaning": "A ship is a boat that can carry people.",
+          "word": "shore",
+          "kidMeaning": "A shore is the land beside the water.",
           "solCodes": [
             "1.RV.1"
           ]
         },
         {
-          "word": "sand",
-          "kidMeaning": "Sand is the tiny grains on a beach.",
+          "word": "read",
+          "kidMeaning": "Read means to look at words and know them.",
+          "solCodes": [
+            "1.RV.1"
+          ]
+        },
+        {
+          "word": "ship",
+          "kidMeaning": "A ship is a boat that can carry people.",
           "solCodes": [
             "1.RV.1"
           ]
@@ -164,23 +160,29 @@
         "taughtPatterns": [
           "short-vowels",
           "digraphs",
-          "vowel-teams"
+          "vowel-teams",
+          "r-controlled"
         ],
         "irregularWords": [
-          "the"
+          "the",
+          "a"
         ],
         "highFrequencyWords": [
+          "can",
+          "on",
           "is",
-          "on"
+          "pip"
         ],
         "allowedWords": [
-          "the",
-          "rain",
-          "hits",
-          "ship",
           "pip",
-          "is",
+          "can",
+          "read",
           "on",
+          "the",
+          "shore",
+          "a",
+          "ship",
+          "is",
           "sand"
         ]
       },
@@ -191,19 +193,15 @@
         "captions": true
       },
       "challengeTypes": [
-        "page-read"
+        "library-page"
       ],
       "solCodes": [
-        "1.FFR.3",
         "1.DSR",
-        "1.RV.1",
-        "1.RL.1"
+        "1.RL.3"
       ],
       "skillIds": [
-        "skill-1-ffr-3",
         "skill-1-dsr",
-        "skill-1-rv-1",
-        "skill-1-rl-1"
+        "skill-1-rl-3"
       ]
     },
     {

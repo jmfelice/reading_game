@@ -8,7 +8,7 @@ import {
   type QuestionRecord,
   type StoryRecord,
 } from '../content.ts'
-import type { ChildSave } from '../profile.ts'
+import type { ChildSave, Grade } from '../profile.ts'
 import {
   allQuestionsCorrect,
   isCorrectChoice,
@@ -24,6 +24,39 @@ import {
 import { speakText, stopSpeaking } from '../speech.ts'
 import { PassageView } from './PassageView.tsx'
 import { QuestionChoices } from './QuestionChoices.tsx'
+
+function earlyReader(grade: Grade): boolean {
+  return grade === 'K' || grade === '1'
+}
+
+function SpokenQuestion({
+  question,
+  grade,
+  selectedId,
+  onChoose,
+}: {
+  question: QuestionRecord
+  grade: Grade
+  selectedId: string | null
+  onChoose: (choiceId: string) => void
+}) {
+  useEffect(() => {
+    if (earlyReader(grade)) {
+      speakText(question.spokenPrompt ?? question.prompt)
+    }
+  }, [grade, question])
+
+  return (
+    <QuestionChoices
+      prompt={question.prompt}
+      choices={question.choices}
+      pictureChoices={question.responseType === 'picture-choice'}
+      selectedId={selectedId}
+      onSpeak={() => speakText(question.spokenPrompt ?? question.prompt)}
+      onChoose={onChoose}
+    />
+  )
+}
 
 type ChallengeScreenProps = {
   pack: ContentPack
@@ -48,25 +81,7 @@ function useElapsed() {
 }
 
 function jobLine(challenge: ChallengeRecord): string {
-  if (challenge.challengeType === 'sound-trail') {
-    return challenge.prompt
-  }
-  if (challenge.challengeType === 'page-read') {
-    return challenge.prompt
-  }
-  if (challenge.challengeType === 'glow-read') {
-    return 'Read this page again with a smooth voice.'
-  }
-  if (challenge.challengeType === 'word-chest') {
-    return 'Find the word that fits.'
-  }
-  if (challenge.challengeType === 'meaning-check') {
-    return challenge.prompt
-  }
-  if (challenge.challengeType === 'review-gate') {
-    return 'Read the new short page and answer the mixed questions.'
-  }
-  return 'Read this free page if you want.'
+  return challenge.spokenPrompt ?? challenge.prompt
 }
 
 export function ChallengeScreen({
@@ -80,7 +95,12 @@ export function ChallengeScreen({
   const challenge = challengeById(pack, challengeId)
   const story = challenge ? storyById(pack, challenge.storyId) : undefined
 
-  useEffect(() => () => stopSpeaking(), [])
+  useEffect(() => {
+    if (challenge && earlyReader(child.grade)) {
+      speakText(challenge.spokenPrompt ?? challenge.prompt)
+    }
+    return () => stopSpeaking()
+  }, [challenge, child.grade])
 
   if (!challenge) {
     return (
@@ -114,25 +134,43 @@ export function ChallengeScreen({
       </div>
 
       {challenge.challengeType === 'sound-trail' ? (
-        <SoundTrailPlay challenge={challenge} onFinish={onFinish} />
+        <SoundTrailPlay challenge={challenge} grade={child.grade} onFinish={onFinish} />
       ) : null}
       {challenge.challengeType === 'page-read' ? (
-        <PageReadPlay challenge={challenge} story={story} onFinish={onFinish} onMiss={onMiss} />
+        <PageReadPlay
+          challenge={challenge}
+          story={story}
+          grade={child.grade}
+          onFinish={onFinish}
+          onMiss={onMiss}
+        />
       ) : null}
       {challenge.challengeType === 'glow-read' ? (
-        <GlowReadPlay challenge={challenge} story={story} onFinish={onFinish} />
+        <GlowReadPlay challenge={challenge} story={story} grade={child.grade} onFinish={onFinish} />
       ) : null}
       {challenge.challengeType === 'word-chest' ? (
-        <WordChestPlay challenge={challenge} story={story} onFinish={onFinish} />
+        <WordChestPlay challenge={challenge} story={story} grade={child.grade} onFinish={onFinish} />
       ) : null}
       {challenge.challengeType === 'meaning-check' ? (
-        <MeaningCheckPlay challenge={challenge} story={story} onFinish={onFinish} onMiss={onMiss} />
+        <MeaningCheckPlay
+          challenge={challenge}
+          story={story}
+          grade={child.grade}
+          onFinish={onFinish}
+          onMiss={onMiss}
+        />
       ) : null}
       {challenge.challengeType === 'review-gate' ? (
-        <ReviewGatePlay challenge={challenge} story={story} onFinish={onFinish} onMiss={onMiss} />
+        <ReviewGatePlay
+          challenge={challenge}
+          story={story}
+          grade={child.grade}
+          onFinish={onFinish}
+          onMiss={onMiss}
+        />
       ) : null}
       {challenge.challengeType === 'library-page' ? (
-        <LibraryPagePlay challenge={challenge} story={story} onFinish={onFinish} />
+        <LibraryPagePlay challenge={challenge} story={story} grade={child.grade} onFinish={onFinish} />
       ) : null}
     </section>
   )
@@ -140,9 +178,11 @@ export function ChallengeScreen({
 
 function SoundTrailPlay({
   challenge,
+  grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
   const elapsed = useElapsed()
@@ -153,6 +193,12 @@ function SoundTrailPlay({
   const [firstTry, setFirstTry] = useState<Record<string, boolean>>({})
   const [litCount, setLitCount] = useState(0)
   const item = items[index]
+
+  useEffect(() => {
+    if (item && earlyReader(grade)) {
+      speakText(`${item.task} ${item.target}`)
+    }
+  }, [grade, item])
 
   if (!item) {
     return <p className="empty-note">This trail has no words yet.</p>
@@ -201,6 +247,7 @@ function SoundTrailPlay({
         choices={item.choices}
         pictureChoices={item.choices.some((choice) => !!choice.pictureHint)}
         selectedId={selectedId}
+        onSpeak={() => speakText(`${item.task} ${item.target}`)}
         onChoose={choose}
       />
       {feedback ? (
@@ -225,11 +272,13 @@ function followHint(story: StoryRecord | undefined, mode: string | null): string
 function PageReadPlay({
   challenge,
   story,
+  grade,
   onFinish,
   onMiss,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
   onMiss: (details: ChallengePlayDetails) => void
 }) {
@@ -267,6 +316,8 @@ function PageReadPlay({
           highlightWords={challenge.payload.highlightWords}
           tappableVocabulary={challenge.payload.tappableVocabulary}
           speakerLabel={story?.readAloud === 'required' ? 'Listen to the page' : 'Listen'}
+          listenAlong={earlyReader(grade) || story?.readAloud === 'required'}
+          autoListen={grade === 'K' || story?.readAloud === 'required'}
           onWordMet={(word) => setWordsMet((current) => [...current, word])}
         />
         <button
@@ -297,12 +348,10 @@ function PageReadPlay({
         highlightWords={false}
         tappableVocabulary={false}
       />
-      <QuestionChoices
-        prompt={question.prompt}
-        choices={question.choices}
-        pictureChoices={question.responseType === 'picture-choice'}
+      <SpokenQuestion
+        question={question}
+        grade={grade}
         selectedId={answers[question.id] ?? null}
-        onSpeak={() => speakText(question.spokenPrompt ?? question.prompt)}
         onChoose={(choiceId) => {
           const next = { ...answers, [question.id]: choiceId }
           setAnswers(next)
@@ -320,10 +369,12 @@ function PageReadPlay({
 function GlowReadPlay({
   challenge,
   story,
+  grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
   const passage =
@@ -341,13 +392,18 @@ function GlowReadPlay({
   return (
     <div data-testid="glow-read">
       <p className="lede">
-        Read for a clear voice. Tap any word that felt bumpy. Speed does not open the next lantern.
+        {grade === 'K'
+          ? 'Listen and follow the page again. Speed does not open the next lantern.'
+          : 'Read for a clear voice. Tap any word that felt bumpy. Speed does not open the next lantern.'}
       </p>
       <PassageView
         story={story}
         text={passage}
-        highlightWords={false}
+        highlightWords={grade === 'K'}
         tappableVocabulary={false}
+        listenAlong={earlyReader(grade)}
+        autoListen={grade === 'K'}
+        speakerLabel={grade === 'K' ? 'Listen to the page' : 'Listen'}
         markMisses={startedAt !== null}
         missedWordIndexes={missed}
         onToggleMiss={(index) =>
@@ -399,10 +455,12 @@ function wordForQuestion(question: QuestionRecord, chestWords: string[]): string
 function WordChestPlay({
   challenge,
   story,
+  grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
   const elapsed = useElapsed()
@@ -420,11 +478,10 @@ function WordChestPlay({
       <p className="lede">
         Use the story words {chestWords.join(', ')}. {story?.title ? `They came from ${story.title}.` : ''}
       </p>
-      <QuestionChoices
-        prompt={question.prompt}
-        choices={question.choices}
+      <SpokenQuestion
+        question={question}
+        grade={grade}
         selectedId={answers[question.id] ?? null}
-        onSpeak={() => speakText(question.spokenPrompt ?? question.prompt)}
         onChoose={(choiceId) => {
           const next = { ...answers, [question.id]: choiceId }
           setAnswers(next)
@@ -464,11 +521,13 @@ function WordChestPlay({
 function MeaningCheckPlay({
   challenge,
   story,
+  grade,
   onFinish,
   onMiss,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
   onMiss: (details: ChallengePlayDetails) => void
 }) {
@@ -493,14 +552,14 @@ function MeaningCheckPlay({
           pairedText={story?.pairedText}
           highlightWords={false}
           tappableVocabulary={question.responseType === 'evidence-tap'}
+          listenAlong={earlyReader(grade)}
+          speakerLabel={earlyReader(grade) ? 'Listen to the page' : 'Listen'}
         />
       ) : null}
-      <QuestionChoices
-        prompt={question.prompt}
-        choices={question.choices}
-        pictureChoices={question.responseType === 'picture-choice'}
+      <SpokenQuestion
+        question={question}
+        grade={grade}
         selectedId={answers[question.id] ?? null}
-        onSpeak={() => speakText(question.spokenPrompt ?? question.prompt)}
         onChoose={(choiceId) => {
           const next = { ...answers, [question.id]: choiceId }
           setAnswers(next)
@@ -529,11 +588,13 @@ function MeaningCheckPlay({
 function ReviewGatePlay({
   challenge,
   story,
+  grade,
   onFinish,
   onMiss,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
   onMiss: (details: ChallengePlayDetails) => void
 }) {
@@ -547,11 +608,16 @@ function ReviewGatePlay({
   if (!followed) {
     return (
       <div data-testid="review-gate">
-        <p className="lede">Read this new page before the questions.</p>
+        <p className="lede">
+          {earlyReader(grade) ? 'Listen and follow the new page.' : 'Read this new page before the questions.'}
+        </p>
         <PassageView
           text={pageText}
           highlightWords
           tappableVocabulary={false}
+          listenAlong={earlyReader(grade)}
+          autoListen={grade === 'K'}
+          speakerLabel={earlyReader(grade) ? 'Listen to the page' : 'Listen'}
         />
         <button
           className="primary"
@@ -559,7 +625,7 @@ function ReviewGatePlay({
           data-testid="followed-gate-page"
           onClick={() => setFollowed(true)}
         >
-          I read the new page
+          {earlyReader(grade) ? 'I followed the page' : 'I read the new page'}
         </button>
       </div>
     )
@@ -572,11 +638,10 @@ function ReviewGatePlay({
   return (
     <div data-testid="review-gate-questions">
       <p className="book-page">{pageText}</p>
-      <QuestionChoices
-        prompt={question.prompt}
-        choices={question.choices}
+      <SpokenQuestion
+        question={question}
+        grade={grade}
         selectedId={answers[question.id] ?? null}
-        onSpeak={() => speakText(question.spokenPrompt ?? question.prompt)}
         onChoose={(choiceId) => {
           const next = { ...answers, [question.id]: choiceId }
           setAnswers(next)
@@ -613,10 +678,12 @@ function ReviewGatePlay({
 function LibraryPagePlay({
   challenge,
   story,
+  grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
   const elapsed = useElapsed()
@@ -631,6 +698,9 @@ function LibraryPagePlay({
         highlightWords
         tappableVocabulary
         extraGlowWords={story?.vocabulary.map((item) => item.word)}
+        listenAlong={earlyReader(grade)}
+        autoListen={grade === 'K'}
+        speakerLabel={earlyReader(grade) ? 'Listen to the page' : 'Listen'}
         onWordMet={(word) => setWordsMet((current) => [...current, word])}
       />
       <button

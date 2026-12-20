@@ -11,6 +11,7 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { untaughtGradeTwoWords } from "./grade2-phonics.mjs";
+import { untaughtGradeOneWords, untaughtKindergartenWords } from "./k2-phonics.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const errors = [];
@@ -114,14 +115,27 @@ function checkK2Passage(story, text, label) {
 const index = load("index.json");
 const skillsPack = load("skills.json");
 const storiesPack = {
-  records: [...(load("examples/stories.json").records || []), ...(load("blend-bay/stories.json").records || [])],
+  records: [
+    ...(load("examples/stories.json").records || []),
+    ...(load("blend-bay/stories.json").records || []),
+    ...(load("letter-lagoon/stories.json").records || []),
+    ...(load("sound-shore/stories.json").records || []),
+  ],
 };
 const challengesPack = {
   records: [
     ...(load("examples/challenges.json").records || []),
     ...(load("blend-bay/challenges.json").records || []),
+    ...(load("letter-lagoon/challenges.json").records || []),
+    ...(load("sound-shore/challenges.json").records || []),
   ],
 };
+
+function untaughtEarlyWords(grade, text) {
+  if (grade === "K") return untaughtKindergartenWords(text, phonics);
+  if (grade === "1") return untaughtGradeOneWords(text, phonics);
+  return [];
+}
 const phonics = load("phonics-scope.json");
 
 if (index.solYear !== 2024) fail("index.json must target the 2024 SOL");
@@ -222,6 +236,16 @@ for (const story of stories) {
     for (const word of story.decodable?.allowedWords || []) {
       if (untaughtGradeTwoWords(word, phonics).length) {
         fail(`story ${story.id} allowed word "${word}" is outside grade 2 patterns and posted words`);
+      }
+    }
+  }
+  if (story.grade === "K" || story.grade === "1") {
+    for (const word of untaughtEarlyWords(story.grade, story.passage?.text)) {
+      fail(`story ${story.id} passage uses untaught grade ${story.grade} word "${word}"`);
+    }
+    for (const word of story.decodable?.allowedWords || []) {
+      if (untaughtEarlyWords(story.grade, word).length) {
+        fail(`story ${story.id} allowed word "${word}" is outside grade ${story.grade} patterns and posted words`);
       }
     }
   }
@@ -362,6 +386,11 @@ for (const challenge of challenges) {
         fail(`review-gate ${challenge.id} new page uses untaught grade 2 word "${word}"`);
       }
     }
+    if (challenge.grade === "K" || challenge.grade === "1") {
+      for (const word of untaughtEarlyWords(challenge.grade, challenge.payload?.newPageText)) {
+        fail(`review-gate ${challenge.id} new page uses untaught grade ${challenge.grade} word "${word}"`);
+      }
+    }
   }
 }
 
@@ -414,6 +443,43 @@ for (const challenge of challenges.filter((item) => item.grade === "2" && item.i
     }
   }
 }
+
+function checkFullChapter(island, grade, label) {
+  const pages = stories.filter((story) => story.island === island && !story.libraryPage);
+  if (pages.length !== 12) {
+    fail(`${label} chapter must have 12 pages, found ${pages.length}`);
+  }
+  if (!pages.some((story) => story.textType === "literary") || !pages.some((story) => story.textType === "informational")) {
+    fail(`${label} chapter must mix literary and informational pages`);
+  }
+  const gates = challenges.filter(
+    (challenge) => challenge.island === island && challenge.challengeType === "review-gate",
+  );
+  if (gates.length !== 3) {
+    fail(`${label} chapter must have a Review Gate after every fourth page, found ${gates.length}`);
+  }
+  for (const page of pages) {
+    for (const type of ["sound-trail", "page-read", "word-chest", "meaning-check", "glow-read"]) {
+      if (!challenges.some((challenge) => challenge.storyId === page.id && challenge.challengeType === type)) {
+        fail(`${label} page ${page.id} is missing ${type}`);
+      }
+    }
+  }
+  if (grade === "K" || grade === "1") {
+    for (const challenge of challenges.filter((item) => item.island === island)) {
+      if (!challenge.spokenPrompt) fail(`${label} challenge ${challenge.id} needs a spoken prompt`);
+      for (const question of challenge.questions || []) {
+        if (question.responseType !== "picture-choice") {
+          fail(`${label} question ${question.id} needs a picture answer`);
+        }
+        if (!question.spokenPrompt) fail(`${label} question ${question.id} needs a spoken prompt`);
+      }
+    }
+  }
+}
+
+checkFullChapter("letter-lagoon", "K", "Letter Lagoon");
+checkFullChapter("sound-shore", "1", "Sound Shore");
 
 if (errors.length) {
   console.error(`Content check failed with ${errors.length} error(s):`);

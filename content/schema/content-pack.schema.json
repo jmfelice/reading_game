@@ -57,6 +57,12 @@
         "skills": { "type": "string" },
         "exampleStories": { "type": "string" },
         "exampleChallenges": { "type": "string" },
+        "blendBayStories": { "type": "string" },
+        "blendBayChallenges": { "type": "string" },
+        "letterLagoonStories": { "type": "string" },
+        "letterLagoonChallenges": { "type": "string" },
+        "soundShoreStories": { "type": "string" },
+        "soundShoreChallenges": { "type": "string" },
         "phonicsScope": { "type": "string" }
       }
     }

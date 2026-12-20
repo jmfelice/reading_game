@@ -1,0 +1,1704 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "story-1-p1-rain-ship",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 1,
+      "cluster": 1,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "Rain on the shore uncovers a small ship the child can read about.",
+      "title": "Rain on the Ship",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The rain hits the ship. Pip is on the sand.",
+        "sentences": [
+          "The rain hits the ship.",
+          "Pip is on the sand."
+        ],
+        "tappableWords": [
+          {
+            "word": "rain",
+            "kidMeaning": "Rain is water that falls from clouds.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "rain",
+          "kidMeaning": "Rain is water that falls from clouds.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "ship",
+          "kidMeaning": "A ship is a boat that can carry people.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "sand",
+          "kidMeaning": "Sand is the tiny grains on a beach.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "rain",
+          "hits",
+          "ship",
+          "pip",
+          "is",
+          "on",
+          "sand",
+          "can",
+          "read",
+          "a",
+          "note"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RL.1"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-rl-1"
+      ]
+    },
+    {
+      "id": "story-1-p2-what-rain-is",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 2,
+      "cluster": 1,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "An informational page uses a heading to tell what rain is.",
+      "title": "What Rain Is",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Rain Is Water",
+        "text": "Rain Is Water Rain is water from a cloud. Rain can hit a ship.",
+        "sentences": [
+          "Rain Is Water",
+          "Rain is water from a cloud.",
+          "Rain can hit a ship."
+        ],
+        "tappableWords": [
+          {
+            "word": "cloud",
+            "kidMeaning": "A cloud is a white or gray puff in the sky.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          },
+          {
+            "word": "water",
+            "kidMeaning": "Water is what rain is made of.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "cloud",
+          "kidMeaning": "A cloud is a white or gray puff in the sky.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "water",
+          "kidMeaning": "Water is what rain is made of.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "rain",
+          "kidMeaning": "Rain is water that falls from clouds.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "rain",
+          "is",
+          "water",
+          "from",
+          "a",
+          "cloud",
+          "can",
+          "hit",
+          "ship",
+          "pip",
+          "read",
+          "note",
+          "on",
+          "the",
+          "sand",
+          "hits"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RI.1",
+        "1.RI.2"
+      ],
+      "skillIds": [
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-ri-1",
+        "skill-1-ri-2"
+      ]
+    },
+    {
+      "id": "story-1-p3-note-sand",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 3,
+      "cluster": 1,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "Pip finds a note on the sand and reads it so a voice can return.",
+      "title": "A Note on the Sand",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "Pip can read a note. The note is on the sand.",
+        "sentences": [
+          "Pip can read a note.",
+          "The note is on the sand."
+        ],
+        "tappableWords": [
+          {
+            "word": "note",
+            "kidMeaning": "A note is a short written message.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "note",
+          "kidMeaning": "A note is a short written message.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "read",
+          "kidMeaning": "Read means to look at words and know them.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "sand",
+          "kidMeaning": "Sand is the tiny grains on a beach.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "pip",
+          "can",
+          "read",
+          "a",
+          "note",
+          "the",
+          "is",
+          "on",
+          "sand",
+          "rain",
+          "hits",
+          "ship"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RL.1"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-rl-1"
+      ]
+    },
+    {
+      "id": "story-1-p4-a-note",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 4,
+      "cluster": 1,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "An informational page tells that a note can carry a voice back to the shore.",
+      "title": "A Note",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Note Has Words",
+        "text": "A Note Has Words A note has words. Pip can read the note to the shore.",
+        "sentences": [
+          "A Note Has Words",
+          "A note has words.",
+          "Pip can read the note to the shore."
+        ],
+        "tappableWords": [
+          {
+            "word": "shore",
+            "kidMeaning": "A shore is the land beside the water.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "note",
+          "kidMeaning": "A note is a short written message.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "shore",
+          "kidMeaning": "A shore is the land beside the water.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "words",
+          "kidMeaning": "Words are the marks a keeper reads.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "note",
+          "has",
+          "words",
+          "pip",
+          "can",
+          "read",
+          "the",
+          "to",
+          "shore",
+          "on",
+          "sand",
+          "rain",
+          "hits",
+          "ship"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RI.1",
+        "1.RI.2"
+      ],
+      "skillIds": [
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-ri-1",
+        "skill-1-ri-2"
+      ]
+    },
+    {
+      "id": "story-1-p5-dim-shore",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 5,
+      "cluster": 2,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "A shore lamp is dim, so Pip reads the note to find the wick.",
+      "title": "The Dim Shore Lamp",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The shore lamp is dim. Pip said, I can read the note.",
+        "sentences": [
+          "The shore lamp is dim.",
+          "Pip said, I can read the note."
+        ],
+        "tappableWords": [
+          {
+            "word": "lamp",
+            "kidMeaning": "A lamp is a light with a wick.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          },
+          {
+            "word": "dim",
+            "kidMeaning": "Dim means not bright.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lamp",
+          "kidMeaning": "A lamp is a light with a wick.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "dim",
+          "kidMeaning": "Dim means not bright.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "shore",
+          "kidMeaning": "A shore is the land beside the water.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "shore",
+          "lamp",
+          "is",
+          "dim",
+          "pip",
+          "said",
+          "i",
+          "can",
+          "read",
+          "note",
+          "fog",
+          "hide",
+          "a",
+          "ship"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RL.1"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-rl-1"
+      ]
+    },
+    {
+      "id": "story-1-p6-shore-lamps",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 6,
+      "cluster": 2,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "An informational page tells how a shore lamp stays lit.",
+      "title": "Shore Lamps",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "A Lamp Needs a Wick",
+        "text": "A Lamp Needs a Wick A shore lamp has a wick. The wick can keep the lamp lit.",
+        "sentences": [
+          "A Lamp Needs a Wick",
+          "A shore lamp has a wick.",
+          "The wick can keep the lamp lit."
+        ],
+        "tappableWords": [
+          {
+            "word": "wick",
+            "kidMeaning": "A wick is the string that burns in a lamp.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wick",
+          "kidMeaning": "A wick is the string that burns in a lamp.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "lamp",
+          "kidMeaning": "A lamp is a light with a wick.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "lit",
+          "kidMeaning": "Lit means giving light.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "a",
+          "lamp",
+          "needs",
+          "wick",
+          "shore",
+          "has",
+          "the",
+          "can",
+          "keep",
+          "lit",
+          "is",
+          "dim",
+          "fog",
+          "hide",
+          "ship"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RI.1",
+        "1.RI.2"
+      ],
+      "skillIds": [
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-ri-1",
+        "skill-1-ri-2"
+      ]
+    },
+    {
+      "id": "story-1-p7-fog-ship",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 7,
+      "cluster": 2,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "Fog hides the ship, so Pip reads the note again.",
+      "title": "Fog on the Ship",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The fog hid the ship. Pip said, I can read the note.",
+        "sentences": [
+          "The fog hid the ship.",
+          "Pip said, I can read the note."
+        ],
+        "tappableWords": [
+          {
+            "word": "fog",
+            "kidMeaning": "Fog is a thick cloud that sits near the ground.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          },
+          {
+            "word": "hid",
+            "kidMeaning": "Hid means kept out of sight.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "fog",
+          "kidMeaning": "Fog is a thick cloud that sits near the ground.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hid",
+          "kidMeaning": "Hid means kept out of sight.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "ship",
+          "kidMeaning": "A ship is a boat that can carry people.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "fog",
+          "hid",
+          "ship",
+          "pip",
+          "said",
+          "i",
+          "can",
+          "read",
+          "note",
+          "shore",
+          "lamp",
+          "is",
+          "dim",
+          "hide",
+          "a"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RL.1"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-rl-1"
+      ]
+    },
+    {
+      "id": "story-1-p8-fog",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 8,
+      "cluster": 2,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "An informational page tells how fog can hide a ship on the shore.",
+      "title": "Fog",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Fog Can Hide",
+        "text": "Fog Can Hide Fog is a thick cloud. Fog can hide a ship on the shore.",
+        "sentences": [
+          "Fog Can Hide",
+          "Fog is a thick cloud.",
+          "Fog can hide a ship on the shore."
+        ],
+        "tappableWords": [
+          {
+            "word": "hide",
+            "kidMeaning": "Hide means to keep something from being seen.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "fog",
+          "kidMeaning": "Fog is a thick cloud that sits near the ground.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hide",
+          "kidMeaning": "Hide means to keep something from being seen.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "shore",
+          "kidMeaning": "A shore is the land beside the water.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "fog",
+          "can",
+          "hide",
+          "is",
+          "a",
+          "thick",
+          "cloud",
+          "ship",
+          "on",
+          "the",
+          "shore",
+          "lamp",
+          "dim"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RI.1",
+        "1.RI.2"
+      ],
+      "skillIds": [
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-ri-1",
+        "skill-1-ri-2"
+      ]
+    },
+    {
+      "id": "story-1-p9-keeper-lamp",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 9,
+      "cluster": 3,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "A keeper reads the note, and the shore lamp can be lit.",
+      "title": "The Keeper and the Lamp",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "The keeper can read the note. The shore lamp is lit.",
+        "sentences": [
+          "The keeper can read the note.",
+          "The shore lamp is lit."
+        ],
+        "tappableWords": [
+          {
+            "word": "keeper",
+            "kidMeaning": "A keeper is a person who cares for a lantern.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "keeper",
+          "kidMeaning": "A keeper is a person who cares for a lantern.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "note",
+          "kidMeaning": "A note is a short written message.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "lit",
+          "kidMeaning": "Lit means giving light.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "keeper",
+          "can",
+          "read",
+          "note",
+          "shore",
+          "lamp",
+          "is",
+          "lit"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RL.1"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-rl-1"
+      ]
+    },
+    {
+      "id": "story-1-p10-keepers",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 10,
+      "cluster": 3,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "An informational page tells that keepers read notes to light shore lamps.",
+      "title": "Keepers Read Notes",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "Keepers Read",
+        "text": "Keepers Read A keeper can read a note. A lit lamp can help the shore.",
+        "sentences": [
+          "Keepers Read",
+          "A keeper can read a note.",
+          "A lit lamp can help the shore."
+        ],
+        "tappableWords": [
+          {
+            "word": "keeper",
+            "kidMeaning": "A keeper is a person who cares for a lantern.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "keeper",
+          "kidMeaning": "A keeper is a person who cares for a lantern.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "note",
+          "kidMeaning": "A note is a short written message.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "help",
+          "kidMeaning": "Help means to make something easier.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "keepers",
+          "read",
+          "a",
+          "keeper",
+          "can",
+          "note",
+          "lit",
+          "lamp",
+          "help",
+          "the",
+          "shore",
+          "is"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RI.1",
+        "1.RI.2"
+      ],
+      "skillIds": [
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-ri-1",
+        "skill-1-ri-2"
+      ]
+    },
+    {
+      "id": "story-1-p11-voices",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 11,
+      "cluster": 3,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "Voices return to the shore as the child reads the first shore pages.",
+      "title": "Voices on the Shore",
+      "textType": "literary",
+      "genre": "fantasy",
+      "passage": {
+        "heading": null,
+        "text": "Pip can hear a voice. The voice is on the shore.",
+        "sentences": [
+          "Pip can hear a voice.",
+          "The voice is on the shore."
+        ],
+        "tappableWords": [
+          {
+            "word": "voice",
+            "kidMeaning": "A voice is the sound a person makes when speaking.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "voice",
+          "kidMeaning": "A voice is the sound a person makes when speaking.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "hear",
+          "kidMeaning": "Hear means to take in a sound.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": false
+        },
+        {
+          "word": "shore",
+          "kidMeaning": "A shore is the land beside the water.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "pip",
+          "can",
+          "hear",
+          "a",
+          "voice",
+          "the",
+          "is",
+          "on",
+          "shore",
+          "keeper",
+          "read",
+          "note",
+          "lamp",
+          "lit"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.2",
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RL.1"
+      ],
+      "skillIds": [
+        "skill-1-ffr-2",
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-rl-1"
+      ]
+    },
+    {
+      "id": "story-1-p12-shore-lit",
+      "kind": "story",
+      "grade": "1",
+      "island": "sound-shore",
+      "chapter": 2,
+      "pageNumber": 12,
+      "cluster": 3,
+      "storyBeat": "sound-shore-voices-return",
+      "pageBeat": "The last shore page tells that reading the notes lit the shore lamp.",
+      "title": "The Shore Is Lit",
+      "textType": "informational",
+      "genre": "informational",
+      "passage": {
+        "heading": "The Shore Is Lit",
+        "text": "The Shore Is Lit The shore lamp is lit. Pip can read on the shore.",
+        "sentences": [
+          "The Shore Is Lit",
+          "The shore lamp is lit.",
+          "Pip can read on the shore."
+        ],
+        "tappableWords": [
+          {
+            "word": "lit",
+            "kidMeaning": "Lit means giving light.",
+            "solCodes": [
+              "1.RV.1"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lit",
+          "kidMeaning": "Lit means giving light.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "shore",
+          "kidMeaning": "A shore is the land beside the water.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        },
+        {
+          "word": "read",
+          "kidMeaning": "Read means to look at words and know them.",
+          "solCodes": [
+            "1.RV.1"
+          ],
+          "returnsLater": true
+        }
+      ],
+      "decodable": {
+        "required": true,
+        "taughtPatterns": [
+          "short-vowels",
+          "closed-syllables",
+          "blends",
+          "digraphs",
+          "long-vowels",
+          "open-syllables",
+          "cvce",
+          "vowel-teams",
+          "r-controlled",
+          "two-syllable-basic"
+        ],
+        "irregularWords": [
+          "the",
+          "a",
+          "I",
+          "to",
+          "of",
+          "said",
+          "was",
+          "are",
+          "you",
+          "they"
+        ],
+        "highFrequencyWords": [
+          "see",
+          "is",
+          "on",
+          "in",
+          "and",
+          "can",
+          "has",
+          "his",
+          "her",
+          "for",
+          "pip"
+        ],
+        "allowedWords": [
+          "the",
+          "shore",
+          "is",
+          "lit",
+          "lamp",
+          "pip",
+          "can",
+          "read",
+          "on",
+          "keeper",
+          "note"
+        ]
+      },
+      "audioCues": {
+        "readAloud": "supported",
+        "speakerOnEveryPage": true,
+        "highlightWords": true,
+        "captions": true
+      },
+      "challengeTypes": [
+        "sound-trail",
+        "page-read",
+        "word-chest",
+        "meaning-check",
+        "glow-read"
+      ],
+      "solCodes": [
+        "1.FFR.3",
+        "1.DSR",
+        "1.RV.1",
+        "1.RI.1",
+        "1.RI.2"
+      ],
+      "skillIds": [
+        "skill-1-ffr-3",
+        "skill-1-dsr",
+        "skill-1-rv-1",
+        "skill-1-ri-1",
+        "skill-1-ri-2"
+      ]
+    }
+  ]
+}

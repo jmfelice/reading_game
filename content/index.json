@@ -95,6 +95,10 @@
     "exampleChallenges": "examples/challenges.json",
     "blendBayStories": "blend-bay/stories.json",
     "blendBayChallenges": "blend-bay/challenges.json",
+    "letterLagoonStories": "letter-lagoon/stories.json",
+    "letterLagoonChallenges": "letter-lagoon/challenges.json",
+    "soundShoreStories": "sound-shore/stories.json",
+    "soundShoreChallenges": "sound-shore/challenges.json",
     "phonicsScope": "phonics-scope.json"
   }
 }

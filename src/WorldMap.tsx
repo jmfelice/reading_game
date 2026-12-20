@@ -1,7 +1,9 @@
 import type { ContentPack } from './content.ts'
 import { isIslandOpen } from './unlocks.ts'
 import { pipWorldLine } from './story.ts'
+import { useEffect } from 'react'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
+import { speakText } from './speech.ts'
 
 type WorldMapProps = {
   pack: ContentPack
@@ -21,6 +23,14 @@ export function WorldMap({
   onSwitchChild,
 }: WorldMapProps) {
   const avatar = avatarById(child.avatar)
+  const spokenPip = pipLine ?? pipWorldLine(pack, child)
+  const early = child.grade === 'K' || child.grade === '1'
+
+  useEffect(() => {
+    if (early) {
+      speakText(spokenPip)
+    }
+  }, [early, spokenPip])
 
   return (
     <section className="map-shell" aria-labelledby="world-heading" data-testid="world-map">
@@ -38,8 +48,13 @@ export function WorldMap({
       </header>
 
       <p className="pip-line" data-testid="pip-line" role="status">
-        Pip: {pipLine ?? pipWorldLine(pack, child)}
+        Pip: {spokenPip}
       </p>
+      {early ? (
+        <button className="secondary" type="button" onClick={() => speakText(spokenPip)}>
+          Hear Pip
+        </button>
+      ) : null}
 
       <div className="world-grid">
         <button

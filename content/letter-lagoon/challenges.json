@@ -1,0 +1,5582 @@
+{
+  "solYear": 2024,
+  "records": [
+    {
+      "id": "challenge-k-p1-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p1-pip-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-k-p1-sound-trail",
+      "orderOnPath": 1,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [],
+        "opensNodes": [
+          "challenge-k-p1-page-read"
+        ],
+        "notes": "First node on Letter Lagoon is open."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p1-trail-mat",
+            "task": "Tap the letter that starts mat.",
+            "target": "mat",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "m-0",
+                "label": "m",
+                "correct": true,
+                "pictureHint": "mat"
+              },
+              {
+                "id": "s-1",
+                "label": "s",
+                "correct": false,
+                "pictureHint": "sun"
+              },
+              {
+                "id": "t-2",
+                "label": "t",
+                "correct": false,
+                "pictureHint": "top"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p1-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p1-pip-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-k-p1-page-read",
+      "orderOnPath": 2,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RL.1",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-rl-1",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p1-word-chest",
+          "challenge-k-p1-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p1-page-check",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did Pip do?",
+          "spokenPrompt": "What did Pip do?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "Pip sat on a mat.",
+              "correct": true,
+              "pictureHint": "fox-on-mat"
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip ran up a hill.",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p1-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p1-pip-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-k-p1-word-chest",
+      "orderOnPath": 3,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p1-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p1-chest-mat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A mat is a small ____.",
+          "spokenPrompt": "A mat is a small ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "rug",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p1-chest-sat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Sat means Pip is ____.",
+          "spokenPrompt": "Sat means Pip is ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sitting",
+              "correct": true,
+              "pictureHint": "fox-on-mat"
+            },
+            {
+              "id": "wrong",
+              "label": "running",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        },
+        {
+          "id": "k-p1-chest-see",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "See means to look with your ____.",
+          "spokenPrompt": "See means to look with your ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "eyes",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "mat",
+          "sat",
+          "see"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p1-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p1-pip-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-k-p1-meaning-check",
+      "orderOnPath": 4,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p1-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p1-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p1-meaning-1",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who sat on the mat?",
+          "spokenPrompt": "Who sat on the mat?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p1-meaning-2",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where did Pip sit?",
+          "spokenPrompt": "Where did Pip sit?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on a mat",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-k-p1-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p1-pip-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-k-p1-glow-read",
+      "orderOnPath": 5,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p1-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p2-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p2-a-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-k-p2-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p1-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p2-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p2-trail-rug",
+            "task": "Tap the letter that starts rug.",
+            "target": "rug",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "r-0",
+                "label": "r",
+                "correct": true,
+                "pictureHint": "rug"
+              },
+              {
+                "id": "m-1",
+                "label": "m",
+                "correct": false,
+                "pictureHint": "mat"
+              },
+              {
+                "id": "s-2",
+                "label": "s",
+                "correct": false,
+                "pictureHint": "sun"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p2-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p2-a-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-k-p2-page-read",
+      "orderOnPath": 7,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RI.1",
+        "K.RI.2",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p2-word-chest",
+          "challenge-k-p2-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p2-page-check",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is a mat?",
+          "spokenPrompt": "What is a mat?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a rug",
+              "correct": true,
+              "pictureHint": "rug"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p2-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p2-a-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-k-p2-word-chest",
+      "orderOnPath": 8,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p2-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p2-chest-rug",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A rug is a small cloth on the ____.",
+          "spokenPrompt": "A rug is a small cloth on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "floor",
+              "correct": true,
+              "pictureHint": "rug"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p2-chest-mat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip can sit on a ____.",
+          "spokenPrompt": "Pip can sit on a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "mat",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        },
+        {
+          "id": "k-p2-chest-sit",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Sit means to ____ on a mat.",
+          "spokenPrompt": "Sit means to ____ on a mat.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "rest",
+              "correct": true,
+              "pictureHint": "fox-on-mat"
+            },
+            {
+              "id": "wrong",
+              "label": "run",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "rug",
+          "mat",
+          "sit"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p2-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p2-a-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-k-p2-meaning-check",
+      "orderOnPath": 9,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RI.1",
+        "K.RI.2",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p2-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p2-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p2-meaning-1",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Mat",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "The Sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p2-meaning-2",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Who can sit on a mat?",
+          "spokenPrompt": "Who can sit on a mat?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "a bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-k-p2-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p2-a-mat",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-k-p2-glow-read",
+      "orderOnPath": 10,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p2-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p3-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p3-hot-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-k-p3-sound-trail",
+      "orderOnPath": 11,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p2-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p3-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p3-trail-sun",
+            "task": "Tap the letter that starts sun.",
+            "target": "sun",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "s-0",
+                "label": "s",
+                "correct": true,
+                "pictureHint": "sun"
+              },
+              {
+                "id": "h-1",
+                "label": "h",
+                "correct": false,
+                "pictureHint": "hat"
+              },
+              {
+                "id": "m-2",
+                "label": "m",
+                "correct": false,
+                "pictureHint": "mat"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p3-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p3-hot-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-k-p3-page-read",
+      "orderOnPath": 12,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RL.1",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-rl-1",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p3-word-chest",
+          "challenge-k-p3-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p3-page-check",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the sun?",
+          "spokenPrompt": "How is the sun?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "hot",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong-a",
+              "label": "a hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p3-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p3-hot-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-k-p3-word-chest",
+      "orderOnPath": 13,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p3-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p3-chest-hot",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Hot means the sun feels ____.",
+          "spokenPrompt": "Hot means the sun feels ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "warm",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "wet",
+              "correct": false,
+              "pictureHint": "fish"
+            }
+          ]
+        },
+        {
+          "id": "k-p3-chest-sun",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The sun is the bright ____ in the sky.",
+          "spokenPrompt": "The sun is the bright ____ in the sky.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "star",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "mat",
+              "correct": false,
+              "pictureHint": "mat"
+            }
+          ]
+        },
+        {
+          "id": "k-p3-chest-hat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A hat is a cover for the ____.",
+          "spokenPrompt": "A hat is a cover for the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "head",
+              "correct": true,
+              "pictureHint": "hat"
+            },
+            {
+              "id": "wrong",
+              "label": "mat",
+              "correct": false,
+              "pictureHint": "mat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "hot",
+          "sun",
+          "hat"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p3-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p3-hot-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-k-p3-meaning-check",
+      "orderOnPath": 14,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p3-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p3-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p3-meaning-1",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is hot?",
+          "spokenPrompt": "What is hot?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the sun",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "a mat",
+              "correct": false,
+              "pictureHint": "mat"
+            }
+          ]
+        },
+        {
+          "id": "k-p3-meaning-2",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where did Pip sit?",
+          "spokenPrompt": "Where did Pip sit?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "in a hat",
+              "correct": true,
+              "pictureHint": "hat"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-k-p3-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p3-hot-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-k-p3-glow-read",
+      "orderOnPath": 15,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p3-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p4-the-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-k-p4-sound-trail",
+      "orderOnPath": 16,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p3-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p4-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p4-trail-hat",
+            "task": "Tap the letter that starts hat.",
+            "target": "hat",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "h-0",
+                "label": "h",
+                "correct": true,
+                "pictureHint": "hat"
+              },
+              {
+                "id": "s-1",
+                "label": "s",
+                "correct": false,
+                "pictureHint": "sun"
+              },
+              {
+                "id": "p-2",
+                "label": "p",
+                "correct": false,
+                "pictureHint": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p4-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p4-the-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-k-p4-page-read",
+      "orderOnPath": 17,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RI.1",
+        "K.RI.2",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p4-word-chest",
+          "challenge-k-p4-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p4-page-check",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can sit in the hot sun?",
+          "spokenPrompt": "What can sit in the hot sun?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a hat",
+              "correct": true,
+              "pictureHint": "hat"
+            },
+            {
+              "id": "wrong-a",
+              "label": "a bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p4-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p4-the-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-k-p4-word-chest",
+      "orderOnPath": 18,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p4-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p4-chest-sun",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The sun can feel ____.",
+          "spokenPrompt": "The sun can feel ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "hot",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "a log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        },
+        {
+          "id": "k-p4-chest-hat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A hat can ____ on a head.",
+          "spokenPrompt": "A hat can ____ on a head.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sit",
+              "correct": true,
+              "pictureHint": "hat"
+            },
+            {
+              "id": "wrong",
+              "label": "run",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        },
+        {
+          "id": "k-p4-chest-hot",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Hot means the sun feels ____.",
+          "spokenPrompt": "Hot means the sun feels ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "warm",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "a log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "sun",
+          "hat",
+          "hot"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p4-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p4-the-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-k-p4-meaning-check",
+      "orderOnPath": 19,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RI.1",
+        "K.RI.2",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p4-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p4-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p4-meaning-1",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Sun",
+              "correct": true,
+              "pictureHint": "sun"
+            },
+            {
+              "id": "wrong",
+              "label": "A Mat",
+              "correct": false,
+              "pictureHint": "mat"
+            }
+          ]
+        },
+        {
+          "id": "k-p4-meaning-2",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can a hat do?",
+          "spokenPrompt": "What can a hat do?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sit",
+              "correct": true,
+              "pictureHint": "hat"
+            },
+            {
+              "id": "wrong",
+              "label": "sit on a log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-k-p4-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p4-the-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-k-p4-glow-read",
+      "orderOnPath": 20,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p4-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-cluster-1-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p4-the-sun",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": null,
+      "cluster": 1,
+      "mapNodeId": "node-k-cluster-1-review-gate",
+      "orderOnPath": 21,
+      "prompt": "Listen to the new short page and tap the answers.",
+      "spokenPrompt": "Listen to the new short page and tap the answers.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.RI.1",
+        "K.RV.1",
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-ri-1",
+        "skill-k-rv-1",
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p1-meaning-check",
+          "challenge-k-p2-meaning-check",
+          "challenge-k-p3-meaning-check",
+          "challenge-k-p4-meaning-check"
+        ],
+        "retryChallengeId": "challenge-k-p3-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "k-gate-1-1",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Tap the mat.",
+          "spokenPrompt": "Tap the mat.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "mat",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-gate-1-2",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who sat on the mat?",
+          "spokenPrompt": "Who sat on the mat?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-gate-1-3",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can sit in the hot sun?",
+          "spokenPrompt": "What can sit in the hot sun?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a hat",
+              "correct": true,
+              "pictureHint": "hat"
+            },
+            {
+              "id": "wrong",
+              "label": "a bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-k-p1-pip-mat",
+          "story-k-p2-a-mat",
+          "story-k-p3-hot-sun",
+          "story-k-p4-the-sun"
+        ],
+        "newPageText": "Pip sat on a mat. The sun is hot. A hat can sit.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-k-p5-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p5-pin-map",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-k-p5-sound-trail",
+      "orderOnPath": 22,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p4-meaning-check",
+          "challenge-k-cluster-1-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-k-p5-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p5-trail-pin",
+            "task": "Blend the sounds and tap pin.",
+            "target": "pin",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "pin-0",
+                "label": "pin",
+                "correct": true,
+                "pictureHint": "pin"
+              },
+              {
+                "id": "pan-1",
+                "label": "pan",
+                "correct": false,
+                "pictureHint": "pan"
+              },
+              {
+                "id": "sun-2",
+                "label": "sun",
+                "correct": false,
+                "pictureHint": "sun"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p5-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p5-pin-map",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-k-p5-page-read",
+      "orderOnPath": 23,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RL.1",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-rl-1",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p5-word-chest",
+          "challenge-k-p5-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p5-page-check",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the pin?",
+          "spokenPrompt": "Where is the pin?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "on a map",
+              "correct": true,
+              "pictureHint": "map"
+            },
+            {
+              "id": "wrong-a",
+              "label": "on a log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p5-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p5-pin-map",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-k-p5-word-chest",
+      "orderOnPath": 24,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p5-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p5-chest-pin",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A pin is a small pointed ____.",
+          "spokenPrompt": "A pin is a small pointed ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "marker",
+              "correct": true,
+              "pictureHint": "pin"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p5-chest-map",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A map is a drawing that shows a ____.",
+          "spokenPrompt": "A map is a drawing that shows a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "place",
+              "correct": true,
+              "pictureHint": "map"
+            },
+            {
+              "id": "wrong",
+              "label": "hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        },
+        {
+          "id": "k-p5-chest-tap",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Tap means to touch ____.",
+          "spokenPrompt": "Tap means to touch ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lightly",
+              "correct": true,
+              "pictureHint": "pin"
+            },
+            {
+              "id": "wrong",
+              "label": "run",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "pin",
+          "map",
+          "tap"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p5-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p5-pin-map",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-k-p5-meaning-check",
+      "orderOnPath": 25,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p5-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p5-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p5-meaning-1",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can Pip tap?",
+          "spokenPrompt": "What can Pip tap?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a pin",
+              "correct": true,
+              "pictureHint": "pin"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p5-meaning-2",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the pin?",
+          "spokenPrompt": "Where is the pin?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on a map",
+              "correct": true,
+              "pictureHint": "map"
+            },
+            {
+              "id": "wrong",
+              "label": "on a bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-k-p5-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p5-pin-map",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-k-p5-glow-read",
+      "orderOnPath": 26,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p5-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p6-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p6-a-pin",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-k-p6-sound-trail",
+      "orderOnPath": 27,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p5-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p6-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p6-trail-map",
+            "task": "Blend the sounds and tap map.",
+            "target": "map",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "map-0",
+                "label": "map",
+                "correct": true,
+                "pictureHint": "map"
+              },
+              {
+                "id": "mop-1",
+                "label": "mop",
+                "correct": false,
+                "pictureHint": "mop"
+              },
+              {
+                "id": "mat-2",
+                "label": "mat",
+                "correct": false,
+                "pictureHint": "mat"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p6-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p6-a-pin",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-k-p6-page-read",
+      "orderOnPath": 28,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RI.1",
+        "K.RI.2",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p6-word-chest",
+          "challenge-k-p6-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p6-page-check",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What can a pin tap?",
+          "spokenPrompt": "What can a pin tap?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a map",
+              "correct": true,
+              "pictureHint": "map"
+            },
+            {
+              "id": "wrong-a",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p6-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p6-a-pin",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-k-p6-word-chest",
+      "orderOnPath": 29,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p6-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p6-chest-pin",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A pin can tap a ____.",
+          "spokenPrompt": "A pin can tap a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "map",
+              "correct": true,
+              "pictureHint": "map"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p6-chest-map",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A map shows a ____.",
+          "spokenPrompt": "A map shows a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "place",
+              "correct": true,
+              "pictureHint": "map"
+            },
+            {
+              "id": "wrong",
+              "label": "hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        },
+        {
+          "id": "k-p6-chest-mat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The pin is on the ____.",
+          "spokenPrompt": "The pin is on the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "mat",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "pin",
+          "map",
+          "mat"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p6-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p6-a-pin",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-k-p6-meaning-check",
+      "orderOnPath": 30,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RI.1",
+        "K.RI.2",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p6-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p6-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p6-meaning-1",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Pin",
+              "correct": true,
+              "pictureHint": "pin"
+            },
+            {
+              "id": "wrong",
+              "label": "The Sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p6-meaning-2",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the pin?",
+          "spokenPrompt": "Where is the pin?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on the mat",
+              "correct": true,
+              "pictureHint": "mat"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-k-p6-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p6-a-pin",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-k-p6-glow-read",
+      "orderOnPath": 31,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p6-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p7-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p7-bug-log",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-k-p7-sound-trail",
+      "orderOnPath": 32,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p6-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p7-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p7-trail-bug",
+            "task": "Blend the sounds and tap bug.",
+            "target": "bug",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "bug-0",
+                "label": "bug",
+                "correct": true,
+                "pictureHint": "bug"
+              },
+              {
+                "id": "bag-1",
+                "label": "bag",
+                "correct": false,
+                "pictureHint": "bag"
+              },
+              {
+                "id": "sun-2",
+                "label": "sun",
+                "correct": false,
+                "pictureHint": "sun"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p7-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p7-bug-log",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-k-p7-page-read",
+      "orderOnPath": 33,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RL.1",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-rl-1",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p7-word-chest",
+          "challenge-k-p7-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p7-page-check",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the bug?",
+          "spokenPrompt": "Where is the bug?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "on a log",
+              "correct": true,
+              "pictureHint": "log"
+            },
+            {
+              "id": "wrong-a",
+              "label": "on a hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p7-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p7-bug-log",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-k-p7-word-chest",
+      "orderOnPath": 34,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p7-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p7-chest-bug",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A bug is a small ____.",
+          "spokenPrompt": "A bug is a small ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "insect",
+              "correct": true,
+              "pictureHint": "bug"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p7-chest-log",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A log is a piece of ____.",
+          "spokenPrompt": "A log is a piece of ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "wood",
+              "correct": true,
+              "pictureHint": "log"
+            },
+            {
+              "id": "wrong",
+              "label": "mat",
+              "correct": false,
+              "pictureHint": "mat"
+            }
+          ]
+        },
+        {
+          "id": "k-p7-chest-see",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip can ____ the bug.",
+          "spokenPrompt": "Pip can ____ the bug.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "see",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "sit",
+              "correct": false,
+              "pictureHint": "fox-on-mat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "bug",
+          "log",
+          "see"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p7-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p7-bug-log",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-k-p7-meaning-check",
+      "orderOnPath": 35,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p7-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p7-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p7-meaning-1",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is on a log?",
+          "spokenPrompt": "What is on a log?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a bug",
+              "correct": true,
+              "pictureHint": "bug"
+            },
+            {
+              "id": "wrong",
+              "label": "a hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        },
+        {
+          "id": "k-p7-meaning-2",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who can see the bug?",
+          "spokenPrompt": "Who can see the bug?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "who-where-what"
+      }
+    },
+    {
+      "id": "challenge-k-p7-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p7-bug-log",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-k-p7-glow-read",
+      "orderOnPath": 36,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p7-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p8-a-bug",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-k-p8-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p7-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p8-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p8-trail-fish",
+            "task": "Tap the letters that start fish.",
+            "target": "fish",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "f-0",
+                "label": "f",
+                "correct": true,
+                "pictureHint": "fish"
+              },
+              {
+                "id": "b-1",
+                "label": "b",
+                "correct": false,
+                "pictureHint": "bug"
+              },
+              {
+                "id": "l-2",
+                "label": "l",
+                "correct": false,
+                "pictureHint": "log"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p8-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p8-a-bug",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-k-p8-page-read",
+      "orderOnPath": 38,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RI.1",
+        "K.RI.2",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p8-word-chest",
+          "challenge-k-p8-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p8-page-check",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is the bug not?",
+          "spokenPrompt": "What is the bug not?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "a fish",
+              "correct": true,
+              "pictureHint": "fish"
+            },
+            {
+              "id": "wrong-a",
+              "label": "a log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p8-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p8-a-bug",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-k-p8-word-chest",
+      "orderOnPath": 39,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p8-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p8-chest-bug",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A bug can sit on a ____.",
+          "spokenPrompt": "A bug can sit on a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "log",
+              "correct": true,
+              "pictureHint": "log"
+            },
+            {
+              "id": "wrong",
+              "label": "hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        },
+        {
+          "id": "k-p8-chest-fish",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A fish lives in ____.",
+          "spokenPrompt": "A fish lives in ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "water",
+              "correct": true,
+              "pictureHint": "fish"
+            },
+            {
+              "id": "wrong",
+              "label": "log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        },
+        {
+          "id": "k-p8-chest-log",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A log is a piece of ____.",
+          "spokenPrompt": "A log is a piece of ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "wood",
+              "correct": true,
+              "pictureHint": "log"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "bug",
+          "fish",
+          "log"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p8-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p8-a-bug",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-k-p8-meaning-check",
+      "orderOnPath": 40,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RI.1",
+        "K.RI.2",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p8-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p8-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p8-meaning-1",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Bug",
+              "correct": true,
+              "pictureHint": "bug"
+            },
+            {
+              "id": "wrong",
+              "label": "A Pin",
+              "correct": false,
+              "pictureHint": "pin"
+            }
+          ]
+        },
+        {
+          "id": "k-p8-meaning-2",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "Where can a bug sit?",
+          "spokenPrompt": "Where can a bug sit?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on a log",
+              "correct": true,
+              "pictureHint": "log"
+            },
+            {
+              "id": "wrong",
+              "label": "in a hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-k-p8-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p8-a-bug",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-k-p8-glow-read",
+      "orderOnPath": 41,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p8-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-cluster-2-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p8-a-bug",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": null,
+      "cluster": 2,
+      "mapNodeId": "node-k-cluster-2-review-gate",
+      "orderOnPath": 42,
+      "prompt": "Listen to the new short page and tap the answers.",
+      "spokenPrompt": "Listen to the new short page and tap the answers.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.RI.1",
+        "K.RV.1",
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-ri-1",
+        "skill-k-rv-1",
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p5-meaning-check",
+          "challenge-k-p6-meaning-check",
+          "challenge-k-p7-meaning-check",
+          "challenge-k-p8-meaning-check"
+        ],
+        "retryChallengeId": "challenge-k-p7-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "k-gate-2-1",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Tap the pin.",
+          "spokenPrompt": "Tap the pin.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "pin",
+              "correct": true,
+              "pictureHint": "pin"
+            },
+            {
+              "id": "wrong",
+              "label": "log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        },
+        {
+          "id": "k-gate-2-2",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the bug?",
+          "spokenPrompt": "Where is the bug?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "on a log",
+              "correct": true,
+              "pictureHint": "log"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hat",
+              "correct": false,
+              "pictureHint": "hat"
+            }
+          ]
+        },
+        {
+          "id": "k-gate-2-3",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is on a map?",
+          "spokenPrompt": "What is on a map?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "a pin",
+              "correct": true,
+              "pictureHint": "pin"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-k-p5-pin-map",
+          "story-k-p6-a-pin",
+          "story-k-p7-bug-log",
+          "story-k-p8-a-bug"
+        ],
+        "newPageText": "A pin is on a map. A bug is on a log. Pip can see.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    },
+    {
+      "id": "challenge-k-p9-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p9-dim-hut",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-k-p9-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p8-meaning-check",
+          "challenge-k-cluster-2-review-gate"
+        ],
+        "opensNodes": [
+          "challenge-k-p9-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p9-trail-dim",
+            "task": "Blend the sounds and tap dim.",
+            "target": "dim",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dim-0",
+                "label": "dim",
+                "correct": true,
+                "pictureHint": "dim"
+              },
+              {
+                "id": "dam-1",
+                "label": "dam",
+                "correct": false,
+                "pictureHint": "dam"
+              },
+              {
+                "id": "sun-2",
+                "label": "sun",
+                "correct": false,
+                "pictureHint": "sun"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p9-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p9-dim-hut",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-k-p9-page-read",
+      "orderOnPath": 44,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RL.1",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-rl-1",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p9-word-chest",
+          "challenge-k-p9-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p9-page-check",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the hut?",
+          "spokenPrompt": "How is the hut?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "dim",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong-a",
+              "label": "hot",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p9-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p9-dim-hut",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-k-p9-word-chest",
+      "orderOnPath": 45,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p9-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p9-chest-hut",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A hut is a small ____.",
+          "spokenPrompt": "A hut is a small ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "house",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p9-chest-dim",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Dim means not ____.",
+          "spokenPrompt": "Dim means not ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "bright",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "hot",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p9-chest-sat",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip ____ in the hut.",
+          "spokenPrompt": "Pip ____ in the hut.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "sat",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "ran",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "hut",
+          "dim",
+          "sat"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p9-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p9-dim-hut",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-k-p9-meaning-check",
+      "orderOnPath": 46,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p9-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p9-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p9-meaning-1",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "What is dim?",
+          "spokenPrompt": "What is dim?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the hut",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p9-meaning-2",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where did Pip sit?",
+          "spokenPrompt": "Where did Pip sit?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "in the hut",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "beginning-middle-end"
+      }
+    },
+    {
+      "id": "challenge-k-p9-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p9-dim-hut",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-k-p9-glow-read",
+      "orderOnPath": 47,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p9-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p10-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p10-a-lid",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-k-p10-sound-trail",
+      "orderOnPath": 48,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p9-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p10-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p10-trail-lid",
+            "task": "Blend the sounds and tap lid.",
+            "target": "lid",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lid-0",
+                "label": "lid",
+                "correct": true,
+                "pictureHint": "lid"
+              },
+              {
+                "id": "lad-1",
+                "label": "lad",
+                "correct": false,
+                "pictureHint": "lad"
+              },
+              {
+                "id": "log-2",
+                "label": "log",
+                "correct": false,
+                "pictureHint": "log"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p10-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p10-a-lid",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-k-p10-page-read",
+      "orderOnPath": 49,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RI.1",
+        "K.RI.2",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p10-word-chest",
+          "challenge-k-p10-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p10-page-check",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "Where is the lid?",
+          "spokenPrompt": "Where is the lid?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "on a pot",
+              "correct": true,
+              "pictureHint": "pot"
+            },
+            {
+              "id": "wrong-a",
+              "label": "on a bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p10-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p10-a-lid",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-k-p10-word-chest",
+      "orderOnPath": 50,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p10-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p10-chest-lid",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A lid is a cover for a ____.",
+          "spokenPrompt": "A lid is a cover for a ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "pot",
+              "correct": true,
+              "pictureHint": "pot"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p10-chest-pot",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "A pot is a deep ____.",
+          "spokenPrompt": "A pot is a deep ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "dish",
+              "correct": true,
+              "pictureHint": "pot"
+            },
+            {
+              "id": "wrong",
+              "label": "log",
+              "correct": false,
+              "pictureHint": "log"
+            }
+          ]
+        },
+        {
+          "id": "k-p10-chest-tap",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Pip can ____ the lid.",
+          "spokenPrompt": "Pip can ____ the lid.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "tap",
+              "correct": true,
+              "pictureHint": "lid"
+            },
+            {
+              "id": "wrong",
+              "label": "sit",
+              "correct": false,
+              "pictureHint": "fox-on-mat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "lid",
+          "pot",
+          "tap"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p10-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p10-a-lid",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-k-p10-meaning-check",
+      "orderOnPath": 51,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RI.1",
+        "K.RI.2",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p10-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p10-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p10-meaning-1",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A Lid",
+              "correct": true,
+              "pictureHint": "lid"
+            },
+            {
+              "id": "wrong",
+              "label": "A Bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        },
+        {
+          "id": "k-p10-meaning-2",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can Pip tap?",
+          "spokenPrompt": "What can Pip tap?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "the lid",
+              "correct": true,
+              "pictureHint": "lid"
+            },
+            {
+              "id": "wrong",
+              "label": "the sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-k-p10-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p10-a-lid",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-k-p10-glow-read",
+      "orderOnPath": 52,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p10-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p11-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p11-we-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-k-p11-sound-trail",
+      "orderOnPath": 53,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p10-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p11-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p11-trail-lit",
+            "task": "Blend the sounds and tap lit.",
+            "target": "lit",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lit-0",
+                "label": "lit",
+                "correct": true,
+                "pictureHint": "lit"
+              },
+              {
+                "id": "lid-1",
+                "label": "lid",
+                "correct": false,
+                "pictureHint": "lid"
+              },
+              {
+                "id": "log-2",
+                "label": "log",
+                "correct": false,
+                "pictureHint": "log"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p11-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p11-we-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-k-p11-page-read",
+      "orderOnPath": 54,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RL.1",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-rl-1",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p11-word-chest",
+          "challenge-k-p11-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p11-page-check",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "What did Pip and I do?",
+          "spokenPrompt": "What did Pip and I do?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "lit the hut",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong-a",
+              "label": "sat on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p11-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p11-we-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-k-p11-word-chest",
+      "orderOnPath": 55,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p11-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p11-chest-lit",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Lit means giving ____.",
+          "spokenPrompt": "Lit means giving ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "light",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "sun",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p11-chest-dim",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The hut is not ____ now.",
+          "spokenPrompt": "The hut is not ____ now.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "dim",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "hot",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p11-chest-hut",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "We lit the ____.",
+          "spokenPrompt": "We lit the ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "hut",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "lit",
+          "dim",
+          "hut"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p11-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p11-we-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-k-p11-meaning-check",
+      "orderOnPath": 56,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p11-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p11-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p11-meaning-1",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who lit the hut?",
+          "spokenPrompt": "Who lit the hut?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip and I",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "a bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        },
+        {
+          "id": "k-p11-meaning-2",
+          "solCodes": [
+            "K.RL.1",
+            "K.DSR.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1",
+            "skill-k-dsr-1"
+          ],
+          "kind": "literal",
+          "prompt": "Is the hut dim now?",
+          "spokenPrompt": "Is the hut dim now?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "no",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "yes",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "beginning-middle-end"
+      }
+    },
+    {
+      "id": "challenge-k-p11-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p11-we-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-k-p11-glow-read",
+      "orderOnPath": 57,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p11-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p12-hut-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-k-p12-sound-trail",
+      "orderOnPath": 58,
+      "prompt": "Hear the sound and tap the letter or word.",
+      "spokenPrompt": "Hear the sound and tap the letter or word.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations"
+      ],
+      "solCodes": [
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p11-meaning-check"
+        ],
+        "opensNodes": [
+          "challenge-k-p12-page-read"
+        ],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "letter-sound",
+        "items": [
+          {
+            "id": "k-p12-trail-hut",
+            "task": "Blend the sounds and tap hut.",
+            "target": "hut",
+            "solCodes": [
+              "K.FFR.2",
+              "K.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "hut-0",
+                "label": "hut",
+                "correct": true,
+                "pictureHint": "hut"
+              },
+              {
+                "id": "hat-1",
+                "label": "hat",
+                "correct": false,
+                "pictureHint": "hat"
+              },
+              {
+                "id": "hot-2",
+                "label": "hot",
+                "correct": false,
+                "pictureHint": "sun"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-k-p12-page-read",
+      "kind": "challenge",
+      "challengeType": "page-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p12-hut-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-k-p12-page-read",
+      "orderOnPath": 59,
+      "prompt": "Listen and follow the page.",
+      "spokenPrompt": "Listen and follow the page.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary",
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1",
+        "K.RI.1",
+        "K.RI.2",
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1",
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-k-p12-word-chest",
+          "challenge-k-p12-meaning-check"
+        ]
+      },
+      "questions": [
+        {
+          "id": "k-p12-page-check",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the hut?",
+          "spokenPrompt": "How is the hut?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "correct",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong-a",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "mode": "listen-and-follow",
+        "highlightWords": true,
+        "tappableVocabulary": true,
+        "closingCheck": true
+      }
+    },
+    {
+      "id": "challenge-k-p12-word-chest",
+      "kind": "challenge",
+      "challengeType": "word-chest",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p12-hut-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-k-p12-word-chest",
+      "orderOnPath": 60,
+      "prompt": "Find the word that fits.",
+      "spokenPrompt": "Find the word that fits.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RV.1"
+      ],
+      "skillIds": [
+        "skill-k-rv-1"
+      ],
+      "records": [
+        "words-met",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p12-page-read"
+        ],
+        "notes": "Word Chest can be done before or after Meaning Check."
+      },
+      "questions": [
+        {
+          "id": "k-p12-chest-lit",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The hut is ____.",
+          "spokenPrompt": "The hut is ____.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-p12-chest-hut",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "The ____ is lit.",
+          "spokenPrompt": "The ____ is lit.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "hut",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        },
+        {
+          "id": "k-p12-chest-see",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "We can ____ now.",
+          "spokenPrompt": "We can ____ now.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "see",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "sit",
+              "correct": false,
+              "pictureHint": "fox-on-mat"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "words": [
+          "lit",
+          "hut",
+          "see"
+        ],
+        "task": "picture-match"
+      }
+    },
+    {
+      "id": "challenge-k-p12-meaning-check",
+      "kind": "challenge",
+      "challengeType": "meaning-check",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p12-hut-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-k-p12-meaning-check",
+      "orderOnPath": 61,
+      "prompt": "Show what the page said.",
+      "spokenPrompt": "Show what the page said.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension"
+      ],
+      "solCodes": [
+        "K.RI.1",
+        "K.RI.2",
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-ri-1",
+        "skill-k-ri-2",
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "literal-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p12-page-read"
+        ],
+        "opensNodes": [
+          "challenge-k-p12-glow-read"
+        ],
+        "notes": "Glow Read opens after Meaning Check so the reread follows understanding."
+      },
+      "questions": [
+        {
+          "id": "k-p12-meaning-1",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What is the heading of this page?",
+          "spokenPrompt": "What is the heading of this page?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Hut Is Lit",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "A Lid",
+              "correct": false,
+              "pictureHint": "lid"
+            }
+          ]
+        },
+        {
+          "id": "k-p12-meaning-2",
+          "solCodes": [
+            "K.RI.1",
+            "K.RI.2"
+          ],
+          "skillIds": [
+            "skill-k-ri-1",
+            "skill-k-ri-2"
+          ],
+          "kind": "literal",
+          "prompt": "What can we do now?",
+          "spokenPrompt": "What can we do now?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "see",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "sit on a hill",
+              "correct": false,
+              "pictureHint": "fox-on-hill"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "focus": "heading"
+      }
+    },
+    {
+      "id": "challenge-k-p12-glow-read",
+      "kind": "challenge",
+      "challengeType": "glow-read",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p12-hut-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-k-p12-glow-read",
+      "orderOnPath": 62,
+      "prompt": "Listen and follow the page again.",
+      "spokenPrompt": "Listen and follow the page again.",
+      "required": true,
+      "passCondition": "fluency-practice",
+      "learningGoals": [
+        "fluency"
+      ],
+      "solCodes": [
+        "K.DSR.1"
+      ],
+      "skillIds": [
+        "skill-k-dsr-1"
+      ],
+      "records": [
+        "words-correct-per-minute",
+        "reread-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p12-meaning-check"
+        ],
+        "notes": "Speed alone does not unlock the next node. An uneven reread does not erase a passed Meaning Check."
+      },
+      "payload": {
+        "passageSource": "same-page",
+        "recordWordsCorrectPerMinute": true,
+        "speedUnlocksNextNode": false,
+        "encouragement": "That page glowed brighter."
+      }
+    },
+    {
+      "id": "challenge-k-cluster-3-review-gate",
+      "kind": "challenge",
+      "challengeType": "review-gate",
+      "grade": "K",
+      "island": "letter-lagoon",
+      "storyId": "story-k-p12-hut-lit",
+      "storyBeat": "letter-lagoon-first-marks",
+      "pageNumber": null,
+      "cluster": 3,
+      "mapNodeId": "node-k-cluster-3-review-gate",
+      "orderOnPath": 63,
+      "prompt": "Listen to the new short page and tap the answers.",
+      "spokenPrompt": "Listen to the new short page and tap the answers.",
+      "required": true,
+      "passCondition": "comprehension",
+      "learningGoals": [
+        "comprehension",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "K.RL.1",
+        "K.RI.1",
+        "K.RV.1",
+        "K.FFR.2",
+        "K.FFR.3"
+      ],
+      "skillIds": [
+        "skill-k-rl-1",
+        "skill-k-ri-1",
+        "skill-k-rv-1",
+        "skill-k-ffr-2",
+        "skill-k-ffr-3"
+      ],
+      "records": [
+        "literal-accuracy",
+        "words-recognized-later"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-k-p9-meaning-check",
+          "challenge-k-p10-meaning-check",
+          "challenge-k-p11-meaning-check",
+          "challenge-k-p12-meaning-check"
+        ],
+        "retryChallengeId": "challenge-k-p11-meaning-check",
+        "notes": "The gate opens after its cluster of pages. Missing it keeps the gate closed and offers the missed skill again."
+      },
+      "questions": [
+        {
+          "id": "k-gate-3-1",
+          "solCodes": [
+            "K.RV.1"
+          ],
+          "skillIds": [
+            "skill-k-rv-1"
+          ],
+          "kind": "vocabulary",
+          "prompt": "Tap the hut.",
+          "spokenPrompt": "Tap the hut.",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "hut",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "bug",
+              "correct": false,
+              "pictureHint": "bug"
+            }
+          ]
+        },
+        {
+          "id": "k-gate-3-2",
+          "solCodes": [
+            "K.RI.1"
+          ],
+          "skillIds": [
+            "skill-k-ri-1"
+          ],
+          "kind": "literal",
+          "prompt": "How is the hut?",
+          "spokenPrompt": "How is the hut?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "lit",
+              "correct": true,
+              "pictureHint": "hut"
+            },
+            {
+              "id": "wrong",
+              "label": "dim",
+              "correct": false,
+              "pictureHint": "sun"
+            }
+          ]
+        },
+        {
+          "id": "k-gate-3-3",
+          "solCodes": [
+            "K.RL.1"
+          ],
+          "skillIds": [
+            "skill-k-rl-1"
+          ],
+          "kind": "literal",
+          "prompt": "Who sat in the hut?",
+          "spokenPrompt": "Who sat in the hut?",
+          "responseType": "picture-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip",
+              "correct": true,
+              "pictureHint": "fox"
+            },
+            {
+              "id": "wrong",
+              "label": "a fish",
+              "correct": false,
+              "pictureHint": "fish"
+            }
+          ]
+        }
+      ],
+      "payload": {
+        "clusterPageIds": [
+          "story-k-p9-dim-hut",
+          "story-k-p10-a-lid",
+          "story-k-p11-we-lit",
+          "story-k-p12-hut-lit"
+        ],
+        "newPageText": "The hut is lit. We can see. Pip sat in the hut.",
+        "mixedChecks": [
+          "word",
+          "meaning",
+          "comprehension"
+        ],
+        "revealsCreature": true
+      }
+    }
+  ]
+}

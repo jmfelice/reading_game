@@ -13,7 +13,7 @@
         "digraphs-ch-sh-th-wh"
       ],
       "irregularWords": ["the", "a", "I", "to", "of"],
-      "highFrequencyWords": ["see", "is", "on", "in", "and", "can", "me", "we"]
+      "highFrequencyWords": ["see", "is", "on", "in", "and", "can", "me", "we", "pip"]
     },
     "1": {
       "taughtPatterns": [
@@ -29,7 +29,7 @@
         "two-syllable-basic"
       ],
       "irregularWords": ["the", "a", "I", "to", "of", "said", "was", "are", "you", "they"],
-      "highFrequencyWords": ["see", "is", "on", "in", "and", "can", "has", "his", "her", "for"]
+      "highFrequencyWords": ["see", "is", "on", "in", "and", "can", "has", "his", "her", "for", "pip"]
     },
     "2": {
       "taughtPatterns": [

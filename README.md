@@ -1,6 +1,6 @@
 # Lantern Isles
 
-A browser reading game for Virginia children in kindergarten through grade 5. This repository currently contains local profiles, the Keeper's Book opening, the world map, the map-to-challenge-to-map session loop, the six challenge types plus Library Page, and one complete grade 2 Blend Bay chapter.
+A browser reading game for Virginia children in kindergarten through grade 5. This repository currently contains local profiles, the Keeper's Book opening, the world map, the map-to-challenge-to-map session loop, the six challenge types plus Library Page, a complete kindergarten Letter Lagoon chapter, a complete grade 1 Sound Shore chapter, and a complete grade 2 Blend Bay chapter.
 
 ## Run locally
 
@@ -32,7 +32,7 @@ Each node asks one reading job:
 - **Review Gate** reads a new short page and answers mixed questions. A miss keeps the gate closed.
 - **Library Page** is optional free reading after one required page is restored that day.
 
-A grade 2 child can play the full Blend Bay chapter: 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Kindergarten, grade 1, and grades 3-5 still use the earlier sample pages. The parent view and GitHub Pages come later.
+A kindergarten child can play Letter Lagoon with spoken prompts, listen-along pages, and picture answers. A grade 1 child can play Sound Shore with a speaker on every page, decodable sentences, and picture answers. A grade 2 child can play Blend Bay. Each of those chapters has 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Grades 3-5 still use the earlier sample pages. The parent view and GitHub Pages come later.
 
 ## Content
 
