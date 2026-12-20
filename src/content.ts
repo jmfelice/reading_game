@@ -173,11 +173,21 @@ export type ChallengeRecord = {
   retryHint: string | null
 }
 
+export type SkillRecord = {
+  id: string
+  solCode: string
+  strand: string
+  grade: Grade
+  title: string
+  summary: string
+}
+
 export type ContentPack = {
   islands: IslandRecord[]
   storyBeats: StoryBeatRecord[]
   stories: StoryRecord[]
   challenges: ChallengeRecord[]
+  skills: SkillRecord[]
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -417,6 +427,21 @@ function parsePayload(value: unknown): ChallengePayload {
   }
 }
 
+function parseSkill(value: unknown): SkillRecord | null {
+  if (!isRecord(value) || typeof value.id !== 'string') {
+    return null
+  }
+
+  return {
+    id: value.id,
+    solCode: asString(value.solCode),
+    strand: asString(value.strand),
+    grade: asString(value.grade, '2') as Grade,
+    title: asString(value.title, value.id),
+    summary: asString(value.summary),
+  }
+}
+
 function parseChallenge(value: unknown): ChallengeRecord | null {
   if (!isRecord(value) || typeof value.id !== 'string') {
     return null
@@ -472,6 +497,7 @@ export function packFromLoadedFiles(files: LoadedContentFile[]): ContentPack {
   const challengeFiles = files.filter(
     (file) => file.path.endsWith('challenges.json') && !file.path.includes('/schema/'),
   )
+  const skillFile = fileBySuffix(files, 'content/skills.json')
 
   const islands = isRecord(index)
     ? collectionRecords(index.islands).map(parseIsland).filter((item): item is IslandRecord => item !== null)
@@ -500,6 +526,9 @@ export function packFromLoadedFiles(files: LoadedContentFile[]): ContentPack {
       .map(parseChallenge)
       .filter((item): item is ChallengeRecord => item !== null)
       .sort((left, right) => left.orderOnPath - right.orderOnPath || left.id.localeCompare(right.id)),
+    skills: collectionRecords(skillFile)
+      .map(parseSkill)
+      .filter((item): item is SkillRecord => item !== null),
   }
 }
 
@@ -547,6 +576,36 @@ export function kidMeaningForWord(story: StoryRecord | undefined, word: string):
 
   const listed = story.vocabulary.find((item) => item.word.toLowerCase() === needle)
   return listed?.kidMeaning || null
+}
+
+export function storyWordsOnPage(story: StoryRecord | undefined): string[] {
+  if (!story) {
+    return []
+  }
+
+  const words: string[] = []
+  const seen = new Set<string>()
+  for (const item of [...story.vocabulary, ...story.tappableWords]) {
+    const key = item.word.trim().toLowerCase()
+    if (!key || seen.has(key)) {
+      continue
+    }
+    seen.add(key)
+    words.push(item.word.trim())
+  }
+  return words
+}
+
+const PAGE_WORD_CHALLENGES = new Set([
+  'page-read',
+  'glow-read',
+  'meaning-check',
+  'review-gate',
+  'library-page',
+])
+
+export function challengeMeetsStoryWords(challengeType: string): boolean {
+  return PAGE_WORD_CHALLENGES.has(challengeType)
 }
 
 export function glowingWords(story: StoryRecord | undefined, extraWords: string[] = []): Set<string> {

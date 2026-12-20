@@ -3,6 +3,7 @@ import {
   CHALLENGE_TYPE_LABELS,
   challengeById,
   storyById,
+  storyWordsOnPage,
   type ChallengeRecord,
   type ContentPack,
   type QuestionRecord,
@@ -297,7 +298,7 @@ function PageReadPlay({
     const details: ChallengePlayDetails = {
       minutesRead: elapsed(),
       skillIds: challenge.skillIds,
-      wordsMet,
+      wordsMet: [...storyWordsOnPage(story), ...wordsMet],
       comprehension: score,
     }
     if (allQuestionsCorrect(score)) {
@@ -678,10 +679,7 @@ function ReviewGatePlay({
             skillIds: challenge.skillIds,
             wordsRecognized: recognized,
             comprehension: score,
-            creatureId:
-              allQuestionsCorrect(score) && challenge.payload.revealsCreature
-                ? `${challenge.id}-creature`
-                : null,
+            creatureId: null,
           }
           if (allQuestionsCorrect(score)) {
             onFinish(details)

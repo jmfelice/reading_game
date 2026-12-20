@@ -16,7 +16,9 @@ Local play does not need GitHub. GitHub Pages publishing comes later, after loca
 
 A grown-up can add each child with a nickname, an avatar, and a grade. Several children can share one device. There are no child accounts, emails, or real full names.
 
-Each child's save stays in the browser: nickname, avatar, grade, map position, unlocked challenges, restored pages, comprehension, and the latest Glow Read words correct per minute.
+Each child's save stays in the browser: nickname, avatar, grade, map position, unlocked challenges, restored pages, lanterns, stars, story creatures, comprehension, vocabulary, and the latest Glow Read words correct per minute.
+
+A grown-up can open **Family reading** from the child picker or the world map. The parent gate asks for a number written as a word, such as typing `7` for `seven`. The family view shows each child's comprehension, reading speed, vocabulary, and Virginia skills practiced this week, in plain language. Those notes are practice in the game. They are not an official SOL score. Export and delete can wait for a later safety pass.
 
 ## Map and session loop
 
@@ -32,7 +34,9 @@ Each node asks one reading job:
 - **Review Gate** reads a new short page and answers mixed questions. A miss keeps the gate closed.
 - **Library Page** is optional free reading after one required page is restored that day.
 
-A kindergarten child can play Letter Lagoon with spoken prompts, listen-along pages, and picture answers. A grade 1 child can play Sound Shore with a speaker on every page, decodable sentences, and picture answers. A grade 2 child can play Blend Bay. A grade 3 child can play Story Grove, a grade 4 child can play Evidence Ridge, and a grade 5 child can play Theme Peak. Each chapter has 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Grades 3-5 use longer texts, vocabulary in context, summaries, theme, and evidence questions. After an island lantern is lit, the world map no longer says that island is waiting. The parent view and GitHub Pages come later.
+A kindergarten child can play Letter Lagoon with spoken prompts, listen-along pages, and picture answers. A grade 1 child can play Sound Shore with a speaker on every page, decodable sentences, and picture answers. A grade 2 child can play Blend Bay. A grade 3 child can play Story Grove, a grade 4 child can play Evidence Ridge, and a grade 5 child can play Theme Peak. Each chapter has 12 pages that mix literary and informational text, a Review Gate after every fourth page, and a return to the map after each challenge. Grades 3-5 use longer texts, vocabulary in context, summaries, theme, and evidence questions. After an island lantern is lit, the world map no longer says that island is waiting.
+
+Finished reading earns rewards that stay tied to that work: a star for a completed challenge, a Keeper's Book page after a passed Meaning Check, a story creature after a passed Review Gate or a Library Page, and an island lantern after the chapter's last Review Gate. Stars and creatures do not skip a locked lantern. GitHub Pages comes later.
 
 ## Content
 
