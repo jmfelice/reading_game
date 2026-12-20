@@ -1,8 +1,10 @@
 import {
   challengeById,
+  challengeMeetsStoryWords,
   islandById,
   islandChallenges,
   storyById,
+  storyWordsOnPage,
   type ChallengeRecord,
   type ContentPack,
 } from './content.ts'
@@ -330,6 +332,20 @@ function withPracticingSkills(
   return next
 }
 
+function withMetStoryWords(progress: ChildProgress, words: string[]): ChildProgress {
+  if (words.length === 0) {
+    return progress
+  }
+
+  return {
+    ...progress,
+    vocabulary: {
+      ...progress.vocabulary,
+      wordsMet: mergeWordLists(progress.vocabulary.wordsMet, words),
+    },
+  }
+}
+
 function withRecordedDetails(
   progress: ChildProgress,
   challenge: ChallengeRecord,
@@ -493,6 +509,9 @@ export function applyChallengeOutcome(
   }
 
   progress = withRecordedDetails(progress, challenge, details)
+  if (challengeMeetsStoryWords(challenge.challengeType)) {
+    progress = withMetStoryWords(progress, storyWordsOnPage(storyById(pack, challenge.storyId)))
+  }
 
   if (outcome === 'miss') {
     if (challenge.challengeType === 'review-gate') {

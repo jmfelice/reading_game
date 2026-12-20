@@ -88,6 +88,25 @@ test('two children keep separate family progress notes', () => {
   assert.ok((mayaReport?.skillsThisWeek.length ?? 0) > 0)
   assert.equal(leoReport?.skillsThisWeek.length, 0)
   assert.match(mayaReport?.comprehension.note ?? '', /practice strength/)
+  assert.ok(mayaReport?.wordsMet.includes('map'))
+  assert.ok(mayaReport?.wordsMet.includes('sand'))
+  assert.ok(mayaReport?.wordsMet.includes('path'))
+  assert.match(mayaReport?.vocabulary.note ?? '', /map/)
+  assert.doesNotMatch(mayaReport?.vocabulary.note ?? '', /has not met a story word yet/)
+  assert.equal(leoReport?.wordsMet.length, 0)
+  assert.match(leoReport?.vocabulary.note ?? '', /has not met a story word yet/)
   assert.match(PRACTICE_DISCLAIMER, /not an official Virginia SOL score/)
   assert.doesNotMatch(PRACTICE_DISCLAIMER, /SOL score of/)
+})
+
+test('finishing a page records story words even if the child never taps them', () => {
+  const pack = loadPack()
+  let maya = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
+  maya = applyChallengeOutcome(pack, maya, 'challenge-2-p1-sound-trail', 'complete', '2026-12-20').child
+  maya = applyChallengeOutcome(pack, maya, 'challenge-2-p1-page-read', 'complete', '2026-12-20').child
+
+  assert.ok(maya.progress.vocabulary.wordsMet.includes('map'))
+  assert.ok(maya.progress.vocabulary.wordsMet.includes('sand'))
+  assert.ok(maya.progress.vocabulary.wordsMet.includes('path'))
+  assert.ok(maya.progress.vocabulary.wordsMet.includes('finds'))
 })

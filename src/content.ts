@@ -578,6 +578,36 @@ export function kidMeaningForWord(story: StoryRecord | undefined, word: string):
   return listed?.kidMeaning || null
 }
 
+export function storyWordsOnPage(story: StoryRecord | undefined): string[] {
+  if (!story) {
+    return []
+  }
+
+  const words: string[] = []
+  const seen = new Set<string>()
+  for (const item of [...story.vocabulary, ...story.tappableWords]) {
+    const key = item.word.trim().toLowerCase()
+    if (!key || seen.has(key)) {
+      continue
+    }
+    seen.add(key)
+    words.push(item.word.trim())
+  }
+  return words
+}
+
+const PAGE_WORD_CHALLENGES = new Set([
+  'page-read',
+  'glow-read',
+  'meaning-check',
+  'review-gate',
+  'library-page',
+])
+
+export function challengeMeetsStoryWords(challengeType: string): boolean {
+  return PAGE_WORD_CHALLENGES.has(challengeType)
+}
+
 export function glowingWords(story: StoryRecord | undefined, extraWords: string[] = []): Set<string> {
   const words = new Set<string>()
   for (const item of story?.tappableWords ?? []) {

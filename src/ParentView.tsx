@@ -12,14 +12,22 @@ type ParentViewProps = {
   onClose: () => void
 }
 
-function PracticeMeter({ bar, testId }: { bar: PracticeBar; testId: string }) {
+function PracticeMeter({
+  bar,
+  testId,
+  emptyLabel = 'Not yet',
+}: {
+  bar: PracticeBar
+  testId: string
+  emptyLabel?: string
+}) {
   const width = bar.percent === null ? 0 : Math.round(bar.percent * 100)
 
   return (
     <div className="practice-meter" data-testid={testId}>
       <div className="practice-meter-label">
         <strong>{bar.label}</strong>
-        <span>{bar.percent === null ? 'Not yet' : `${width}% practice strength`}</span>
+        <span>{bar.percent === null ? emptyLabel : `${width}% practice strength`}</span>
       </div>
       <div className="practice-track" aria-hidden="true">
         <span style={{ width: `${width}%` }} />
@@ -80,7 +88,16 @@ export function ParentView({ pack, childrenSaves, onClose }: ParentViewProps) {
                 </header>
                 <PracticeMeter bar={report.comprehension} testId={`parent-comprehension-${report.nickname}`} />
                 <PracticeMeter bar={report.readingSpeed} testId={`parent-speed-${report.nickname}`} />
-                <PracticeMeter bar={report.vocabulary} testId={`parent-vocabulary-${report.nickname}`} />
+                <PracticeMeter
+                  bar={report.vocabulary}
+                  testId={`parent-vocabulary-${report.nickname}`}
+                  emptyLabel={report.wordsMet.length > 0 ? 'Words met' : 'Not yet'}
+                />
+                {report.wordsMet.length > 0 ? (
+                  <p data-testid={`parent-words-${report.nickname}`}>
+                    Story words met: {report.wordsMet.join(', ')}
+                  </p>
+                ) : null}
                 <section>
                   <h3>Virginia skills practiced this week</h3>
                   {report.skillsThisWeek.length === 0 ? (

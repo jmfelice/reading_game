@@ -32,6 +32,7 @@ export type ChildFamilyReport = {
   comprehension: PracticeBar
   readingSpeed: PracticeBar
   vocabulary: PracticeBar
+  wordsMet: string[]
   skillsThisWeek: SkillPracticeNote[]
   pagesRestored: number
   lanternsLit: number
@@ -81,7 +82,13 @@ function vocabularyPercent(child: ChildSave): number | null {
     return null
   }
 
-  return child.progress.vocabulary.wordsRecognizedLater.length / met
+  const recognized = child.progress.vocabulary.wordsRecognizedLater.length
+  const shaky = child.progress.vocabulary.wordsStillShaky.length
+  if (recognized === 0 && shaky === 0) {
+    return null
+  }
+
+  return recognized / met
 }
 
 export function familyReport(
@@ -92,8 +99,9 @@ export function familyReport(
   const comprehension = child.progress.comprehension.recentAccuracy
   const speed = child.progress.readingSpeed.latestWordsCorrectPerMinute
   const reread = child.progress.readingSpeed.latestAccuracy
+  const wordsMet = child.progress.vocabulary.wordsMet
   const vocabPercent = vocabularyPercent(child)
-  const met = child.progress.vocabulary.wordsMet.length
+  const met = wordsMet.length
   const recognized = child.progress.vocabulary.wordsRecognizedLater.length
   const shaky = child.progress.vocabulary.wordsStillShaky.length
 
@@ -161,8 +169,9 @@ export function familyReport(
       note:
         met === 0
           ? `${child.nickname} has not met a story word yet.`
-          : `${child.nickname} has met ${met} story ${met === 1 ? 'word' : 'words'}. ${recognized} ${recognized === 1 ? 'was' : 'were'} recognized later. ${shaky} still ${shaky === 1 ? 'feels' : 'feel'} shaky.`,
+          : `${child.nickname} has met ${met} story ${met === 1 ? 'word' : 'words'}: ${wordsMet.join(', ')}. ${recognized} ${recognized === 1 ? 'was' : 'were'} recognized later. ${shaky} still ${shaky === 1 ? 'feels' : 'feel'} shaky.`,
     },
+    wordsMet,
     skillsThisWeek,
     pagesRestored: restoredStoryPages(child.progress).length,
     lanternsLit: child.progress.lanternsLit.length,
