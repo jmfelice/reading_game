@@ -9,8 +9,10 @@ import { KeepersBookPages } from './KeepersBookPages.tsx'
 import {
   challengeById,
   islandById,
+  storyById,
   type ContentPack,
 } from './content.ts'
+import { islandPageCount } from './challenges/readingArt.ts'
 import { loadContentPack } from './loadContent.ts'
 import { makeGateChallenge, type GateChallenge } from './parentGate.ts'
 import { ParentGate } from './ParentGate.tsx'
@@ -457,6 +459,23 @@ function App() {
         ).length
       : 0
   const readingStars = Math.min(3, Math.max(sessionStars, pageStars))
+  const readingStory = pack && readingStoryId ? storyById(pack, readingStoryId) : undefined
+  const readingPageTotal =
+    pack && readingStory ? islandPageCount(pack.stories, readingStory.island) : 0
+  const restoredIslandPages =
+    pack && activeChild && readingStory
+      ? pack.stories.filter(
+          (story) =>
+            story.island === readingStory.island &&
+            !story.libraryPage &&
+            activeChild.progress.pagesRestored.includes(story.id),
+        ).length
+      : 0
+  const readingFillMax = readingPageTotal > 0 ? readingPageTotal : undefined
+  const readingFill =
+    readingFillMax === undefined
+      ? undefined
+      : Math.max(readingStory?.pageNumber ?? 0, restoredIslandPages)
 
   function handleChromeHome() {
     if (screen !== 'play') {
@@ -521,6 +540,8 @@ function App() {
           onHome={showChromeHome ? handleChromeHome : undefined}
           homeLabel={playView.kind === 'challenge' || playView.kind === 'result' ? 'Back to the map' : 'Home'}
           readingStars={readingStars}
+          readingFill={readingFill}
+          readingFillMax={readingFillMax}
           onSpeak={() => {
             if (screen === 'play' && playView.kind === 'challenge') {
               speakCurrentReading()

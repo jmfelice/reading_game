@@ -106,6 +106,34 @@ function featuredPassage(story: StoryRecord | undefined, fallback: string): stri
   return story?.sentences[0] ?? fallback
 }
 
+function normalizeLine(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function splitSentences(text: string): string[] {
+  return text
+    .split(/(?<=[.!?])\s+/)
+    .map((sentence) => sentence.trim())
+    .filter(Boolean)
+}
+
+function findWordLines(story: StoryRecord | undefined): string[] {
+  if (!story) {
+    return []
+  }
+
+  const lines = story.sentences.filter((sentence) => sentence !== story.heading)
+  if (story.pairedText) {
+    lines.push(...splitSentences(story.pairedText))
+  }
+
+  return lines.length > 0 ? lines : splitSentences(story.passageText)
+}
+
 function meaningCheckForStory(pack: ContentPack, storyId: string): ChallengeRecord | undefined {
   return pack.challenges.find(
     (challenge) => challenge.storyId === storyId && challenge.challengeType === 'meaning-check',
@@ -181,7 +209,7 @@ export function ChallengeScreen({
           challenge={challenge}
           story={story}
           pageCount={pageCount}
-          meaning={meaningCheckForStory(pack, challenge.storyId)?.questions[0]}
+          meaning={challenge.questions[0]}
           onFinish={onFinish}
         />
       ) : null}
@@ -888,7 +916,10 @@ function MeaningCheckPlay({
   const [index, setIndex] = useState(0)
   const [answers, setAnswers] = useState<AnswerMap>({})
   const question = challenge.questions[index]
-  const lookback = useMemo(() => story?.passageText ?? '', [story])
+  const laterGrade = grade === '3' || grade === '4' || grade === '5'
+  const evidenceTap = question?.responseType === 'evidence-tap'
+  const pageLines = useMemo(() => findWordLines(story), [story])
+  const [lineHint, setLineHint] = useState<string | null>(null)
 
   if (!question) {
     return <p className="empty-note">This check has no questions yet.</p>
@@ -943,6 +974,38 @@ function MeaningCheckPlay({
     }
   }
 
+  function tapFindLine(line: string) {
+    if (!question || question.responseType !== 'evidence-tap') {
+      return
+    }
+
+    const tapped = normalizeLine(line)
+    const span = normalizeLine(question.evidenceSpan ?? '')
+    const match = question.choices.find((choice) => {
+      const label = normalizeLine(choice.label)
+      return Boolean(label) && (tapped.includes(label) || label.includes(tapped))
+    })
+
+    if (match?.correct) {
+      setLineHint(null)
+      choose(match.id)
+      return
+    }
+
+    if (!match && span && (tapped.includes(span) || span.includes(tapped))) {
+      const right = question.choices.find((choice) => choice.correct)
+      if (right) {
+        setLineHint(null)
+        choose(right.id)
+        return
+      }
+    }
+
+    setLineHint('That line does not answer the question. Tap another line.')
+  }
+
+  const showPageLines = laterGrade && pageLines.length > 0
+
   return (
     <div data-testid="meaning-check">
       <ReadingFrame
@@ -951,10 +1014,32 @@ function MeaningCheckPlay({
           <StoryPage story={story} pageCount={pageCount}>
             {isFoxMapStory(story) ? (
               <MockupStoryLine story={story} glowMap={false} onWordTap={tapFindWord} />
-            ) : lookback ? (
+            ) : showPageLines ? (
+              <div className="find-word-lines" data-testid="find-word-lines">
+                {story?.heading ? <p className="passage-heading">{story.heading}</p> : null}
+                {pageLines.map((line) =>
+                  evidenceTap ? (
+                    <button
+                      key={line}
+                      className="find-word-line"
+                      type="button"
+                      data-testid="find-word-line"
+                      onClick={() => tapFindLine(line)}
+                    >
+                      {line}
+                    </button>
+                  ) : (
+                    <p key={line} className="find-word-line">
+                      {line}
+                    </p>
+                  ),
+                )}
+              </div>
+            ) : story?.passageText ? (
               <PassageView
                 story={story}
-                text={featuredPassage(story, lookback)}
+                text={story.passageText}
+                pairedText={story.pairedText || undefined}
                 highlightWords={false}
                 tappableVocabulary
                 tapAnyWord={question.responseType === 'evidence-tap'}
@@ -968,12 +1053,21 @@ function MeaningCheckPlay({
           </StoryPage>
         }
         right={
-          <SpokenQuestion
-            question={question}
-            grade={grade}
-            selectedId={answers[question.id] ?? null}
-            onChoose={choose}
-          />
+          laterGrade && evidenceTap ? (
+            <div className="question-block">
+              <h2 className="reading-question">{question.prompt}</h2>
+              <p className="reading-status" role="status">
+                {lineHint ?? 'Tap the line on the page.'}
+              </p>
+            </div>
+          ) : (
+            <SpokenQuestion
+              question={question}
+              grade={grade}
+              selectedId={answers[question.id] ?? null}
+              onChoose={choose}
+            />
+          )
         }
       />
     </div>

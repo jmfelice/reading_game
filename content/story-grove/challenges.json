@@ -491,10 +491,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -560,7 +560,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p1-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip wants the lantern path, but the fallen sign points two ways.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip wants to hide the fallen sign.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The lantern trail is already clear.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p2-words-falling",
@@ -1055,10 +1086,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -1124,7 +1155,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p2-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A grove sign is a wooden board that shows words and arrows.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A grove sign is a lantern with no words.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A grove sign is a pile of leaves.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p3-words-falling",
@@ -1617,10 +1679,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -1686,7 +1748,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p3-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The wick is still whole, so the problem is not the oil.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The wick is gone and the oil is missing.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip cannot lift the lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p4-words-falling",
@@ -2183,10 +2276,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -2252,7 +2345,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p4-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Some trails in the grove are hidden under fallen leaves.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Every trail is painted bright gold.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The leaves are stacked in the lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-cluster-1-review-gate",
@@ -2882,10 +3006,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -2951,7 +3075,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p5-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The owl told about two keepers who argued over the shortest path.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The owl told about a keeper who never read.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The owl hid the tale under a sign.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p6-words-falling",
@@ -3450,10 +3605,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -3519,7 +3674,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p6-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A keeper will find hard words on the grove pages.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Grove pages have no hard words.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A keeper skips every hard word.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p7-words-falling",
@@ -4015,10 +4201,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -4084,7 +4270,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p7-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The fox pushed, but the roots only grew tighter.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The roots opened as soon as the fox pushed.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The fox never touched the roots.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p8-words-falling",
@@ -4577,10 +4794,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -4646,7 +4863,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p8-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The Hush is a soft fog over unread water and unread pages.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The Hush is a bright light on finished pages.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The Hush is the sound of a lit lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-cluster-2-review-gate",
@@ -5277,10 +5525,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -5346,7 +5594,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p9-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Both copies say a young keeper finds a lost page under moss.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Both copies say the page was never lost.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Only one copy mentions a keeper.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p10-words-falling",
@@ -5843,10 +6122,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -5912,7 +6191,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p10-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Restoring a grove page happens in a set order.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A grove page can be restored in any order.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Sequence means the page has no steps.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p11-words-falling",
@@ -6407,10 +6717,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -6476,7 +6786,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p11-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The page asks what the tales are about when they are put together.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The page asks which tale is the shortest.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The page says the tales have no shared idea.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-p12-words-falling",
@@ -6971,10 +7312,10 @@
         "fluency"
       ],
       "solCodes": [
-        "3.DSR"
+        "3.DSR.E"
       ],
       "skillIds": [
-        "skill-3-dsr"
+        "skill-3-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -7040,7 +7381,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g3-p12-read-another-way",
+          "solCodes": [
+            "3.DSR.E"
+          ],
+          "skillIds": [
+            "skill-3-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The grove lantern lights when the chapter page is restored.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The grove lantern lights before any page is read.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The Keeper's Book stays closed when the lantern lights.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-3-cluster-3-review-gate",

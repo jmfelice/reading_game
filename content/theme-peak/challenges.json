@@ -492,10 +492,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -561,7 +561,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p1-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip put the lantern on a flat stone and waited while the child read.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip hid the lantern and left the child alone.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child finished the page without Pip waiting.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p2-words-falling",
@@ -1058,10 +1089,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -1127,7 +1158,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p2-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Peak pages use long words built from Greek and Latin parts.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Peak pages use only short words with no parts.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Greek and Latin parts are not used on the peak.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p3-words-falling",
@@ -1623,10 +1685,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -1692,7 +1754,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p3-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee could repeat the last sentence but could not say what a tale was about.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee could explain every tale after one fast read.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee never finished a page.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p4-words-falling",
@@ -2189,10 +2282,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -2258,7 +2351,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p4-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "On Theme Peak a claim is a statement that needs support.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A claim is a statement that needs no support.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A claim is a picture with no words.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-cluster-1-review-gate",
@@ -2893,10 +3017,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -2962,7 +3086,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p5-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee said the race was enough, even though the lantern was still dim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee said the lantern was bright after the race.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee said Pip reached the peak first.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p6-words-falling",
@@ -3459,10 +3614,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -3528,7 +3683,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p6-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The last pages are meant to explain why the isles need keepers.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The last pages are meant to hide the reason for keepers.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The last pages have no purpose.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p7-words-falling",
@@ -4023,10 +4209,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -4092,7 +4278,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p7-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Earlier islands asked for marks, sounds, and blended words.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Earlier islands asked only for a race.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Letter Lagoon skipped marks and sounds.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p8-words-falling",
@@ -4591,10 +4808,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -4660,7 +4877,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p8-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Ideas in a peak text connect in patterns called relationships.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Ideas in a peak text never connect.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Relationships are pictures with no ideas.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-cluster-2-review-gate",
@@ -5295,10 +5543,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -5364,7 +5612,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p9-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child said the isles need keepers who read for meaning.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child said the isles need keepers who only read fast.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child said the isles need no keepers.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p10-words-falling",
@@ -5858,10 +6137,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -5927,7 +6206,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p10-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The harbor lantern is the last light on the map.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The harbor lantern is the first light on the map.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The harbor has no lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p11-words-falling",
@@ -6422,10 +6732,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -6491,7 +6801,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p11-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child paused to reread the claim and the quoted lines.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child paused only to rest from running.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child did not stop to reread.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-p12-words-falling",
@@ -6990,10 +7331,10 @@
         "fluency"
       ],
       "solCodes": [
-        "5.DSR"
+        "5.DSR.E"
       ],
       "skillIds": [
-        "skill-5-dsr"
+        "skill-5-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -7059,7 +7400,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g5-p12-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Theme Peak lights when the child can trace the theme and quote evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Theme Peak lights when the child reads fast and skips the theme.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Theme Peak lights before any evidence is quoted.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-5-cluster-3-review-gate",

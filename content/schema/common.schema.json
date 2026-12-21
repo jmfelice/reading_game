@@ -79,9 +79,9 @@
       "enum": ["FFR", "DSR", "RV", "RL", "RI"]
     },
     "solCode": {
-      "description": "2024 Virginia English SOL code at the numbered standard used by the game. Kindergarten DSR is K.DSR.1. Grades 1-5 DSR are 1.DSR through 5.DSR.",
+      "description": "2024 Virginia English SOL code at the numbered standard used by the game. Kindergarten DSR is K.DSR.1. Grades 1-5 DSR are 1.DSR through 5.DSR. Grades 3-5 Read It Another Way uses DSR.E.",
       "type": "string",
-      "pattern": "^(K|[1-5])\\.(FFR\\.[123]|DSR(\\.1)?|RV\\.1|RL\\.[123]|RI\\.[123])$"
+      "pattern": "^(K|[1-5])\\.(FFR\\.[123]|DSR(\\.1)?|RV\\.1|RL\\.[123]|RI\\.[123])$|^[3-5]\\.DSR\\.E$"
     },
     "solCodes": {
       "type": "array",

@@ -440,6 +440,20 @@
       ]
     },
     {
+      "id": "skill-3-dsr-e",
+      "kind": "skill",
+      "solYear": 2024,
+      "solCode": "3.DSR.E",
+      "strand": "DSR",
+      "grade": "3",
+      "title": "Reading strategies when comprehension breaks down",
+      "summary": "Choose a fix for a hard sentence, then say what that sentence means.",
+      "learningGoals": ["comprehension"],
+      "typicalChallengeTypes": ["sound-trail"],
+      "islands": ["story-grove"],
+      "storyBeats": ["story-grove-tangled-tales"]
+    },
+    {
       "id": "skill-3-rv-1",
       "kind": "skill",
       "solYear": 2024,
@@ -570,6 +584,20 @@
       ]
     },
     {
+      "id": "skill-4-dsr-e",
+      "kind": "skill",
+      "solYear": 2024,
+      "solCode": "4.DSR.E",
+      "strand": "DSR",
+      "grade": "4",
+      "title": "Reading strategies when comprehension breaks down",
+      "summary": "Choose a fix for a hard sentence, then say what that sentence means.",
+      "learningGoals": ["comprehension"],
+      "typicalChallengeTypes": ["sound-trail"],
+      "islands": ["evidence-ridge"],
+      "storyBeats": ["evidence-ridge-two-accounts"]
+    },
+    {
       "id": "skill-4-rv-1",
       "kind": "skill",
       "solYear": 2024,
@@ -698,6 +726,20 @@
         { "letter": "A", "summary": "Read with accuracy, automaticity, appropriate rate, and expression." },
         { "letter": "C", "summary": "Quote or paraphrase evidence and trace where it is located." }
       ]
+    },
+    {
+      "id": "skill-5-dsr-e",
+      "kind": "skill",
+      "solYear": 2024,
+      "solCode": "5.DSR.E",
+      "strand": "DSR",
+      "grade": "5",
+      "title": "Reading strategies when comprehension breaks down",
+      "summary": "Choose a fix for a hard sentence, then say what that sentence means.",
+      "learningGoals": ["comprehension"],
+      "typicalChallengeTypes": ["sound-trail"],
+      "islands": ["theme-peak"],
+      "storyBeats": ["theme-peak-why-keepers"]
     },
     {
       "id": "skill-5-rv-1",

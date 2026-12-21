@@ -45,7 +45,7 @@ const CHALLENGE_TYPES = [
   "library-page",
 ];
 const SOL_PATTERN =
-  /^(K|[1-5])\.(FFR\.[123]|DSR(\.1)?|RV\.1|RL\.[123]|RI\.[123])$/;
+  /^(K|[1-5])\.(FFR\.[123]|DSR(\.1)?|RV\.1|RL\.[123]|RI\.[123])$|^[3-5]\.DSR\.E$/;
 
 function load(rel) {
   return JSON.parse(readFileSync(join(root, rel), "utf8"));

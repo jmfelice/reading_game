@@ -498,10 +498,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -567,7 +567,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p1-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Note A says the lantern went dark because the wind cracked the glass.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Note A says the oil bowl was empty.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Note A says the glass was still whole.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p2-words-falling",
@@ -1059,10 +1090,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -1128,7 +1159,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p2-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "She did not choose a favorite note. She put both pages by the dark lantern.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "She threw one note away without reading.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "She picked the shorter note at once.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p3-words-falling",
@@ -1621,10 +1683,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -1690,7 +1752,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p3-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A main idea is the most important point of a paragraph.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A main idea is the smallest detail in a note.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A main idea is a word with no meaning.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p4-words-falling",
@@ -2189,10 +2282,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -2258,7 +2351,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p4-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "A repair report uses precise words, which means exact words.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A repair report uses vague words on purpose.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Precise words are words that can mean anything.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-cluster-1-review-gate",
@@ -2893,10 +3017,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -2962,7 +3086,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p5-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Mira asked him to show the line or object that proved the claim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Mira asked him to guess without looking.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Mira asked him to skip the second account.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p6-words-falling",
@@ -3461,10 +3616,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -3530,7 +3685,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p6-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The weather slate says a north wind hit the ridge and the flame died.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The weather slate says there was no wind that night.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The weather slate says the flame never went out.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p7-words-falling",
@@ -4021,10 +4207,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -4090,7 +4276,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p7-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip stopped the page and said a skipped paragraph cannot give evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip said a skipped paragraph is the best evidence.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Pip told Mira not to read the page.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p8-words-falling",
@@ -4586,10 +4803,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -4655,7 +4872,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p8-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "An author's purpose is the reason a text was written.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "An author's purpose is the color of the cover.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "An author's purpose is how fast the page is read.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-cluster-2-review-gate",
@@ -5287,10 +5535,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -5356,7 +5604,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p9-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Cal said his wick story was a guess after a hurried look.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Cal said his wick story was checked twice.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Cal said he never looked at the lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p10-words-falling",
@@ -5851,10 +6130,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -5920,7 +6199,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p10-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "To quote evidence means to use the exact words from a text.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "To quote evidence means to change the words.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "To quote evidence means to skip the line.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p11-words-falling",
@@ -6419,10 +6729,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -6488,7 +6798,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p11-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The tale used the word careful and did not list the hour.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The tale listed every hour of the night.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The tale never used the word careful.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-p12-words-falling",
@@ -6987,10 +7328,10 @@
         "fluency"
       ],
       "solCodes": [
-        "4.DSR"
+        "4.DSR.E"
       ],
       "skillIds": [
-        "skill-4-dsr"
+        "skill-4-dsr-e"
       ],
       "records": [
         "foundations-accuracy"
@@ -7056,7 +7397,38 @@
             ]
           }
         ]
-      }
+      },
+      "questions": [
+        {
+          "id": "g4-p12-read-another-way",
+          "solCodes": [
+            "4.DSR.E"
+          ],
+          "skillIds": [
+            "skill-4-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Evidence Ridge lights when keepers compare accounts and quote matching lines.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Evidence Ridge lights when keepers pick one note without reading.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Evidence Ridge lights before any account is compared.",
+              "correct": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "challenge-4-cluster-3-review-gate",
