@@ -1,5 +1,7 @@
 import { useState, type FormEvent } from 'react'
+import { LanternLogo } from './chrome/LanternLogo.tsx'
 import { gateAnswerMatches, type GateChallenge } from './parentGate.ts'
+import './supporting.css'
 
 type ParentGateProps = {
   challenge: GateChallenge
@@ -22,15 +24,25 @@ export function ParentGate({ challenge, onCancel, onPassed }: ParentGateProps) {
   }
 
   return (
-    <section className="panel" aria-labelledby="gate-heading" data-testid="parent-gate">
-      <p className="eyebrow">Grown-up check</p>
+    <section className="panel supporting-page gate-page" aria-labelledby="gate-heading" data-testid="parent-gate">
+      <header className="supporting-brand">
+        <LanternLogo />
+        <div className="supporting-brand-copy">
+          <p className="supporting-tagline">Read · Explore · Grow</p>
+          <p className="supporting-kicker">Grown-up check</p>
+        </div>
+      </header>
       <h1 id="gate-heading">Family reading</h1>
       <p className="lede">
         This view is for a grown-up. Type the number that matches this word.
       </p>
-      <p className="gate-word" data-testid="parent-gate-word">
-        {challenge.word}
-      </p>
+      <div className="gate-plaque">
+        <LanternLogo size={84} />
+        <p className="gate-lock">Lantern locked</p>
+        <p className="gate-word" data-testid="parent-gate-word">
+          {challenge.word}
+        </p>
+      </div>
       <form className="create-form" onSubmit={handleSubmit}>
         <label className="field">
           <span>Type the number</span>
@@ -48,7 +60,7 @@ export function ParentGate({ challenge, onCancel, onPassed }: ParentGateProps) {
             {error}
           </p>
         ) : null}
-        <div className="actions">
+        <div className="actions supporting-actions">
           <button className="primary" type="submit" data-testid="parent-gate-submit">
             Open family reading
           </button>
