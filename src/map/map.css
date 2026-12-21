@@ -12,13 +12,10 @@ main.shell.play-shell.island-shell {
 }
 
 .world-shell .story-chrome {
-  position: absolute;
+  position: relative;
   z-index: 8;
-  top: 0;
-  left: 0;
-  right: 0;
   margin: 0;
-  padding: 0.7rem 1rem 0.2rem;
+  padding: 0.7rem 1rem 0.45rem;
 }
 
 .island-shell .story-chrome {
@@ -29,14 +26,15 @@ main.shell.play-shell.island-shell {
 .world-map-scene,
 .island-path-scene {
   position: relative;
-  min-height: 100svh;
+  min-height: 0;
   color: var(--ink);
 }
 
 .world-map-canvas {
   position: relative;
   width: 100%;
-  min-height: 100svh;
+  min-height: 0;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #2f8f96;
 }
@@ -44,13 +42,12 @@ main.shell.play-shell.island-shell {
 .world-map-art {
   display: block;
   width: 100%;
-  height: 100svh;
+  height: 100%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center;
 }
 
 .painted-island,
-.harbor-marker,
 .pip-marker,
 .world-play,
 .map-dock button {
@@ -59,7 +56,6 @@ main.shell.play-shell.island-shell {
 }
 
 .painted-island,
-.harbor-marker,
 .pip-marker {
   position: absolute;
   border: 0;
@@ -81,8 +77,7 @@ main.shell.play-shell.island-shell {
   box-shadow: 0 0 0 3px #f4c56a, 0 8px 16px rgba(28, 63, 70, 0.2);
 }
 
-.island-nameplate,
-.harbor-marker {
+.island-nameplate {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -111,12 +106,6 @@ main.shell.play-shell.island-shell {
   filter: grayscale(0.2);
 }
 
-.harbor-marker {
-  left: 1.4%;
-  bottom: 11%;
-  z-index: 4;
-}
-
 .pip-marker {
   left: 42%;
   top: 58%;
@@ -128,7 +117,7 @@ main.shell.play-shell.island-shell {
 .world-play {
   position: absolute;
   right: 2.4%;
-  bottom: 7%;
+  bottom: 4%;
   z-index: 5;
   display: grid;
   justify-items: center;
@@ -160,21 +149,14 @@ main.shell.play-shell.island-shell {
 }
 
 .map-dock {
-  position: absolute;
-  z-index: 7;
-  left: 0;
-  right: 0;
-  bottom: 0.7rem;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.55rem;
-  padding: 0 1rem;
-  pointer-events: none;
+  padding: 0.85rem 1rem 0.2rem;
 }
 
 .map-dock button {
-  pointer-events: auto;
   min-height: 3rem;
   min-width: 3rem;
   padding: 0.45rem 0.95rem;
@@ -198,12 +180,7 @@ main.shell.play-shell.island-shell {
 }
 
 .world-shell .map-pip-line:not(.visually-quiet) {
-  position: absolute;
-  z-index: 7;
-  left: 50%;
-  bottom: 4.4rem;
-  transform: translateX(-50%);
-  margin: 0;
+  margin: 0.7rem auto 0;
 }
 
 .visually-quiet {
@@ -219,32 +196,26 @@ main.shell.play-shell.island-shell {
   margin: 0 auto;
 }
 
-.island-path-hero {
-  position: relative;
-  overflow: hidden;
-  border: 3px solid #e0b15a;
-  border-radius: 1.4rem;
-  box-shadow: 0 14px 32px rgba(28, 63, 70, 0.16);
+.island-path-scene h1 {
+  margin: 0.7rem 0 0;
+  text-align: center;
+  color: #3f2a1c;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
 }
 
-.island-path-hero > img:first-child {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.island-path-hero h1 {
+.island-path-tile h2 {
   position: absolute;
-  left: 50%;
-  bottom: 0.8rem;
-  transform: translateX(-50%);
+  z-index: 2;
+  top: 0.7rem;
+  left: 0.7rem;
+  transform: none;
   margin: 0;
-  padding: 0.3rem 1rem;
+  padding: 0.22rem 0.85rem;
   border: 2px solid #e0b15a;
   border-radius: 999px;
-  background: rgba(255, 248, 234, 0.94);
+  background: #fff8ea;
   color: #3f2a1c;
-  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-size: 1.05rem;
 }
 
 .island-path-tools {
@@ -269,89 +240,48 @@ main.shell.play-shell.island-shell {
 }
 
 .island-trail {
-  position: relative;
-  display: grid;
-  gap: 1.15rem;
-  margin: 0;
-  padding: 1.4rem 0.8rem 2.4rem;
-  list-style: none;
-  overflow: hidden;
-  border: 3px solid #e0b15a;
-  border-radius: 1.4rem;
-  background:
-    radial-gradient(circle at 18% 12%, rgba(255, 231, 168, 0.22), transparent 26%),
-    radial-gradient(circle at 82% 30%, rgba(255, 248, 234, 0.12), transparent 24%),
-    linear-gradient(180deg, #7eb8b0 0%, #2f8f96 38%, #1c5e68 100%);
-}
-
-.island-trail::before {
-  content: "";
-  position: absolute;
-  top: 1.6rem;
-  bottom: 1.6rem;
-  left: 50%;
-  width: 1.35rem;
-  transform: translateX(-50%);
-  border-radius: 999px;
-  background:
-    repeating-linear-gradient(
-      180deg,
-      #f6e6bf 0 0.95rem,
-      #e0c48a 0.95rem 1.28rem
-    );
-  box-shadow: 0 0 0 4px rgba(255, 248, 234, 0.22);
-}
-
-.island-trail-group {
-  position: relative;
-  z-index: 1;
   display: grid;
   gap: 0.85rem;
+  margin: 0.8rem 0 0;
 }
 
-.island-trail-group h2 {
-  justify-self: center;
-  margin: 0;
-  padding: 0.22rem 0.85rem;
-  border: 2px solid #e0b15a;
-  border-radius: 999px;
-  background: rgba(255, 248, 234, 0.94);
-  color: #3f2a1c;
-  font-size: 1.05rem;
+.island-path-tile {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 3px solid #e0b15a;
+  border-radius: 1.4rem;
+  background-color: #2f8f96;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-shadow: 0 14px 32px rgba(28, 63, 70, 0.16);
 }
 
 .island-trail-nodes {
-  display: grid;
-  gap: 1rem;
+  position: absolute;
+  inset: 0;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .island-trail-nodes li {
-  width: 7.4rem;
+  position: absolute;
+  width: min(8.2rem, 24%);
+  transform: translate(-50%, -50%);
 }
 
-.island-trail-nodes li:nth-child(3n + 1) {
-  justify-self: start;
-  margin-left: 8%;
-}
-
-.island-trail-nodes li:nth-child(3n + 2) {
-  justify-self: center;
-}
-
-.island-trail-nodes li:nth-child(3n + 3) {
-  justify-self: end;
-  margin-right: 8%;
-}
-
-.path-stone {
+.path-stone.path-node,
+.path-stone.path-node.open,
+.path-stone.path-node.lit,
+.path-stone.path-node.current,
+.path-stone.path-node.locked {
   display: grid;
   justify-items: center;
-  gap: 0.28rem;
+  gap: 0.18rem;
   width: 100%;
-  min-height: 6.4rem;
+  min-height: 5.6rem;
   padding: 0;
   border: 0;
   background: transparent;
@@ -359,13 +289,16 @@ main.shell.play-shell.island-shell {
   text-align: center;
   font: inherit;
   cursor: pointer;
+  box-shadow: none;
+  opacity: 1;
+  filter: none;
 }
 
 .path-stone-disk {
   display: grid;
   place-items: center;
-  width: 4.5rem;
-  height: 4.5rem;
+  width: 3.6rem;
+  height: 3.6rem;
   border: 3px solid #e0b15a;
   border-radius: 50%;
   background:
@@ -396,7 +329,7 @@ main.shell.play-shell.island-shell {
   background: #f0c14d;
 }
 
-.path-stone.locked {
+.path-stone.locked .path-stone-disk {
   opacity: 0.62;
   filter: grayscale(0.25);
 }
@@ -405,8 +338,10 @@ main.shell.play-shell.island-shell {
   display: grid;
   gap: 0.05rem;
   padding: 0.18rem 0.4rem;
+  border: 1px solid rgba(224, 177, 90, 0.7);
   border-radius: 0.7rem;
-  background: rgba(255, 248, 234, 0.92);
+  background: #fff8ea;
+  box-shadow: 0 4px 10px rgba(28, 63, 70, 0.18);
 }
 
 .path-stone .node-type,
@@ -424,47 +359,22 @@ main.shell.play-shell.island-shell {
   position: absolute;
   right: 1rem;
   bottom: 0.4rem;
-  width: min(8.5rem, 22vw);
+  z-index: 2;
+  width: min(7.5rem, 18vw);
   height: auto;
   pointer-events: none;
 }
 
 @media (max-width: 52rem) {
   .world-shell .story-chrome {
-    position: relative;
-    padding: 0.7rem 0.7rem 0.35rem;
-  }
-
-  .world-map-scene {
-    min-height: 0;
-  }
-
-  .world-map-canvas {
-    min-height: 0;
-    height: auto;
-    aspect-ratio: 16 / 9;
-  }
-
-  .world-map-art {
-    height: auto;
-    object-fit: contain;
-    object-position: center;
-  }
-
-  .map-dock,
-  .world-shell .map-pip-line:not(.visually-quiet) {
-    position: static;
-    transform: none;
-    left: auto;
-    bottom: auto;
+    padding: 0.7rem 0.7rem 0.45rem;
   }
 
   .map-dock {
     padding: 0.7rem 0.7rem 0.2rem;
   }
 
-  .island-nameplate,
-  .harbor-marker {
+  .island-nameplate {
     min-height: 1.55rem;
     padding: 0.08rem 0.38rem;
     font-size: 0.62rem;
@@ -487,11 +397,6 @@ main.shell.play-shell.island-shell {
     font-size: 0.78rem;
   }
 
-  .harbor-marker {
-    left: 1%;
-    bottom: 3%;
-  }
-
   [data-testid="island-sound-shore"] {
     --label-left: 38% !important;
     --label-top: 52% !important;
@@ -512,19 +417,16 @@ main.shell.play-shell.island-shell {
     --label-top: 62% !important;
   }
 
-  .map-dock {
-    bottom: 0.45rem;
+  .island-trail-nodes li {
+    width: min(7.2rem, 30%);
   }
 
-  .island-trail-nodes li,
-  .island-trail-nodes li:nth-child(3n + 1),
-  .island-trail-nodes li:nth-child(3n + 2),
-  .island-trail-nodes li:nth-child(3n + 3) {
-    width: 6.6rem;
-    margin: 0;
+  .path-stone.path-node {
+    min-height: 5.4rem;
   }
 
-  .island-trail::before {
-    left: 50%;
+  .path-stone-disk {
+    width: 3.4rem;
+    height: 3.4rem;
   }
 }

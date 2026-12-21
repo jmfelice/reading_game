@@ -101,15 +101,6 @@ export function WorldMap({
         })}
 
         <button
-          className="harbor-marker"
-          type="button"
-          data-testid="island-home-harbor"
-          onClick={onOpenHarbor}
-        >
-          Home Harbor
-        </button>
-
-        <button
           className="pip-marker"
           type="button"
           aria-label="Hear Pip"
@@ -136,6 +127,9 @@ export function WorldMap({
             Hear Pip
           </button>
         ) : null}
+        <button type="button" data-testid="island-home-harbor" onClick={onOpenHarbor}>
+          Home Harbor
+        </button>
         <button type="button" data-testid="open-book-pages" onClick={onOpenBookPages}>
           Keeper’s Book
         </button>

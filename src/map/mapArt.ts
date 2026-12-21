@@ -11,6 +11,63 @@ import homeHarbor from '../assets/map/island-home-harbor.jpg'
 export const WORLD_MAP_SCENE = worldMapScene
 export const PIP_FOX = pipFox
 
+export const ISLAND_PATH_WAYPOINTS: Record<string, [number, number][]> = {
+  'letter-lagoon': [
+    [50, 78],
+    [38, 68],
+    [30, 58],
+    [42, 48],
+    [56, 40],
+    [48, 30],
+  ],
+  'sound-shore': [
+    [52, 78],
+    [46, 68],
+    [40, 58],
+    [50, 48],
+    [58, 38],
+    [50, 28],
+  ],
+  'blend-bay': [
+    [50, 78],
+    [40, 68],
+    [34, 58],
+    [46, 48],
+    [58, 38],
+    [50, 28],
+  ],
+  'story-grove': [
+    [50, 78],
+    [42, 68],
+    [36, 58],
+    [50, 48],
+    [60, 38],
+    [50, 28],
+  ],
+  'evidence-ridge': [
+    [50, 78],
+    [46, 68],
+    [42, 58],
+    [50, 48],
+    [56, 38],
+    [50, 28],
+  ],
+  'theme-peak': [
+    [50, 78],
+    [44, 68],
+    [38, 58],
+    [48, 48],
+    [56, 38],
+    [50, 26],
+  ],
+  'home-harbor': [
+    [52, 78],
+    [46, 62],
+    [54, 48],
+    [48, 34],
+  ],
+}
+
 export const ISLAND_PATH_ART: Record<string, string> = {
   'letter-lagoon': letterLagoon,
   'sound-shore': soundShore,

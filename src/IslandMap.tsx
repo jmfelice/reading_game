@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type CSSProperties } from 'react'
 import {
   CHALLENGE_TYPE_LABELS,
   islandById,
@@ -12,7 +12,7 @@ import { type ChildSave } from './profile.ts'
 import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
 import { speakText, stopSpeaking } from './speech.ts'
-import { ISLAND_PATH_ART, PIP_FOX } from './map/mapArt.ts'
+import { ISLAND_PATH_ART, ISLAND_PATH_WAYPOINTS, PIP_FOX } from './map/mapArt.ts'
 import './map/map.css'
 
 type IslandMapProps = {
@@ -50,6 +50,16 @@ function groupPathNodes(nodes: ChallengeRecord[]): { key: string; title: string 
   }
 
   return groups
+}
+
+function waypointFor(islandId: string, index: number, count: number): [number, number] {
+  const points = ISLAND_PATH_WAYPOINTS[islandId] ?? ISLAND_PATH_WAYPOINTS['blend-bay']
+  if (count <= 1) {
+    return points[Math.floor(points.length / 2)] ?? [50, 55]
+  }
+
+  const slot = Math.round((index / (count - 1)) * (points.length - 1))
+  return points[slot] ?? [50, 55]
 }
 
 export function IslandMap({
@@ -99,11 +109,7 @@ export function IslandMap({
 
   return (
     <section className="island-path-scene" aria-labelledby="island-heading" data-testid="island-map">
-      <div className="island-path-hero">
-        <img src={pathArt} alt="" />
-        <h1 id="island-heading">{heading}</h1>
-        <img className="island-pip-figure" src={PIP_FOX} alt="Pip holding a lantern" />
-      </div>
+      <h1 id="island-heading">{heading}</h1>
 
       <div className="island-path-tools">
         <button className="island-back" type="button" onClick={onBackToWorld}>
@@ -124,16 +130,27 @@ export function IslandMap({
         <p className="empty-note">This path has no sample challenges yet.</p>
       ) : (
         <div className="island-trail" data-testid="challenge-path">
-          {groups.map((group) => (
-            <section className="island-trail-group path-group" key={group.key}>
+          {groups.map((group, groupIndex) => (
+            <section
+              className="island-path-tile island-trail-group path-group"
+              key={group.key}
+              style={{ backgroundImage: `url(${pathArt})` }}
+            >
+              {groupIndex === 0 ? (
+                <img className="island-pip-figure" src={PIP_FOX} alt="Pip holding a lantern" />
+              ) : null}
               {group.title ? <h2>{group.title}</h2> : null}
               <ol className="island-trail-nodes">
-                {group.nodes.map((challenge) => {
+                {group.nodes.map((challenge, nodeIndex) => {
                   const status = nodeStatus(pack, child, challenge)
                   const story = storyById(pack, challenge.storyId)
                   const current = child.progress.currentMapNode === challenge.id
+                  const [left, top] = waypointFor(islandId, nodeIndex, group.nodes.length)
                   return (
-                    <li key={challenge.id}>
+                    <li
+                      key={challenge.id}
+                      style={{ left: `${left}%`, top: `${top}%` } as CSSProperties}
+                    >
                       <button
                         ref={challenge.id === focusId ? currentNodeRef : undefined}
                         className={['path-stone', 'path-node', status, current ? 'current' : '']
