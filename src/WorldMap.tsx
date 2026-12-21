@@ -2,6 +2,7 @@ import type { ContentPack } from './content.ts'
 import { isIslandOpen } from './unlocks.ts'
 import { pipWorldLine } from './story.ts'
 import { useEffect } from 'react'
+import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
 import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { RewardShelf } from './RewardShelf.tsx'
@@ -46,7 +47,10 @@ export function WorldMap({
           <p className="eyebrow">World map</p>
           <h1 id="world-heading">Lantern Isles</h1>
           <p className="lede map-lede">
-            {avatar.glyph} {child.nickname} · {GRADE_LABELS[child.grade]}
+            <span className="portrait-inline">
+              <AvatarPortrait avatar={child.avatar} size={28} title={avatar.label} />
+            </span>
+            {child.nickname} · {GRADE_LABELS[child.grade]}
           </p>
         </div>
         <div className="header-actions">

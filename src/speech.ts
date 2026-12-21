@@ -12,6 +12,7 @@ type SettingsListener = (settings: SpeechSettings) => void
 let muted = false
 let captionsOn = true
 let currentCaption = ''
+let lastSpoken = ''
 let settingsLoaded = false
 let silentTimer = 0
 let passageRun = 0
@@ -85,6 +86,9 @@ function notifyCaption() {
 function showCaption(text: string) {
   loadSettings()
   currentCaption = text.trim()
+  if (currentCaption) {
+    lastSpoken = currentCaption
+  }
   notifyCaption()
 }
 
@@ -311,6 +315,14 @@ export function speakPassage(
 export function clearCaption() {
   currentCaption = ''
   notifyCaption()
+}
+
+export function lastSpokenText(): string {
+  return lastSpoken
+}
+
+export function replayLastSpoken(fallback = 'Lantern Isles') {
+  speakText(lastSpoken || fallback)
 }
 
 export function stopSpeaking() {

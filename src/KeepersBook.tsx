@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { keepersBookOpening } from './story.ts'
+import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import { avatarById, type ChildSave } from './profile.ts'
 import { speakText, stopSpeaking } from './speech.ts'
 
@@ -26,8 +27,8 @@ export function KeepersBook({ child, onContinue }: KeepersBookProps) {
     <section className="panel book-panel" aria-labelledby="book-heading" data-testid="keepers-book">
       <p className="eyebrow">Keeper’s Book</p>
       <h1 id="book-heading">
-        <span className="home-avatar" aria-hidden="true">
-          {avatar.glyph}
+        <span className="home-avatar portrait-inline">
+          <AvatarPortrait avatar={child.avatar} size={42} title={avatar.label} />
         </span>
         A page for {child.nickname}
       </h1>

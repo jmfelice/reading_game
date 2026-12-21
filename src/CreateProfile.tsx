@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import {
   AVATARS,
   GRADES,
@@ -81,9 +82,7 @@ export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
                 aria-pressed={option.id === avatar}
                 onClick={() => setAvatar(option.id)}
               >
-                <span className="glyph" aria-hidden="true">
-                  {option.glyph}
-                </span>
+                <AvatarPortrait avatar={option.id} size={48} title={option.label} />
                 <span>{option.label}</span>
               </button>
             ))}

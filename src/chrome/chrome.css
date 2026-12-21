@@ -1,0 +1,244 @@
+.story-chrome {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0 0 1.15rem;
+}
+
+.story-chrome-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.2fr);
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.story-chrome-story .story-chrome-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.story-chrome-left,
+.story-chrome-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.story-chrome-right {
+  justify-content: flex-end;
+}
+
+.story-chrome-story .story-chrome-right {
+  flex-wrap: nowrap;
+}
+
+.child-chip,
+.lantern-meter,
+.star-count-chip,
+.title-banner {
+  background: rgba(255, 248, 234, 0.94);
+  border: 2px solid #e0b15a;
+  box-shadow: 0 8px 18px rgba(28, 63, 70, 0.16);
+}
+
+.child-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 3.6rem;
+  padding: 0.3rem 0.85rem 0.3rem 0.3rem;
+  border-radius: 999px;
+}
+
+.child-chip-portrait,
+.avatar-portrait {
+  display: block;
+  border-radius: 50%;
+}
+
+.child-chip-portrait {
+  padding: 0.12rem;
+  border-radius: 50%;
+  background: #f0c14d;
+}
+
+.child-chip-copy {
+  display: grid;
+  line-height: 1.1;
+}
+
+.child-chip-copy strong {
+  font-family: "Fraunces", serif;
+  font-size: 1.2rem;
+  color: #234850;
+}
+
+.child-chip-stars {
+  color: #b8860b;
+  font-weight: 800;
+}
+
+.title-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.5rem;
+  padding: 0.45rem 1.3rem;
+  border-radius: 0.4rem 1.4rem 0.4rem 1.4rem;
+  background:
+    linear-gradient(180deg, #fff6df 0%, #f3e0b4 100%);
+}
+
+.title-banner-text {
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  color: #5a3b22;
+  letter-spacing: 0.01em;
+}
+
+.title-banner-leaf {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.title-banner-leaf.flip {
+  transform: scaleX(-1);
+}
+
+.lantern-meter {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 3.6rem;
+  padding: 0.35rem 0.8rem 0.35rem 0.4rem;
+  border-radius: 1.1rem;
+}
+
+.lantern-meter.compact {
+  min-width: 9.5rem;
+}
+
+.lantern-meter-copy {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 7.5rem;
+}
+
+.lantern-meter-label,
+.lantern-meter-count {
+  color: #3d6d74;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.lantern-meter-track {
+  height: 0.7rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #ead9b4;
+}
+
+.lantern-meter-track span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #f0c14d, #ffe7a8);
+}
+
+.lantern-meter-stars,
+.story-stars {
+  display: flex;
+  gap: 0.12rem;
+  color: #d7c39a;
+  letter-spacing: 0.02em;
+}
+
+.story-stars {
+  min-height: 2.6rem;
+  align-items: center;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(28, 63, 70, 0.28);
+  font-size: 1.25rem;
+}
+
+.star-on {
+  color: #f0c14d;
+  text-shadow: 0 0 8px rgba(240, 193, 77, 0.7);
+}
+
+.star-off {
+  color: #cbb892;
+}
+
+.star-count-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.8rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  color: #234850;
+}
+
+.star-count-shell {
+  color: #c9842a;
+}
+
+.chrome-round-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  border: 2px solid #e0b15a;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.home-button {
+  background: #1c5e68;
+}
+
+.speaker-button {
+  background: #fff8ea;
+}
+
+.a11y-dock.compact {
+  margin: 0;
+}
+
+.a11y-bar {
+  flex-wrap: nowrap;
+}
+
+.a11y-toggle {
+  min-height: 2.7rem;
+  min-width: 2.7rem;
+  padding: 0.4rem 0.7rem;
+  border: 2px solid #e0b15a;
+  border-radius: 999px;
+  background: rgba(255, 248, 234, 0.92);
+  color: #1c5e68;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.a11y-toggle[aria-pressed="true"] {
+  background: #1c5e68;
+  color: #fff8ea;
+}
+
+@media (max-width: 52rem) {
+  .story-chrome-bar {
+    grid-template-columns: 1fr;
+    justify-items: stretch;
+  }
+
+  .story-chrome-left,
+  .story-chrome-right {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

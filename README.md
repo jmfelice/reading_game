@@ -28,7 +28,7 @@ A grown-up can open **Family reading** from the child picker or the world map. T
 
 After the parent gate, a grown-up can export one child's progress as a file and delete that child's save. Deleting one child leaves the other children on the device.
 
-Lantern Isles has no ads and no child accounts. A child uses a nickname, a picture, and a grade. Mute and captions sit at the top of the game. Read-aloud still works for kindergarten listen-along, and captions can show the spoken words when sound is muted.
+Lantern Isles has no ads and no child accounts. A child uses a nickname, a picture, and a grade. Mute and captions sit with the story chrome on every screen. Read-aloud still works for kindergarten listen-along, and captions can show the spoken words when sound is muted.
 
 ## Map and session loop
 

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { AccessibilityBar } from './AccessibilityBar.tsx'
 import { ChallengeScreen } from './challenges/ChallengeScreen.tsx'
+import { StoryChrome, type ChromeLayout } from './chrome/StoryChrome.tsx'
 import type { ChallengePlayDetails } from './scoring.ts'
 import { CreateProfile } from './CreateProfile.tsx'
 import { IslandMap } from './IslandMap.tsx'
@@ -44,7 +44,7 @@ import {
   isLibraryOpen,
   withRecomputedUnlocks,
 } from './unlocks.ts'
-import { stopSpeaking } from './speech.ts'
+import { replayLastSpoken, stopSpeaking } from './speech.ts'
 import { WorldMap } from './WorldMap.tsx'
 import './App.css'
 
@@ -416,9 +416,75 @@ function App() {
     await handleReturnFromResult()
   }
 
+  const chromeChild = screen === 'play' ? activeChild : null
+  const chromeLayout: ChromeLayout =
+    screen === 'parent-gate' || screen === 'parent-view'
+      ? 'family'
+      : screen === 'play' && (playView.kind === 'challenge' || playView.kind === 'result')
+        ? 'story'
+        : screen === 'play'
+          ? 'map'
+          : 'picker'
+
+  const chromeTitle =
+    screen === 'play' && playView.kind === 'island' && pack
+      ? (islandById(pack, playView.islandId)?.name ?? 'Lantern Isles')
+      : screen === 'play' && playView.kind === 'harbor'
+        ? 'Home Harbor'
+        : 'Lantern Isles'
+
+  function handleChromeHome() {
+    if (screen !== 'play') {
+      return
+    }
+
+    if (playView.kind === 'challenge') {
+      void finishChallenge('leave')
+      return
+    }
+
+    if (playView.kind === 'result') {
+      void handleReturnFromResult()
+      return
+    }
+
+    if (playView.kind === 'stop') {
+      setPlayView(playView.returnTo)
+      return
+    }
+
+    if (playView.kind === 'island' || playView.kind === 'harbor' || playView.kind === 'book-pages') {
+      void handleBackToWorld()
+      return
+    }
+
+    if (playView.kind === 'keepers-book' || playView.kind === 'world') {
+      handleSwitchChild()
+    }
+  }
+
+  const showChromeHome =
+    screen === 'play' &&
+    (playView.kind === 'challenge' ||
+      playView.kind === 'result' ||
+      playView.kind === 'stop' ||
+      playView.kind === 'island' ||
+      playView.kind === 'harbor' ||
+      playView.kind === 'book-pages' ||
+      playView.kind === 'keepers-book')
+
   return (
     <main className={screen === 'play' || screen === 'parent-view' ? 'shell play-shell' : 'shell'}>
-      {screen === 'loading' ? null : <AccessibilityBar />}
+      {screen === 'loading' ? null : (
+        <StoryChrome
+          layout={chromeLayout}
+          child={chromeChild}
+          title={chromeTitle}
+          onHome={showChromeHome ? handleChromeHome : undefined}
+          homeLabel={playView.kind === 'challenge' || playView.kind === 'result' ? 'Back to the map' : 'Home'}
+          onSpeak={() => replayLastSpoken(chromeTitle)}
+        />
+      )}
       {screen === 'loading' ? (
         <p className="status" role="status">
           Opening the Keeper’s Book…

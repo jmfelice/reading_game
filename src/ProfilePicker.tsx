@@ -1,3 +1,4 @@
+import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import { SAFETY_NOTE } from './familyExport.ts'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
 
@@ -36,9 +37,7 @@ export function ProfilePicker({
                   data-testid={`pick-child-${child.nickname}`}
                   onClick={() => onPickChild(child.id)}
                 >
-                  <span className="glyph" aria-hidden="true">
-                    {avatar.glyph}
-                  </span>
+                  <AvatarPortrait avatar={child.avatar} size={52} title={avatar.label} />
                   <span className="profile-copy">
                     <strong>{child.nickname}</strong>
                     <span>{GRADE_LABELS[child.grade]}</span>

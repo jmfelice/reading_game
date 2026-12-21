@@ -8,6 +8,7 @@ import {
   type ChallengeRecord,
   type ContentPack,
 } from './content.ts'
+import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import { avatarById, type ChildSave } from './profile.ts'
 import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
@@ -104,7 +105,10 @@ export function IslandMap({
           <p className="eyebrow">{islandId === 'home-harbor' ? 'Harbor' : 'Island path'}</p>
           <h1 id="island-heading">{heading}</h1>
           <p className="lede map-lede">
-            {avatar.glyph} {child.nickname}
+            <span className="portrait-inline">
+              <AvatarPortrait avatar={child.avatar} size={28} title={avatar.label} />
+            </span>
+            {child.nickname}
           </p>
         </div>
         <button className="secondary" type="button" onClick={onBackToWorld}>

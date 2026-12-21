@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { ContentPack } from './content.ts'
 import { exportFilename, childProgressExport, SAFETY_NOTE } from './familyExport.ts'
+import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import { avatarById, type ChildSave } from './profile.ts'
 import {
   familyReports,
@@ -108,7 +109,11 @@ export function ParentView({ pack, childrenSaves, onClose, onDeleteChild }: Pare
               >
                 <header>
                   <h2>
-                    {avatar ? <span aria-hidden="true">{avatar.glyph} </span> : null}
+                    {child ? (
+                      <span className="portrait-inline">
+                        <AvatarPortrait avatar={child.avatar} size={36} title={avatar?.label} />
+                      </span>
+                    ) : null}
                     {report.nickname}
                   </h2>
                   <p>
