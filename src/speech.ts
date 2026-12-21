@@ -210,13 +210,13 @@ function playWordSteps(
   step()
 }
 
-export function speakText(text: string) {
+export function speakText(text: string, caption = text) {
   const spoken = text.trim()
   if (!spoken) {
     return
   }
 
-  showCaption(spoken)
+  showCaption(caption.trim() || spoken)
   loadSettings()
   clearSilentTimer()
 

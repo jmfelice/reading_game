@@ -69,6 +69,11 @@ body {
   min-height: 100svh;
 }
 
+body:has(.reading-shell) {
+  background-image: none;
+  background-color: #2f8f96;
+}
+
 #root {
   min-height: 100svh;
 }

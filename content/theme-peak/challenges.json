@@ -2,92 +2,49 @@
   "solYear": 2024,
   "records": [
     {
-      "id": "challenge-5-p1-sound-trail",
+      "id": "challenge-5-p1-words-falling",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p1-why-the-isles-need-keepers",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 1,
       "cluster": 1,
-      "mapNodeId": "node-5-p1-sound-trail",
+      "mapNodeId": "node-5-p1-words-falling",
       "orderOnPath": 1,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [],
         "opensNodes": [
           "challenge-5-p1-page-read"
         ],
-        "notes": "First node on Theme Peak is open."
+        "notes": "First node on this island is Words Falling."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p1-trail-keepers",
-            "task": "Use the suffix -ers to read the word.",
-            "target": "keepers",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "keep-ers-0",
-                "label": "keep-ers",
-                "correct": true
-              },
-              {
-                "id": "kee-pers-1",
-                "label": "kee-pers",
-                "correct": false
-              },
-              {
-                "id": "k-eepers-2",
-                "label": "k-eepers",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p1-trail-theme",
-            "task": "Read the Greek-rooted word and name its meaning.",
-            "target": "theme",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "theme-0",
-                "label": "theme",
-                "correct": true
-              },
-              {
-                "id": "them-1",
-                "label": "them",
-                "correct": false
-              },
-              {
-                "id": "these-2",
-                "label": "these",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "faintly",
+          "theme",
+          "keepers",
+          "meaning"
         ]
       }
     },
@@ -127,7 +84,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p1-sound-trail"
+          "challenge-5-p1-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p1-word-chest",
@@ -228,6 +185,11 @@
               "id": "wrong",
               "label": "blinding",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -251,6 +213,11 @@
             {
               "id": "wrong",
               "label": "map color",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -276,6 +243,11 @@
               "id": "wrong",
               "label": "empty bowls only",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -299,6 +271,11 @@
             {
               "id": "wrong",
               "label": "oil smell",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -496,31 +473,157 @@
       }
     },
     {
-      "id": "challenge-5-p2-sound-trail",
+      "id": "challenge-5-p1-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p1-why-the-isles-need-keepers",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-5-p1-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p1-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "First node on Theme Peak is open."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p1-trail-keepers",
+            "task": "Use the suffix -ers to read the word.",
+            "target": "keepers",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "keep-ers-0",
+                "label": "keep-ers",
+                "correct": true
+              },
+              {
+                "id": "kee-pers-1",
+                "label": "kee-pers",
+                "correct": false
+              },
+              {
+                "id": "k-eepers-2",
+                "label": "k-eepers",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p1-trail-theme",
+            "task": "Read the Greek-rooted word and name its meaning.",
+            "target": "theme",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "theme-0",
+                "label": "theme",
+                "correct": true
+              },
+              {
+                "id": "them-1",
+                "label": "them",
+                "correct": false
+              },
+              {
+                "id": "these-2",
+                "label": "these",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p1-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Pip put the lantern on a flat stone and waited while the child read.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Pip hid the lantern and left the child alone.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child finished the page without Pip waiting.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p2-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p2-greek-and-latin-on-the-peak",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 2,
       "cluster": 1,
-      "mapNodeId": "node-5-p2-sound-trail",
-      "orderOnPath": 6,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p2-words-falling",
+      "orderOnPath": 7,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -532,58 +635,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p2-trail-transport",
-            "task": "Use the Latin root port, which means carry.",
-            "target": "transport",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "trans-port-0",
-                "label": "trans-port",
-                "correct": true
-              },
-              {
-                "id": "tran-sport-1",
-                "label": "tran-sport",
-                "correct": false
-              },
-              {
-                "id": "tra-nsport-2",
-                "label": "tra-nsport",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p2-trail-predict",
-            "task": "Use the Latin root dict, which means say.",
-            "target": "predict",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "pre-dict-0",
-                "label": "pre-dict",
-                "correct": true
-              },
-              {
-                "id": "pred-ict-1",
-                "label": "pred-ict",
-                "correct": false
-              },
-              {
-                "id": "predi-ct-2",
-                "label": "predi-ct",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "transport",
+          "predict",
+          "structure",
+          "contradict"
         ]
       }
     },
@@ -598,7 +654,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-5-p2-page-read",
-      "orderOnPath": 7,
+      "orderOnPath": 8,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -625,7 +681,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p2-sound-trail"
+          "challenge-5-p2-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p2-word-chest",
@@ -681,7 +737,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-5-p2-word-chest",
-      "orderOnPath": 8,
+      "orderOnPath": 9,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -726,6 +782,11 @@
               "id": "wrong",
               "label": "hide",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -749,6 +810,11 @@
             {
               "id": "wrong",
               "label": "never",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -774,6 +840,11 @@
               "id": "wrong",
               "label": "erased",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -797,6 +868,11 @@
             {
               "id": "wrong",
               "label": "under",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -823,7 +899,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-5-p2-meaning-check",
-      "orderOnPath": 9,
+      "orderOnPath": 10,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -963,7 +1039,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-5-p2-glow-read",
-      "orderOnPath": 10,
+      "orderOnPath": 11,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -994,31 +1070,157 @@
       }
     },
     {
-      "id": "challenge-5-p3-sound-trail",
+      "id": "challenge-5-p2-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p2-greek-and-latin-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-5-p2-sound-trail",
+      "orderOnPath": 12,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p2-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p2-trail-transport",
+            "task": "Use the Latin root port, which means carry.",
+            "target": "transport",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "trans-port-0",
+                "label": "trans-port",
+                "correct": true
+              },
+              {
+                "id": "tran-sport-1",
+                "label": "tran-sport",
+                "correct": false
+              },
+              {
+                "id": "tra-nsport-2",
+                "label": "tra-nsport",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p2-trail-predict",
+            "task": "Use the Latin root dict, which means say.",
+            "target": "predict",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "pre-dict-0",
+                "label": "pre-dict",
+                "correct": true
+              },
+              {
+                "id": "pred-ict-1",
+                "label": "pred-ict",
+                "correct": false
+              },
+              {
+                "id": "predi-ct-2",
+                "label": "predi-ct",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p2-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Peak pages use long words built from Greek and Latin parts.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Peak pages use only short words with no parts.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Greek and Latin parts are not used on the peak.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p3-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p3-the-keeper-who-changed",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 3,
       "cluster": 1,
-      "mapNodeId": "node-5-p3-sound-trail",
-      "orderOnPath": 11,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p3-words-falling",
+      "orderOnPath": 13,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -1030,58 +1232,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p3-trail-resisted",
-            "task": "Use the suffix -ed to read the word.",
-            "target": "resisted",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "resist-ed-0",
-                "label": "resist-ed",
-                "correct": true
-              },
-              {
-                "id": "resi-sted-1",
-                "label": "resi-sted",
-                "correct": false
-              },
-              {
-                "id": "re-sisted-2",
-                "label": "re-sisted",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p3-trail-quoted",
-            "task": "Use the suffix -ed to read the word.",
-            "target": "quoted",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "quot-ed-0",
-                "label": "quot-ed",
-                "correct": true
-              },
-              {
-                "id": "quo-ted-1",
-                "label": "quo-ted",
-                "correct": false
-              },
-              {
-                "id": "q-uoted-2",
-                "label": "q-uoted",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "resisted",
+          "quoted",
+          "plot",
+          "theme"
         ]
       }
     },
@@ -1096,7 +1251,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-5-p3-page-read",
-      "orderOnPath": 12,
+      "orderOnPath": 14,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -1121,7 +1276,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p3-sound-trail"
+          "challenge-5-p3-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p3-word-chest",
@@ -1177,7 +1332,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-5-p3-word-chest",
-      "orderOnPath": 13,
+      "orderOnPath": 15,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -1222,6 +1377,11 @@
               "id": "wrong",
               "label": "enjoyed",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1245,6 +1405,11 @@
             {
               "id": "wrong",
               "label": "invented",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1270,6 +1435,11 @@
               "id": "wrong",
               "label": "cover",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1293,6 +1463,11 @@
             {
               "id": "wrong",
               "label": "oil price",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1319,7 +1494,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-5-p3-meaning-check",
-      "orderOnPath": 14,
+      "orderOnPath": 16,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -1460,7 +1635,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-5-p3-glow-read",
-      "orderOnPath": 15,
+      "orderOnPath": 17,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -1491,31 +1666,157 @@
       }
     },
     {
-      "id": "challenge-5-p4-sound-trail",
+      "id": "challenge-5-p3-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p3-the-keeper-who-changed",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-5-p3-sound-trail",
+      "orderOnPath": 18,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p3-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p3-trail-resisted",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "resisted",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "resist-ed-0",
+                "label": "resist-ed",
+                "correct": true
+              },
+              {
+                "id": "resi-sted-1",
+                "label": "resi-sted",
+                "correct": false
+              },
+              {
+                "id": "re-sisted-2",
+                "label": "re-sisted",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p3-trail-quoted",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "quoted",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "quot-ed-0",
+                "label": "quot-ed",
+                "correct": true
+              },
+              {
+                "id": "quo-ted-1",
+                "label": "quo-ted",
+                "correct": false
+              },
+              {
+                "id": "q-uoted-2",
+                "label": "q-uoted",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p3-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee could repeat the last sentence but could not say what a tale was about.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee could explain every tale after one fast read.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee never finished a page.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p4-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p4-reasons-and-evidence",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 4,
       "cluster": 1,
-      "mapNodeId": "node-5-p4-sound-trail",
-      "orderOnPath": 16,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p4-words-falling",
+      "orderOnPath": 19,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -1527,58 +1828,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p4-trail-structure",
-            "task": "Use the Latin root struct, which means build.",
-            "target": "structure",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "struct-ure-0",
-                "label": "struct-ure",
-                "correct": true
-              },
-              {
-                "id": "struc-ture-1",
-                "label": "struc-ture",
-                "correct": false
-              },
-              {
-                "id": "stru-cture-2",
-                "label": "stru-cture",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p4-trail-evidence",
-            "task": "Break evidence into syllables.",
-            "target": "evidence",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ev-i-dence-0",
-                "label": "ev-i-dence",
-                "correct": true
-              },
-              {
-                "id": "evid-ence-1",
-                "label": "evid-ence",
-                "correct": false
-              },
-              {
-                "id": "e-vidence-2",
-                "label": "e-vidence",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "claim",
+          "reason",
+          "evidence",
+          "opinion"
         ]
       }
     },
@@ -1593,7 +1847,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-5-p4-page-read",
-      "orderOnPath": 17,
+      "orderOnPath": 20,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -1620,7 +1874,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p4-sound-trail"
+          "challenge-5-p4-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p4-word-chest",
@@ -1676,7 +1930,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-5-p4-word-chest",
-      "orderOnPath": 18,
+      "orderOnPath": 21,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -1721,6 +1975,11 @@
               "id": "wrong",
               "label": "a race",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1744,6 +2003,11 @@
             {
               "id": "wrong",
               "label": "never",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1769,6 +2033,11 @@
               "id": "wrong",
               "label": "hidden",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1792,6 +2061,11 @@
             {
               "id": "wrong",
               "label": "oil measurement",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1818,7 +2092,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-5-p4-meaning-check",
-      "orderOnPath": 19,
+      "orderOnPath": 22,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -1958,7 +2232,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-5-p4-glow-read",
-      "orderOnPath": 20,
+      "orderOnPath": 23,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -1989,6 +2263,128 @@
       }
     },
     {
+      "id": "challenge-5-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p4-reasons-and-evidence",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-5-p4-sound-trail",
+      "orderOnPath": 24,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p4-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p4-trail-structure",
+            "task": "Use the Latin root struct, which means build.",
+            "target": "structure",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "struct-ure-0",
+                "label": "struct-ure",
+                "correct": true
+              },
+              {
+                "id": "struc-ture-1",
+                "label": "struc-ture",
+                "correct": false
+              },
+              {
+                "id": "stru-cture-2",
+                "label": "stru-cture",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p4-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p4-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "On Theme Peak a claim is a statement that needs support.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "A claim is a statement that needs no support.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "A claim is a picture with no words.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "challenge-5-cluster-1-review-gate",
       "kind": "challenge",
       "challengeType": "review-gate",
@@ -1999,7 +2395,7 @@
       "pageNumber": null,
       "cluster": 1,
       "mapNodeId": "node-5-cluster-1-review-gate",
-      "orderOnPath": 21,
+      "orderOnPath": 25,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",
@@ -2126,31 +2522,35 @@
       }
     },
     {
-      "id": "challenge-5-p5-sound-trail",
+      "id": "challenge-5-p5-words-falling",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p5-two-voices-on-the-peak",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 5,
       "cluster": 2,
-      "mapNodeId": "node-5-p5-sound-trail",
-      "orderOnPath": 22,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p5-words-falling",
+      "orderOnPath": 26,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -2163,58 +2563,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p5-trail-purpose",
-            "task": "Break purpose into syllables.",
-            "target": "purpose",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "pur-pose-0",
-                "label": "pur-pose",
-                "correct": true
-              },
-              {
-                "id": "purp-ose-1",
-                "label": "purp-ose",
-                "correct": false
-              },
-              {
-                "id": "pu-rpose-2",
-                "label": "pu-rpose",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p5-trail-account",
-            "task": "Break account into syllables.",
-            "target": "account",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ac-count-0",
-                "label": "ac-count",
-                "correct": true
-              },
-              {
-                "id": "acc-ount-1",
-                "label": "acc-ount",
-                "correct": false
-              },
-              {
-                "id": "a-ccount-2",
-                "label": "a-ccount",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "prize",
+          "voices",
+          "purpose",
+          "theme"
         ]
       }
     },
@@ -2229,7 +2582,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-5-p5-page-read",
-      "orderOnPath": 23,
+      "orderOnPath": 27,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2256,7 +2609,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p5-sound-trail"
+          "challenge-5-p5-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p5-word-chest",
@@ -2312,7 +2665,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-5-p5-word-chest",
-      "orderOnPath": 24,
+      "orderOnPath": 28,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -2357,6 +2710,11 @@
               "id": "wrong",
               "label": "fog",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2380,6 +2738,11 @@
             {
               "id": "wrong",
               "label": "identical",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2405,6 +2768,11 @@
               "id": "wrong",
               "label": "wicks",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2428,6 +2796,11 @@
             {
               "id": "wrong",
               "label": "race",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2454,7 +2827,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-5-p5-meaning-check",
-      "orderOnPath": 25,
+      "orderOnPath": 29,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -2594,7 +2967,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-5-p5-glow-read",
-      "orderOnPath": 26,
+      "orderOnPath": 30,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -2625,31 +2998,157 @@
       }
     },
     {
-      "id": "challenge-5-p6-sound-trail",
+      "id": "challenge-5-p5-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p5-two-voices-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-5-p5-sound-trail",
+      "orderOnPath": 31,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p5-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p5-trail-purpose",
+            "task": "Break purpose into syllables.",
+            "target": "purpose",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "pur-pose-0",
+                "label": "pur-pose",
+                "correct": true
+              },
+              {
+                "id": "purp-ose-1",
+                "label": "purp-ose",
+                "correct": false
+              },
+              {
+                "id": "pu-rpose-2",
+                "label": "pu-rpose",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p5-trail-account",
+            "task": "Break account into syllables.",
+            "target": "account",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ac-count-0",
+                "label": "ac-count",
+                "correct": true
+              },
+              {
+                "id": "acc-ount-1",
+                "label": "acc-ount",
+                "correct": false
+              },
+              {
+                "id": "a-ccount-2",
+                "label": "a-ccount",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p5-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Rhee said the race was enough, even though the lantern was still dim.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Rhee said the lantern was bright after the race.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Rhee said Pip reached the peak first.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p6-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p6-authors-purpose-on-the-peak",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 6,
       "cluster": 2,
-      "mapNodeId": "node-5-p6-sound-trail",
-      "orderOnPath": 27,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p6-words-falling",
+      "orderOnPath": 32,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -2661,58 +3160,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p6-trail-perspective",
-            "task": "Break perspective into syllables.",
-            "target": "perspective",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "per-spec-tive-0",
-                "label": "per-spec-tive",
-                "correct": true
-              },
-              {
-                "id": "pers-pective-1",
-                "label": "pers-pective",
-                "correct": false
-              },
-              {
-                "id": "pe-rspective-2",
-                "label": "pe-rspective",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p6-trail-persuades",
-            "task": "Break persuades into syllables.",
-            "target": "persuades",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "per-suades-0",
-                "label": "per-suades",
-                "correct": true
-              },
-              {
-                "id": "pers-uades-1",
-                "label": "pers-uades",
-                "correct": false
-              },
-              {
-                "id": "pe-rsuades-2",
-                "label": "pe-rsuades",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "perspective",
+          "persuades",
+          "informs",
+          "purpose"
         ]
       }
     },
@@ -2727,7 +3179,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-5-p6-page-read",
-      "orderOnPath": 28,
+      "orderOnPath": 33,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2754,7 +3206,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p6-sound-trail"
+          "challenge-5-p6-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p6-word-chest",
@@ -2810,7 +3262,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-5-p6-word-chest",
-      "orderOnPath": 29,
+      "orderOnPath": 34,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -2855,6 +3307,11 @@
               "id": "wrong",
               "label": "cover color",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2878,6 +3335,11 @@
             {
               "id": "wrong",
               "label": "forget",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2903,6 +3365,11 @@
               "id": "wrong",
               "label": "only jokes",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2926,6 +3393,11 @@
             {
               "id": "wrong",
               "label": "wick",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2952,7 +3424,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-5-p6-meaning-check",
-      "orderOnPath": 30,
+      "orderOnPath": 35,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -3092,7 +3564,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-5-p6-glow-read",
-      "orderOnPath": 31,
+      "orderOnPath": 36,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -3123,31 +3595,157 @@
       }
     },
     {
-      "id": "challenge-5-p7-sound-trail",
+      "id": "challenge-5-p6-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p6-authors-purpose-on-the-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-5-p6-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p6-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p6-trail-perspective",
+            "task": "Break perspective into syllables.",
+            "target": "perspective",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "per-spec-tive-0",
+                "label": "per-spec-tive",
+                "correct": true
+              },
+              {
+                "id": "pers-pective-1",
+                "label": "pers-pective",
+                "correct": false
+              },
+              {
+                "id": "pe-rspective-2",
+                "label": "pe-rspective",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p6-trail-persuades",
+            "task": "Break persuades into syllables.",
+            "target": "persuades",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "per-suades-0",
+                "label": "per-suades",
+                "correct": true
+              },
+              {
+                "id": "pers-uades-1",
+                "label": "pers-uades",
+                "correct": false
+              },
+              {
+                "id": "pe-rsuades-2",
+                "label": "pe-rsuades",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p6-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The last pages are meant to explain why the isles need keepers.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The last pages are meant to hide the reason for keepers.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The last pages have no purpose.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p7-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p7-tracing-the-theme",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 7,
       "cluster": 2,
-      "mapNodeId": "node-5-p7-sound-trail",
-      "orderOnPath": 32,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p7-words-falling",
+      "orderOnPath": 38,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -3159,58 +3757,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p7-trail-traced",
-            "task": "Use the suffix -ed to read the word.",
-            "target": "traced",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "trac-ed-0",
-                "label": "trac-ed",
-                "correct": true
-              },
-              {
-                "id": "tra-ced-1",
-                "label": "tra-ced",
-                "correct": false
-              },
-              {
-                "id": "t-raced-2",
-                "label": "t-raced",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p7-trail-returning",
-            "task": "Use the prefix re- and the suffix -ing.",
-            "target": "returning",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "re-turn-ing-0",
-                "label": "re-turn-ing",
-                "correct": true
-              },
-              {
-                "id": "ret-urning-1",
-                "label": "ret-urning",
-                "correct": false
-              },
-              {
-                "id": "r-eturning-2",
-                "label": "r-eturning",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "traced",
+          "theme",
+          "returning",
+          "quoted"
         ]
       }
     },
@@ -3225,7 +3776,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-5-p7-page-read",
-      "orderOnPath": 33,
+      "orderOnPath": 39,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -3250,7 +3801,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p7-sound-trail"
+          "challenge-5-p7-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p7-word-chest",
@@ -3306,7 +3857,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-5-p7-word-chest",
-      "orderOnPath": 34,
+      "orderOnPath": 40,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -3351,6 +3902,11 @@
               "id": "wrong",
               "label": "hid",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3374,6 +3930,11 @@
             {
               "id": "wrong",
               "label": "vanishing",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3399,6 +3960,11 @@
               "id": "wrong",
               "label": "never",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3422,6 +3988,11 @@
             {
               "id": "wrong",
               "label": "oil drop",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3448,7 +4019,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-5-p7-meaning-check",
-      "orderOnPath": 35,
+      "orderOnPath": 41,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -3588,7 +4159,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-5-p7-glow-read",
-      "orderOnPath": 36,
+      "orderOnPath": 42,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -3619,31 +4190,157 @@
       }
     },
     {
-      "id": "challenge-5-p8-sound-trail",
+      "id": "challenge-5-p7-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p7-tracing-the-theme",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-5-p7-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p7-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p7-trail-traced",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "traced",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "trac-ed-0",
+                "label": "trac-ed",
+                "correct": true
+              },
+              {
+                "id": "tra-ced-1",
+                "label": "tra-ced",
+                "correct": false
+              },
+              {
+                "id": "t-raced-2",
+                "label": "t-raced",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p7-trail-returning",
+            "task": "Use the prefix re- and the suffix -ing.",
+            "target": "returning",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-turn-ing-0",
+                "label": "re-turn-ing",
+                "correct": true
+              },
+              {
+                "id": "ret-urning-1",
+                "label": "ret-urning",
+                "correct": false
+              },
+              {
+                "id": "r-eturning-2",
+                "label": "r-eturning",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p7-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Earlier islands asked for marks, sounds, and blended words.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Earlier islands asked only for a race.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Letter Lagoon skipped marks and sounds.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p8-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p8-relationships-in-a-peak-text",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 8,
       "cluster": 2,
-      "mapNodeId": "node-5-p8-sound-trail",
-      "orderOnPath": 37,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p8-words-falling",
+      "orderOnPath": 44,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -3655,58 +4352,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p8-trail-relationships",
-            "task": "Break relationships into parts.",
-            "target": "relationships",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "re-la-tion-ships-0",
-                "label": "re-la-tion-ships",
-                "correct": true
-              },
-              {
-                "id": "relat-ionships-1",
-                "label": "relat-ionships",
-                "correct": false
-              },
-              {
-                "id": "re-lationships-2",
-                "label": "re-lationships",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p8-trail-sequence",
-            "task": "Break sequence into syllables.",
-            "target": "sequence",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "se-quence-0",
-                "label": "se-quence",
-                "correct": true
-              },
-              {
-                "id": "seq-uence-1",
-                "label": "seq-uence",
-                "correct": false
-              },
-              {
-                "id": "sequ-ence-2",
-                "label": "sequ-ence",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "relationships",
+          "sequence",
+          "signal",
+          "structure"
         ]
       }
     },
@@ -3721,7 +4371,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-5-p8-page-read",
-      "orderOnPath": 38,
+      "orderOnPath": 45,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -3748,7 +4398,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p8-sound-trail"
+          "challenge-5-p8-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p8-word-chest",
@@ -3804,7 +4454,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-5-p8-word-chest",
-      "orderOnPath": 39,
+      "orderOnPath": 46,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -3849,6 +4499,11 @@
               "id": "wrong",
               "label": "hide",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3872,6 +4527,11 @@
             {
               "id": "wrong",
               "label": "joke",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3897,6 +4557,11 @@
               "id": "wrong",
               "label": "silent",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3920,6 +4585,11 @@
             {
               "id": "wrong",
               "label": "lantern",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3946,7 +4616,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-5-p8-meaning-check",
-      "orderOnPath": 40,
+      "orderOnPath": 47,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -4088,7 +4758,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-5-p8-glow-read",
-      "orderOnPath": 41,
+      "orderOnPath": 48,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -4119,6 +4789,128 @@
       }
     },
     {
+      "id": "challenge-5-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p8-relationships-in-a-peak-text",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-5-p8-sound-trail",
+      "orderOnPath": 49,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p8-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p8-trail-relationships",
+            "task": "Break relationships into parts.",
+            "target": "relationships",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-la-tion-ships-0",
+                "label": "re-la-tion-ships",
+                "correct": true
+              },
+              {
+                "id": "relat-ionships-1",
+                "label": "relat-ionships",
+                "correct": false
+              },
+              {
+                "id": "re-lationships-2",
+                "label": "re-lationships",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p8-trail-sequence",
+            "task": "Break sequence into syllables.",
+            "target": "sequence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "se-quence-0",
+                "label": "se-quence",
+                "correct": true
+              },
+              {
+                "id": "seq-uence-1",
+                "label": "seq-uence",
+                "correct": false
+              },
+              {
+                "id": "sequ-ence-2",
+                "label": "sequ-ence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p8-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Ideas in a peak text connect in patterns called relationships.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Ideas in a peak text never connect.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Relationships are pictures with no ideas.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "challenge-5-cluster-2-review-gate",
       "kind": "challenge",
       "challengeType": "review-gate",
@@ -4129,7 +4921,7 @@
       "pageNumber": null,
       "cluster": 2,
       "mapNodeId": "node-5-cluster-2-review-gate",
-      "orderOnPath": 42,
+      "orderOnPath": 50,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",
@@ -4258,31 +5050,35 @@
       }
     },
     {
-      "id": "challenge-5-p9-sound-trail",
+      "id": "challenge-5-p9-words-falling",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p9-pip-asks-for-the-claim",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 9,
       "cluster": 3,
-      "mapNodeId": "node-5-p9-sound-trail",
-      "orderOnPath": 43,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p9-words-falling",
+      "orderOnPath": 51,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -4295,58 +5091,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p9-trail-supported",
-            "task": "Use the suffix -ed to read the word.",
-            "target": "supported",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "support-ed-0",
-                "label": "support-ed",
-                "correct": true
-              },
-              {
-                "id": "sup-ported-1",
-                "label": "sup-ported",
-                "correct": false
-              },
-              {
-                "id": "su-pported-2",
-                "label": "su-pported",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p9-trail-evidence",
-            "task": "Break evidence into syllables.",
-            "target": "evidence",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ev-i-dence-0",
-                "label": "ev-i-dence",
-                "correct": true
-              },
-              {
-                "id": "evid-ence-1",
-                "label": "evid-ence",
-                "correct": false
-              },
-              {
-                "id": "e-vidence-2",
-                "label": "e-vidence",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "claim",
+          "quoted",
+          "supported",
+          "evidence"
         ]
       }
     },
@@ -4361,7 +5110,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-5-p9-page-read",
-      "orderOnPath": 44,
+      "orderOnPath": 52,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -4386,7 +5135,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p9-sound-trail"
+          "challenge-5-p9-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p9-word-chest",
@@ -4442,7 +5191,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-5-p9-word-chest",
-      "orderOnPath": 45,
+      "orderOnPath": 53,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -4487,6 +5236,11 @@
               "id": "wrong",
               "label": "erase",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4510,6 +5264,11 @@
             {
               "id": "wrong",
               "label": "opposite",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4535,6 +5294,11 @@
               "id": "wrong",
               "label": "hid",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4558,6 +5322,11 @@
             {
               "id": "wrong",
               "label": "race time",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4584,7 +5353,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-5-p9-meaning-check",
-      "orderOnPath": 46,
+      "orderOnPath": 54,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -4724,7 +5493,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-5-p9-glow-read",
-      "orderOnPath": 47,
+      "orderOnPath": 55,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -4755,31 +5524,157 @@
       }
     },
     {
-      "id": "challenge-5-p10-sound-trail",
+      "id": "challenge-5-p9-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p9-pip-asks-for-the-claim",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-5-p9-sound-trail",
+      "orderOnPath": 56,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p9-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p9-trail-supported",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "supported",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "support-ed-0",
+                "label": "support-ed",
+                "correct": true
+              },
+              {
+                "id": "sup-ported-1",
+                "label": "sup-ported",
+                "correct": false
+              },
+              {
+                "id": "su-pported-2",
+                "label": "su-pported",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p9-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p9-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child said the isles need keepers who read for meaning.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child said the isles need keepers who only read fast.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child said the isles need no keepers.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p10-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p10-relighting-the-harbor",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 10,
       "cluster": 3,
-      "mapNodeId": "node-5-p10-sound-trail",
-      "orderOnPath": 48,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p10-words-falling",
+      "orderOnPath": 57,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -4791,58 +5686,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p10-trail-incomplete",
-            "task": "Use the prefix in-, which can mean not.",
-            "target": "incomplete",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "in-complete-0",
-                "label": "in-complete",
-                "correct": true
-              },
-              {
-                "id": "inc-omplete-1",
-                "label": "inc-omplete",
-                "correct": false
-              },
-              {
-                "id": "i-ncomplete-2",
-                "label": "i-ncomplete",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p10-trail-summarizing",
-            "task": "Break summarizing into parts.",
-            "target": "summarizing",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "sum-ma-riz-ing-0",
-                "label": "sum-ma-riz-ing",
-                "correct": true
-              },
-              {
-                "id": "su-mmarizing-1",
-                "label": "su-mmarizing",
-                "correct": false
-              },
-              {
-                "id": "summar-izing-2",
-                "label": "summar-izing",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "incomplete",
+          "restored",
+          "summarizing",
+          "quoting"
         ]
       }
     },
@@ -4857,7 +5705,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-5-p10-page-read",
-      "orderOnPath": 49,
+      "orderOnPath": 58,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -4884,7 +5732,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p10-sound-trail"
+          "challenge-5-p10-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p10-word-chest",
@@ -4940,7 +5788,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-5-p10-word-chest",
-      "orderOnPath": 50,
+      "orderOnPath": 59,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -4985,6 +5833,11 @@
               "id": "wrong",
               "label": "fully done",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5008,6 +5861,11 @@
             {
               "id": "wrong",
               "label": "hidden",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5033,6 +5891,11 @@
               "id": "wrong",
               "label": "skipping",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5056,6 +5919,11 @@
             {
               "id": "wrong",
               "label": "invented",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5082,7 +5950,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-5-p10-meaning-check",
-      "orderOnPath": 51,
+      "orderOnPath": 60,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -5219,7 +6087,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-5-p10-glow-read",
-      "orderOnPath": 52,
+      "orderOnPath": 61,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -5250,31 +6118,157 @@
       }
     },
     {
-      "id": "challenge-5-p11-sound-trail",
+      "id": "challenge-5-p10-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p10-relighting-the-harbor",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-5-p10-sound-trail",
+      "orderOnPath": 62,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p10-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p10-trail-incomplete",
+            "task": "Use the prefix in-, which can mean not.",
+            "target": "incomplete",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "in-complete-0",
+                "label": "in-complete",
+                "correct": true
+              },
+              {
+                "id": "inc-omplete-1",
+                "label": "inc-omplete",
+                "correct": false
+              },
+              {
+                "id": "i-ncomplete-2",
+                "label": "i-ncomplete",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p10-trail-summarizing",
+            "task": "Break summarizing into parts.",
+            "target": "summarizing",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "sum-ma-riz-ing-0",
+                "label": "sum-ma-riz-ing",
+                "correct": true
+              },
+              {
+                "id": "su-mmarizing-1",
+                "label": "su-mmarizing",
+                "correct": false
+              },
+              {
+                "id": "summar-izing-2",
+                "label": "summar-izing",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p10-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The harbor lantern is the last light on the map.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The harbor lantern is the first light on the map.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The harbor has no lantern.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p11-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p11-the-child-and-pip-descend",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 11,
       "cluster": 3,
-      "mapNodeId": "node-5-p11-sound-trail",
-      "orderOnPath": 53,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p11-words-falling",
+      "orderOnPath": 63,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -5286,58 +6280,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p11-trail-shortcut",
-            "task": "Break shortcut into syllables.",
-            "target": "shortcut",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "short-cut-0",
-                "label": "short-cut",
-                "correct": true
-              },
-              {
-                "id": "shor-tcut-1",
-                "label": "shor-tcut",
-                "correct": false
-              },
-              {
-                "id": "sho-rtcut-2",
-                "label": "sho-rtcut",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p11-trail-paused",
-            "task": "Use the suffix -ed to read the word.",
-            "target": "paused",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "paus-ed-0",
-                "label": "paus-ed",
-                "correct": true
-              },
-              {
-                "id": "pau-sed-1",
-                "label": "pau-sed",
-                "correct": false
-              },
-              {
-                "id": "pa-used-2",
-                "label": "pa-used",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "paused",
+          "shortcut",
+          "habit",
+          "quoted"
         ]
       }
     },
@@ -5352,7 +6299,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-5-p11-page-read",
-      "orderOnPath": 54,
+      "orderOnPath": 64,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -5377,7 +6324,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p11-sound-trail"
+          "challenge-5-p11-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p11-word-chest",
@@ -5433,7 +6380,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-5-p11-word-chest",
-      "orderOnPath": 55,
+      "orderOnPath": 65,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -5478,6 +6425,11 @@
               "id": "wrong",
               "label": "raced",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5501,6 +6453,11 @@
             {
               "id": "wrong",
               "label": "quoted line",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5526,6 +6483,11 @@
               "id": "wrong",
               "label": "oil bowl",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5549,6 +6511,11 @@
             {
               "id": "wrong",
               "label": "hides",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5575,7 +6542,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-5-p11-meaning-check",
-      "orderOnPath": 56,
+      "orderOnPath": 66,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -5715,7 +6682,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-5-p11-glow-read",
-      "orderOnPath": 57,
+      "orderOnPath": 67,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -5746,31 +6713,157 @@
       }
     },
     {
-      "id": "challenge-5-p12-sound-trail",
+      "id": "challenge-5-p11-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p11-the-child-and-pip-descend",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-5-p11-sound-trail",
+      "orderOnPath": 68,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p11-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p11-trail-shortcut",
+            "task": "Break shortcut into syllables.",
+            "target": "shortcut",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "short-cut-0",
+                "label": "short-cut",
+                "correct": true
+              },
+              {
+                "id": "shor-tcut-1",
+                "label": "shor-tcut",
+                "correct": false
+              },
+              {
+                "id": "sho-rtcut-2",
+                "label": "sho-rtcut",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p11-trail-paused",
+            "task": "Use the suffix -ed to read the word.",
+            "target": "paused",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "paus-ed-0",
+                "label": "paus-ed",
+                "correct": true
+              },
+              {
+                "id": "pau-sed-1",
+                "label": "pau-sed",
+                "correct": false
+              },
+              {
+                "id": "pa-used-2",
+                "label": "pa-used",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p11-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "The child paused to reread the claim and the quoted lines.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "The child paused only to rest from running.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "The child did not stop to reread.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge-5-p12-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "5",
       "island": "theme-peak",
       "storyId": "story-5-p12-lighting-theme-peak",
       "storyBeat": "theme-peak-why-keepers",
       "pageNumber": 12,
       "cluster": 3,
-      "mapNodeId": "node-5-p12-sound-trail",
-      "orderOnPath": 58,
-      "prompt": "Use a Greek or Latin word part to read the word.",
+      "mapNodeId": "node-5-p12-words-falling",
+      "orderOnPath": 69,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "5.FFR.3"
+        "5.FFR.3",
+        "5.RV.1"
       ],
       "skillIds": [
-        "skill-5-ffr-3"
+        "skill-5-ffr-3",
+        "skill-5-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -5782,58 +6875,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g5-p12-trail-restored",
-            "task": "Use the prefix re- and the suffix -ed.",
-            "target": "restored",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "re-stor-ed-0",
-                "label": "re-stor-ed",
-                "correct": true
-              },
-              {
-                "id": "res-tored-1",
-                "label": "res-tored",
-                "correct": false
-              },
-              {
-                "id": "r-estored-2",
-                "label": "r-estored",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g5-p12-trail-evidence",
-            "task": "Break evidence into syllables.",
-            "target": "evidence",
-            "solCodes": [
-              "5.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ev-i-dence-0",
-                "label": "ev-i-dence",
-                "correct": true
-              },
-              {
-                "id": "evid-ence-1",
-                "label": "evid-ence",
-                "correct": false
-              },
-              {
-                "id": "e-vidence-2",
-                "label": "e-vidence",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "trace",
+          "theme",
+          "restored",
+          "evidence"
         ]
       }
     },
@@ -5848,7 +6894,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-5-p12-page-read",
-      "orderOnPath": 59,
+      "orderOnPath": 70,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -5875,7 +6921,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-5-p12-sound-trail"
+          "challenge-5-p12-words-falling"
         ],
         "opensNodes": [
           "challenge-5-p12-word-chest",
@@ -5931,7 +6977,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-5-p12-word-chest",
-      "orderOnPath": 60,
+      "orderOnPath": 71,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -5976,6 +7022,11 @@
               "id": "wrong",
               "label": "hide",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5999,6 +7050,11 @@
             {
               "id": "wrong",
               "label": "speed only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -6024,6 +7080,11 @@
               "id": "wrong",
               "label": "torn out",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -6047,6 +7108,11 @@
             {
               "id": "wrong",
               "label": "erases",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -6073,7 +7139,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-5-p12-meaning-check",
-      "orderOnPath": 61,
+      "orderOnPath": 72,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -6215,7 +7281,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-5-p12-glow-read",
-      "orderOnPath": 62,
+      "orderOnPath": 73,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -6246,6 +7312,128 @@
       }
     },
     {
+      "id": "challenge-5-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "5",
+      "island": "theme-peak",
+      "storyId": "story-5-p12-lighting-theme-peak",
+      "storyBeat": "theme-peak-why-keepers",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-5-p12-sound-trail",
+      "orderOnPath": 74,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "5.DSR.E"
+      ],
+      "skillIds": [
+        "skill-5-dsr-e"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-5-p12-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g5-p12-trail-restored",
+            "task": "Use the prefix re- and the suffix -ed.",
+            "target": "restored",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-stor-ed-0",
+                "label": "re-stor-ed",
+                "correct": true
+              },
+              {
+                "id": "res-tored-1",
+                "label": "res-tored",
+                "correct": false
+              },
+              {
+                "id": "r-estored-2",
+                "label": "r-estored",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g5-p12-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "5.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g5-p12-read-another-way",
+          "solCodes": [
+            "5.DSR.E"
+          ],
+          "skillIds": [
+            "skill-5-dsr-e"
+          ],
+          "kind": "inferential",
+          "prompt": "What does this hard sentence mean?",
+          "responseType": "text-choice",
+          "choices": [
+            {
+              "id": "right",
+              "label": "Theme Peak lights when the child can trace the theme and quote evidence.",
+              "correct": true
+            },
+            {
+              "id": "wrong-a",
+              "label": "Theme Peak lights when the child reads fast and skips the theme.",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "Theme Peak lights before any evidence is quoted.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "challenge-5-cluster-3-review-gate",
       "kind": "challenge",
       "challengeType": "review-gate",
@@ -6256,7 +7444,7 @@
       "pageNumber": null,
       "cluster": 3,
       "mapNodeId": "node-5-cluster-3-review-gate",
-      "orderOnPath": 63,
+      "orderOnPath": 75,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",

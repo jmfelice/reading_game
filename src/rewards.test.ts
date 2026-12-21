@@ -128,7 +128,7 @@ test('the last Review Gate lights the island lantern without letting stars skip 
   assert.ok(child.progress.lanternsLit.includes('blend-bay'))
   assert.ok(child.progress.rewards.stars > 0)
   assert.deepEqual(child.progress.rewards.creatures, ['mossly', 'coralyn', 'tidekin'])
-  assert.equal(unlockedChallengeIds(pack, child, today).includes('challenge-3-p1-sound-trail'), true)
+  assert.equal(unlockedChallengeIds(pack, child, today).includes('challenge-3-p1-words-falling'), true)
 })
 
 test('stars from a first page do not open a later island', () => {

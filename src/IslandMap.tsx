@@ -161,7 +161,12 @@ export function IslandMap({
                           onOpenChallenge(challenge.id)
                         }}
                       >
-                        <span className="node-type">{CHALLENGE_TYPE_LABELS[challenge.challengeType]}</span>
+                        <span className="node-type">
+                          {challenge.challengeType === 'sound-trail' &&
+                          (challenge.grade === '3' || challenge.grade === '4' || challenge.grade === '5')
+                            ? 'Read It Another Way'
+                            : CHALLENGE_TYPE_LABELS[challenge.challengeType]}
+                        </span>
                         <strong>{story?.title ?? challenge.prompt}</strong>
                         <span>{challenge.prompt}</span>
                         <span className="node-status">

@@ -117,6 +117,16 @@
       }
     },
     {
+      "if": { "properties": { "challengeType": { "const": "words-falling" } }, "required": ["challengeType"] },
+      "then": {
+        "properties": {
+          "island": { "$ref": "common.schema.json#/$defs/gradeIslandId" },
+          "required": { "const": true },
+          "passCondition": { "const": "completion" }
+        }
+      }
+    },
+    {
       "if": { "properties": { "challengeType": { "const": "page-read" } }, "required": ["challengeType"] },
       "then": {
         "properties": {

@@ -62,6 +62,9 @@ test('finishing a node opens the next Blend Bay challenges by the plan rules', (
   const today = '2026-12-20'
 
   child = applyChallengeOutcome(pack, child, 'challenge-2-p1-sound-trail', 'complete', today).child
+  assert.ok(unlockedChallengeIds(pack, child, today).includes('challenge-2-p1-words-falling'))
+  assert.equal(unlockedChallengeIds(pack, child, today).includes('challenge-2-p1-page-read'), false)
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-words-falling', 'complete', today).child
   assert.ok(unlockedChallengeIds(pack, child, today).includes('challenge-2-p1-page-read'))
   assert.equal(unlockedChallengeIds(pack, child, today).includes('challenge-2-p1-word-chest'), false)
 
@@ -318,14 +321,14 @@ test('passing the last Sound Shore Review Gate lights the lantern and opens Blen
   assert.equal(isIslandOpen(pack, '1', child.progress.lanternsLit, 'blend-bay'), true)
 })
 
-test('a new grade 3 child starts with only the first Story Grove Sound Trail open', () => {
+test('a new grade 3 child starts with only the first Story Grove Words Falling open', () => {
   const pack = loadPack()
   const child = createChildSave({ nickname: 'Rio', avatar: 'owl', grade: '3' })
   const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
 
   assert.deepEqual(
     unlocked.filter((id) => id.startsWith('challenge-3-p') || id.startsWith('challenge-3-cluster')),
-    ['challenge-3-p1-sound-trail'],
+    ['challenge-3-p1-words-falling'],
   )
   assert.equal(isIslandOpen(pack, '3', [], 'story-grove'), true)
   assert.equal(isIslandOpen(pack, '3', [], 'blend-bay'), true)
@@ -347,14 +350,14 @@ test('passing the last Story Grove Review Gate lights the lantern and opens Evid
   assert.equal(isIslandOpen(pack, '3', child.progress.lanternsLit, 'evidence-ridge'), true)
 })
 
-test('a new grade 4 child starts with only the first Evidence Ridge Sound Trail open', () => {
+test('a new grade 4 child starts with only the first Evidence Ridge Words Falling open', () => {
   const pack = loadPack()
   const child = createChildSave({ nickname: 'Nia', avatar: 'star', grade: '4' })
   const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
 
   assert.deepEqual(
     unlocked.filter((id) => id.startsWith('challenge-4-p') || id.startsWith('challenge-4-cluster')),
-    ['challenge-4-p1-sound-trail'],
+    ['challenge-4-p1-words-falling'],
   )
   assert.equal(isIslandOpen(pack, '4', [], 'evidence-ridge'), true)
   assert.equal(isIslandOpen(pack, '4', [], 'theme-peak'), false)
@@ -375,14 +378,14 @@ test('passing the last Evidence Ridge Review Gate lights the lantern and opens T
   assert.equal(isIslandOpen(pack, '4', child.progress.lanternsLit, 'theme-peak'), true)
 })
 
-test('a new grade 5 child starts with only the first Theme Peak Sound Trail open', () => {
+test('a new grade 5 child starts with only the first Theme Peak Words Falling open', () => {
   const pack = loadPack()
   const child = createChildSave({ nickname: 'Ash', avatar: 'lantern', grade: '5' })
   const unlocked = unlockedChallengeIds(pack, child, '2026-12-20')
 
   assert.deepEqual(
     unlocked.filter((id) => id.startsWith('challenge-5-p') || id.startsWith('challenge-5-cluster')),
-    ['challenge-5-p1-sound-trail'],
+    ['challenge-5-p1-words-falling'],
   )
   assert.equal(isIslandOpen(pack, '5', [], 'theme-peak'), true)
 })

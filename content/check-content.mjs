@@ -36,6 +36,7 @@ const ISLAND_BEATS = {
 };
 const CHALLENGE_TYPES = [
   "sound-trail",
+  "words-falling",
   "page-read",
   "glow-read",
   "word-chest",
@@ -44,7 +45,7 @@ const CHALLENGE_TYPES = [
   "library-page",
 ];
 const SOL_PATTERN =
-  /^(K|[1-5])\.(FFR\.[123]|DSR(\.1)?|RV\.1|RL\.[123]|RI\.[123])$/;
+  /^(K|[1-5])\.(FFR\.[123]|DSR(\.1)?|RV\.1|RL\.[123]|RI\.[123])$|^[3-5]\.DSR\.E$/;
 
 function load(rel) {
   return JSON.parse(readFileSync(join(root, rel), "utf8"));
@@ -423,7 +424,7 @@ if (blendBayGates.length !== 3) {
   fail(`Blend Bay chapter must have a Review Gate after every fourth page, found ${blendBayGates.length}`);
 }
 for (const page of blendBayPages) {
-  for (const type of ["sound-trail", "page-read", "word-chest", "meaning-check", "glow-read"]) {
+  for (const type of ["sound-trail", "words-falling", "page-read", "word-chest", "meaning-check", "glow-read"]) {
     if (!challenges.some((challenge) => challenge.storyId === page.id && challenge.challengeType === type)) {
       fail(`Blend Bay page ${page.id} is missing ${type}`);
     }
@@ -465,7 +466,7 @@ function checkFullChapter(island, grade, label) {
     fail(`${label} chapter must have a Review Gate after every fourth page, found ${gates.length}`);
   }
   for (const page of pages) {
-    for (const type of ["sound-trail", "page-read", "word-chest", "meaning-check", "glow-read"]) {
+    for (const type of ["sound-trail", "words-falling", "page-read", "word-chest", "meaning-check", "glow-read"]) {
       if (!challenges.some((challenge) => challenge.storyId === page.id && challenge.challengeType === type)) {
         fail(`${label} page ${page.id} is missing ${type}`);
       }
