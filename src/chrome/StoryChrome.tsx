@@ -39,18 +39,20 @@ export function StoryChrome({
         <div className="story-chrome-left">
           {onHome ? <HomeButton onHome={onHome} label={homeLabel} /> : null}
           {child && layout === 'map' ? <ChildChip child={child} /> : null}
-          {layout === 'story' ? (
-            <div className="story-stars" data-testid="chrome-stars" aria-label={`${sessionStars} story stars`}>
-              {[0, 1, 2].map((index) => (
-                <span key={index} className={index < sessionStars ? 'star-on' : 'star-off'} aria-hidden="true">
-                  ★
-                </span>
-              ))}
-            </div>
-          ) : null}
+          {layout === 'story' ? <TitleBanner title={title} /> : null}
         </div>
 
-        <TitleBanner title={title} />
+        {layout === 'story' ? (
+          <div className="story-stars" data-testid="chrome-stars" aria-label={`${sessionStars} story stars`}>
+            {[0, 1, 2].map((index) => (
+              <span key={index} className={index < sessionStars ? 'star-on' : 'star-off'} aria-hidden="true">
+                ★
+              </span>
+            ))}
+          </div>
+        ) : (
+          <TitleBanner title={title} />
+        )}
 
         <div className="story-chrome-right">
           {child && layout === 'map' ? <LanternMeter litCount={lanterns} stars={stars} /> : null}

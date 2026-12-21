@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
-  CHALLENGE_TYPE_LABELS,
   challengeById,
   storyById,
   storyWordsOnPage,
@@ -21,12 +20,18 @@ import {
   scoreGlowRead,
   scoreQuestions,
   scoreTrail,
+  tokenizePassage,
   type AnswerMap,
   type ChallengePlayDetails,
 } from '../scoring.ts'
 import { speakText, stopSpeaking } from '../speech.ts'
 import { PassageView } from './PassageView.tsx'
-import { QuestionChoices } from './QuestionChoices.tsx'
+import { PaintedChoices } from './PaintedChoices.tsx'
+import { ReadingFrame } from './ReadingFrame.tsx'
+import { StoryPage } from './StoryPage.tsx'
+import { WordsFalling } from './WordsFalling.tsx'
+import { FORM_LABELS, islandPageCount } from './readingArt.ts'
+import './reading-activity.css'
 
 function earlyReader(grade: Grade): boolean {
   return grade === 'K' || grade === '1'
@@ -67,10 +72,9 @@ function SpokenQuestion({
   }, [grade, question])
 
   return (
-    <QuestionChoices
+    <PaintedChoices
       prompt={question.prompt}
       choices={question.choices}
-      pictureChoices={question.responseType === 'picture-choice'}
       selectedId={selectedId}
       onSpeak={() => speakText(question.spokenPrompt ?? question.prompt)}
       onChoose={onChoose}
@@ -87,21 +91,23 @@ type ChallengeScreenProps = {
   onMiss: (details: ChallengePlayDetails) => void
 }
 
-function SpeakButton({ text, label }: { text: string; label: string }) {
-  return (
-    <button className="secondary" type="button" data-testid="speak-prompt" onClick={() => speakText(text)}>
-      {label}
-    </button>
-  )
-}
-
 function useElapsed() {
   const [startedAt] = useState(() => Date.now())
   return () => minutesFromMs(Date.now() - startedAt)
 }
 
-function jobLine(challenge: ChallengeRecord): string {
-  return challenge.spokenPrompt ?? challenge.prompt
+function featuredPassage(story: StoryRecord | undefined, fallback: string): string {
+  if (story?.id === 'story-2-p1-map-in-sand') {
+    return 'The fox finds a map in the sand.'
+  }
+
+  return story?.sentences[0] ?? fallback
+}
+
+function meaningCheckForStory(pack: ContentPack, storyId: string): ChallengeRecord | undefined {
+  return pack.challenges.find(
+    (challenge) => challenge.storyId === storyId && challenge.challengeType === 'meaning-check',
+  )
 }
 
 export function ChallengeScreen({
@@ -114,6 +120,7 @@ export function ChallengeScreen({
 }: ChallengeScreenProps) {
   const challenge = challengeById(pack, challengeId)
   const story = challenge ? storyById(pack, challenge.storyId) : undefined
+  const pageCount = story ? islandPageCount(pack.stories, story.island) : 8
 
   useEffect(() => {
     if (challenge && earlyReader(child.grade) && !pageAutoListens(challenge, child.grade, story)) {
@@ -133,48 +140,78 @@ export function ChallengeScreen({
     )
   }
 
+  const formName =
+    challenge.challengeType === 'sound-trail'
+      ? 'pick-the-sound'
+      : challenge.challengeType === 'word-chest'
+        ? 'word-picking'
+        : challenge.challengeType === 'meaning-check'
+          ? 'find-a-word'
+          : challenge.challengeType === 'glow-read'
+            ? 'speed-reading'
+            : challenge.challengeType === 'page-read'
+              ? 'page-read'
+              : challenge.challengeType
+
   return (
     <section
-      className="panel challenge-panel"
+      className="challenge-panel reading-challenge"
       aria-labelledby="challenge-heading"
       data-testid="challenge-screen"
       data-challenge-id={challenge.id}
       data-challenge-type={challenge.challengeType}
+      data-form={formName}
     >
-      <p className="eyebrow">{CHALLENGE_TYPE_LABELS[challenge.challengeType]}</p>
-      <h1 id="challenge-heading">{jobLine(challenge)}</h1>
-      <p className="lede">
-        {child.nickname}, {challenge.spokenPrompt ?? challenge.prompt}
-      </p>
-      <div className="actions challenge-tools">
-        <SpeakButton text={challenge.spokenPrompt ?? challenge.prompt} label="Hear the job" />
-        <button className="secondary" type="button" data-testid="leave-challenge" onClick={onLeave}>
-          Back to the map
-        </button>
-      </div>
+      <h1 id="challenge-heading" className="caption-live">
+        {FORM_LABELS[challenge.challengeType]}
+      </h1>
 
       {challenge.challengeType === 'sound-trail' ? (
-        <SoundTrailPlay challenge={challenge} grade={child.grade} onFinish={onFinish} />
+        <SoundTrailPlay
+          challenge={challenge}
+          story={story}
+          pageCount={pageCount}
+          grade={child.grade}
+          onFinish={onFinish}
+        />
       ) : null}
       {challenge.challengeType === 'page-read' ? (
         <PageReadPlay
           challenge={challenge}
           story={story}
+          pageCount={pageCount}
           grade={child.grade}
           onFinish={onFinish}
           onMiss={onMiss}
         />
       ) : null}
       {challenge.challengeType === 'glow-read' ? (
-        <GlowReadPlay challenge={challenge} story={story} grade={child.grade} onFinish={onFinish} />
+        <GlowReadPlay
+          pack={pack}
+          challenge={challenge}
+          story={story}
+          pageCount={pageCount}
+          grade={child.grade}
+          meaningPassed={child.progress.challengesCompleted.includes(
+            meaningCheckForStory(pack, challenge.storyId)?.id ?? '',
+          )}
+          onFinish={onFinish}
+        />
       ) : null}
       {challenge.challengeType === 'word-chest' ? (
-        <WordChestPlay challenge={challenge} story={story} grade={child.grade} onFinish={onFinish} />
+        <WordChestPlay
+          challenge={challenge}
+          story={story}
+          pageCount={pageCount}
+          grade={child.grade}
+          onFinish={onFinish}
+        />
       ) : null}
       {challenge.challengeType === 'meaning-check' ? (
         <MeaningCheckPlay
           challenge={challenge}
           story={story}
+          pageCount={pageCount}
           grade={child.grade}
           onFinish={onFinish}
           onMiss={onMiss}
@@ -184,13 +221,20 @@ export function ChallengeScreen({
         <ReviewGatePlay
           challenge={challenge}
           story={story}
+          pageCount={pageCount}
           grade={child.grade}
           onFinish={onFinish}
           onMiss={onMiss}
         />
       ) : null}
       {challenge.challengeType === 'library-page' ? (
-        <LibraryPagePlay challenge={challenge} story={story} grade={child.grade} onFinish={onFinish} />
+        <LibraryPagePlay
+          challenge={challenge}
+          story={story}
+          pageCount={pageCount}
+          grade={child.grade}
+          onFinish={onFinish}
+        />
       ) : null}
     </section>
   )
@@ -198,10 +242,14 @@ export function ChallengeScreen({
 
 function SoundTrailPlay({
   challenge,
+  story,
+  pageCount,
   grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
+  story?: StoryRecord
+  pageCount: number
   grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
@@ -211,7 +259,6 @@ function SoundTrailPlay({
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [feedback, setFeedback] = useState<string | null>(null)
   const [firstTry, setFirstTry] = useState<Record<string, boolean>>({})
-  const [litCount, setLitCount] = useState(0)
   const item = items[index]
 
   useEffect(() => {
@@ -241,7 +288,6 @@ function SoundTrailPlay({
     }
 
     setFeedback('A small path lantern lit.')
-    setLitCount((count) => count + 1)
 
     if (index + 1 >= items.length) {
       const score = scoreTrail(items, { ...firstTry, [item.id]: firstTry[item.id] ?? correct })
@@ -259,22 +305,30 @@ function SoundTrailPlay({
 
   return (
     <div data-testid="sound-trail">
-      <p className="trail-progress" data-testid="trail-lanterns">
-        Path lanterns: {litCount} of {items.length}
-      </p>
-      <QuestionChoices
-        prompt={item.task}
-        choices={item.choices}
-        pictureChoices={item.choices.some((choice) => !!choice.pictureHint)}
-        selectedId={selectedId}
-        onSpeak={() => speakText(`${item.task} ${item.target}`)}
-        onChoose={choose}
+      <ReadingFrame
+        form="pick-the-sound"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            <p data-testid="pick-sound-target">{item.target}</p>
+          </StoryPage>
+        }
+        right={
+          <>
+            <PaintedChoices
+              prompt={item.task}
+              choices={item.choices}
+              selectedId={selectedId}
+              onSpeak={() => speakText(`${item.task} ${item.target}`)}
+              onChoose={choose}
+            />
+            {feedback ? (
+              <p className="reading-status" role="status">
+                {feedback}
+              </p>
+            ) : null}
+          </>
+        }
       />
-      {feedback ? (
-        <p className="status" role="status">
-          {feedback}
-        </p>
-      ) : null}
     </div>
   )
 }
@@ -292,17 +346,20 @@ function followHint(story: StoryRecord | undefined, mode: string | null): string
 function PageReadPlay({
   challenge,
   story,
+  pageCount,
   grade,
   onFinish,
   onMiss,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  pageCount: number
   grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
   onMiss: (details: ChallengePlayDetails) => void
 }) {
   const elapsed = useElapsed()
+  const [caughtWords, setCaughtWords] = useState(false)
   const [followed, setFollowed] = useState(false)
   const [wordsMet, setWordsMet] = useState<string[]>([])
   const [answers, setAnswers] = useState<AnswerMap>({})
@@ -325,29 +382,54 @@ function PageReadPlay({
     onMiss(details)
   }
 
+  if (!caughtWords) {
+    return (
+      <WordsFalling
+        story={story}
+        pageCount={pageCount}
+        gradeSpeak={earlyReader(grade)}
+        onCaught={() => setCaughtWords(true)}
+      />
+    )
+  }
+
   if (!followed) {
     return (
       <div data-testid="page-read">
-        <p className="lede">{followHint(story, challenge.payload.mode)}</p>
-        <PassageView
-          story={story}
-          text={passage}
-          pairedText={story?.pairedText}
-          highlightWords={challenge.payload.highlightWords}
-          tappableVocabulary={challenge.payload.tappableVocabulary}
-          speakerLabel={story?.readAloud === 'required' ? 'Listen to the page' : 'Listen'}
-          listenAlong={earlyReader(grade) || story?.readAloud === 'required'}
-          autoListen={grade === 'K' || story?.readAloud === 'required'}
-          onWordMet={(word) => setWordsMet((current) => [...current, word])}
+        <ReadingFrame
+          form="page-read"
+          left={
+            <StoryPage story={story} pageCount={pageCount}>
+              <PassageView
+                story={story}
+                text={passage}
+                pairedText={story?.pairedText}
+                highlightWords={challenge.payload.highlightWords}
+                tappableVocabulary={challenge.payload.tappableVocabulary}
+                glowWords={story?.id === 'story-2-p1-map-in-sand' ? ['map'] : undefined}
+                listenAlong={earlyReader(grade) || story?.readAloud === 'required'}
+                autoListen={grade === 'K' || story?.readAloud === 'required'}
+                hideChrome
+                onWordMet={(word) => setWordsMet((current) => [...current, word])}
+              />
+            </StoryPage>
+          }
+          right={
+            <>
+              <h2 className="reading-question">{followHint(story, challenge.payload.mode)}</h2>
+              <div className="reading-actions">
+                <button
+                  className="primary"
+                  type="button"
+                  data-testid="followed-page"
+                  onClick={() => setFollowed(true)}
+                >
+                  I followed the page
+                </button>
+              </div>
+            </>
+          }
         />
-        <button
-          className="primary"
-          type="button"
-          data-testid="followed-page"
-          onClick={() => setFollowed(true)}
-        >
-          I followed the page
-        </button>
       </div>
     )
   }
@@ -362,40 +444,98 @@ function PageReadPlay({
 
   return (
     <div data-testid="page-read-check">
-        <PassageView
-          story={story}
-          text={passage}
-          pairedText={story?.pairedText}
-          highlightWords={false}
-          tappableVocabulary={false}
-        />
-      <SpokenQuestion
-        question={question}
-        grade={grade}
-        selectedId={answers[question.id] ?? null}
-        onChoose={(choiceId) => {
-          const next = { ...answers, [question.id]: choiceId }
-          setAnswers(next)
-          if (questionIndex + 1 < challenge.questions.length) {
-            setQuestionIndex((current) => current + 1)
-            return
-          }
-          finishWith(next)
-        }}
+      <ReadingFrame
+        form="page-read"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            <PassageView
+              story={story}
+              text={featuredPassage(story, passage)}
+              highlightWords={false}
+              tappableVocabulary={false}
+              hideChrome
+            />
+          </StoryPage>
+        }
+        right={
+          <SpokenQuestion
+            question={question}
+            grade={grade}
+            selectedId={answers[question.id] ?? null}
+            onChoose={(choiceId) => {
+              const next = { ...answers, [question.id]: choiceId }
+              setAnswers(next)
+              if (questionIndex + 1 < challenge.questions.length) {
+                setQuestionIndex((current) => current + 1)
+                return
+              }
+              finishWith(next)
+            }}
+          />
+        }
       />
     </div>
   )
 }
 
+function wordsIn(text: string): string[] {
+  return tokenizePassage(text)
+    .filter((token) => token.isWord)
+    .map((token) => token.text.replace(/[^A-Za-z']/g, '') || token.text)
+}
+
+function chunkPassage(text: string, grade: Grade, sentences: string[] = []): string[] {
+  const words = wordsIn(text)
+  if (words.length === 0) {
+    return [text]
+  }
+
+  if (grade === 'K' || grade === '1') {
+    return [...words, words.join(' ')]
+  }
+
+  const lines = sentences.length > 0 ? sentences : [text]
+  if (grade === '2') {
+    const first = wordsIn(lines[0] ?? text)
+    const mid = Math.max(1, Math.ceil(first.length / 2))
+    return [
+      first.slice(0, mid).join(' '),
+      first.slice(mid).join(' '),
+      ...lines.slice(1),
+      lines[0] ?? text,
+    ].filter(Boolean)
+  }
+
+  if (grade === '5') {
+    return lines
+  }
+
+  const size = grade === '4' ? 5 : 3
+  const chunks: string[] = []
+  for (const line of lines) {
+    const lineWords = wordsIn(line)
+    for (let index = 0; index < lineWords.length; index += size) {
+      chunks.push(lineWords.slice(index, index + size).join(' '))
+    }
+  }
+  return chunks.length > 0 ? chunks : [text]
+}
+
 function GlowReadPlay({
+  pack,
   challenge,
   story,
+  pageCount,
   grade,
+  meaningPassed,
   onFinish,
 }: {
+  pack: ContentPack
   challenge: ChallengeRecord
   story?: StoryRecord
+  pageCount: number
   grade: Grade
+  meaningPassed: boolean
   onFinish: (details: ChallengePlayDetails) => void
 }) {
   const passage =
@@ -404,9 +544,40 @@ function GlowReadPlay({
       : [story?.passageText ?? '', story?.pairedText ?? ''].filter(Boolean).join(' ')
   const displayPassage = glowReadBodyText(passage, story?.heading)
   const totalWords = passageWordCount(displayPassage)
+  const chunks = useMemo(
+    () => chunkPassage(displayPassage, grade, story?.sentences ?? []),
+    [displayPassage, grade, story],
+  )
   const [startedAt, setStartedAt] = useState<number | null>(null)
   const [canFinish, setCanFinish] = useState(false)
+  const [chunkIndex, setChunkIndex] = useState(0)
+  const [askingMeaning, setAskingMeaning] = useState(false)
   const [missed, setMissed] = useState<number[]>([])
+  const meaning = meaningCheckForStory(pack, challenge.storyId)?.questions[0]
+  const tokens = tokenizePassage(displayPassage)
+  const wordTokenIndexes = tokens
+    .map((token, index) => (token.isWord ? index : -1))
+    .filter((index) => index >= 0)
+  const litIndexes = (() => {
+    if (startedAt === null) {
+      return []
+    }
+
+    const safeIndex = Math.min(chunkIndex, Math.max(chunks.length - 1, 0))
+    if ((grade === 'K' || grade === '1') && safeIndex < wordTokenIndexes.length) {
+      return [wordTokenIndexes[safeIndex] ?? -1].filter((index) => index >= 0)
+    }
+
+    let start = 0
+    for (let index = 0; index < safeIndex; index += 1) {
+      start += wordsIn(chunks[index] ?? '').length
+    }
+    const length = wordsIn(chunks[safeIndex] ?? '').length
+    if (grade === '2' && safeIndex === chunks.length - 1) {
+      return wordTokenIndexes.slice(0, wordsIn(story?.sentences[0] ?? displayPassage).length)
+    }
+    return wordTokenIndexes.slice(start, start + length)
+  })()
 
   useEffect(() => {
     if (startedAt === null) {
@@ -418,68 +589,146 @@ function GlowReadPlay({
     return () => window.clearTimeout(timer)
   }, [startedAt, totalWords])
 
+  if (!meaningPassed) {
+    return (
+      <div data-testid="glow-read">
+        <ReadingFrame
+          form="speed-reading"
+          left={
+            <StoryPage story={story} pageCount={pageCount}>
+              <p>{featuredPassage(story, displayPassage)}</p>
+            </StoryPage>
+          }
+          right={
+            <p className="reading-status" data-testid="speed-locked">
+              Speed Reading opens after Find a Word is passed.
+            </p>
+          }
+        />
+      </div>
+    )
+  }
+
+  function finishReread() {
+    if (startedAt === null) {
+      return
+    }
+
+    const elapsedMs = Date.now() - startedAt
+    const wordsCorrect = Math.max(totalWords - missedWordCount(displayPassage, missed), 0)
+    const scored = scoreGlowRead(wordsCorrect, totalWords, elapsedMs)
+    onFinish({
+      minutesRead: minutesFromMs(scored.elapsedMs),
+      skillIds: challenge.skillIds,
+      glowRead: {
+        challengeId: challenge.id,
+        wordsCorrectPerMinute: scored.wordsCorrectPerMinute,
+        accuracy: scored.accuracy,
+      },
+    })
+  }
+
   return (
     <div data-testid="glow-read">
-      <p className="lede">
-        {grade === 'K'
-          ? 'Listen and follow the page again. A timer stays quiet. Speed is not a race, and it does not open the next lantern.'
-          : 'Read for a clear voice. Tap any word that felt bumpy. A timer stays quiet. Speed is not a race, and it does not open the next lantern.'}
-      </p>
-      <PassageView
-        story={story}
-        text={passage}
-        highlightWords={grade === 'K'}
-        tappableVocabulary={false}
-        listenAlong={earlyReader(grade)}
-        autoListen={grade === 'K'}
-        speakerLabel={grade === 'K' ? 'Listen to the page' : 'Listen'}
-        markMisses={startedAt !== null}
-        missedWordIndexes={missed}
-        onToggleMiss={(index) =>
-          setMissed((current) =>
-            current.includes(index) ? current.filter((item) => item !== index) : [...current, index],
+      <ReadingFrame
+        form="speed-reading"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            <PassageView
+              story={story}
+              text={displayPassage}
+              highlightWords
+              tappableVocabulary={false}
+              listenAlong={earlyReader(grade)}
+              autoListen={grade === 'K'}
+              hideChrome
+              markMisses={startedAt !== null}
+              missedWordIndexes={missed}
+              litWordIndexes={startedAt === null ? [] : litIndexes}
+              onToggleMiss={(index) =>
+                setMissed((current) =>
+                  current.includes(index)
+                    ? current.filter((item) => item !== index)
+                    : [...current, index],
+                )
+              }
+            />
+          </StoryPage>
+        }
+        right={
+          askingMeaning && meaning ? (
+            <SpokenQuestion
+              question={meaning}
+              grade={grade}
+              selectedId={null}
+              onChoose={(choiceId) => {
+                if (!isCorrectChoice(meaning.choices, choiceId)) {
+                  return
+                }
+                finishReread()
+              }}
+            />
+          ) : (
+            <>
+              <h2 className="reading-question">
+                {startedAt === null ? 'Read this page again.' : 'Read this chunk.'}
+              </h2>
+              <p className="reading-status">
+                {grade === 'K'
+                  ? 'Listen and follow the page again. A timer stays quiet.'
+                  : 'Read for a clear voice. A timer stays quiet. Speed is not a race.'}
+              </p>
+              {startedAt === null ? (
+                <div className="reading-actions">
+                  <button
+                    className="primary"
+                    type="button"
+                    data-testid="start-reread"
+                    onClick={() => {
+                      setCanFinish(false)
+                      setStartedAt(Date.now())
+                    }}
+                  >
+                    Start the reread
+                  </button>
+                </div>
+              ) : (
+                <div className="reading-actions">
+                  {chunkIndex + 1 < chunks.length ? (
+                    <button
+                      className="primary"
+                      type="button"
+                      data-testid="next-chunk"
+                      onClick={() => setChunkIndex((current) => current + 1)}
+                    >
+                      Next chunk
+                    </button>
+                  ) : canFinish ? (
+                    <button
+                      className="primary"
+                      type="button"
+                      data-testid="finish-reread"
+                      onClick={() => {
+                        if (meaning) {
+                          setAskingMeaning(true)
+                          return
+                        }
+                        finishReread()
+                      }}
+                    >
+                      I finished the reread
+                    </button>
+                  ) : (
+                    <p className="status" data-testid="reread-in-progress" role="status">
+                      Keep reading the page. The finish button appears when the reread has had time.
+                    </p>
+                  )}
+                </div>
+              )}
+            </>
           )
         }
       />
-      {startedAt === null ? (
-        <button
-          className="primary"
-          type="button"
-          data-testid="start-reread"
-          onClick={() => {
-            setCanFinish(false)
-            setStartedAt(Date.now())
-          }}
-        >
-          Start the reread
-        </button>
-      ) : canFinish ? (
-        <button
-          className="primary"
-          type="button"
-          data-testid="finish-reread"
-          onClick={() => {
-            const elapsedMs = Date.now() - startedAt
-            const wordsCorrect = Math.max(totalWords - missedWordCount(displayPassage, missed), 0)
-            const scored = scoreGlowRead(wordsCorrect, totalWords, elapsedMs)
-            onFinish({
-              minutesRead: minutesFromMs(scored.elapsedMs),
-              skillIds: challenge.skillIds,
-              glowRead: {
-                challengeId: challenge.id,
-                wordsCorrectPerMinute: scored.wordsCorrectPerMinute,
-                accuracy: scored.accuracy,
-              },
-            })
-          }}
-        >
-          I finished the reread
-        </button>
-      ) : (
-        <p className="status" data-testid="reread-in-progress" role="status">
-          Keep reading the page. The finish button appears when the reread has had time.
-        </p>
-      )}
     </div>
   )
 }
@@ -492,11 +741,13 @@ function wordForQuestion(question: QuestionRecord, chestWords: string[]): string
 function WordChestPlay({
   challenge,
   story,
+  pageCount,
   grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  pageCount: number
   grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
@@ -505,6 +756,7 @@ function WordChestPlay({
   const [index, setIndex] = useState(0)
   const [answers, setAnswers] = useState<AnswerMap>({})
   const question = challenge.questions[index]
+  const glowWord = chestWords[index] ?? chestWords[0]
 
   if (!question) {
     return <p className="empty-note">This chest has no words yet.</p>
@@ -512,44 +764,58 @@ function WordChestPlay({
 
   return (
     <div data-testid="word-chest">
-      <p className="lede">
-        Use the story words {chestWords.join(', ')}. {story?.title ? `They came from ${story.title}.` : ''}
-      </p>
-      <SpokenQuestion
-        question={question}
-        grade={grade}
-        selectedId={answers[question.id] ?? null}
-        onChoose={(choiceId) => {
-          const next = { ...answers, [question.id]: choiceId }
-          setAnswers(next)
-          if (index + 1 < challenge.questions.length) {
-            setIndex((current) => current + 1)
-            return
-          }
+      <ReadingFrame
+        form="word-picking"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            <PassageView
+              story={story}
+              text={featuredPassage(story, story?.passageText ?? '')}
+              highlightWords={false}
+              tappableVocabulary
+              glowWords={glowWord ? [glowWord] : undefined}
+              hideChrome
+            />
+          </StoryPage>
+        }
+        right={
+          <SpokenQuestion
+            question={question}
+            grade={grade}
+            selectedId={answers[question.id] ?? null}
+            onChoose={(choiceId) => {
+              const next = { ...answers, [question.id]: choiceId }
+              setAnswers(next)
+              if (index + 1 < challenge.questions.length) {
+                setIndex((current) => current + 1)
+                return
+              }
 
-          const recognized: string[] = []
-          const shaky: string[] = []
-          for (const item of challenge.questions) {
-            const word = wordForQuestion(item, chestWords)
-            if (!word) {
-              continue
-            }
-            if (isCorrectChoice(item.choices, next[item.id] ?? null)) {
-              recognized.push(word)
-            } else {
-              shaky.push(word)
-            }
-          }
+              const recognized: string[] = []
+              const shaky: string[] = []
+              for (const item of challenge.questions) {
+                const word = wordForQuestion(item, chestWords)
+                if (!word) {
+                  continue
+                }
+                if (isCorrectChoice(item.choices, next[item.id] ?? null)) {
+                  recognized.push(word)
+                } else {
+                  shaky.push(word)
+                }
+              }
 
-          onFinish({
-            minutesRead: elapsed(),
-            skillIds: challenge.skillIds,
-            wordsMet: chestWords,
-            wordsRecognized: recognized,
-            wordsShaky: shaky,
-            comprehension: scoreQuestions(challenge.questions, next),
-          })
-        }}
+              onFinish({
+                minutesRead: elapsed(),
+                skillIds: challenge.skillIds,
+                wordsMet: chestWords,
+                wordsRecognized: recognized,
+                wordsShaky: shaky,
+                comprehension: scoreQuestions(challenge.questions, next),
+              })
+            }}
+          />
+        }
       />
     </div>
   )
@@ -558,12 +824,14 @@ function WordChestPlay({
 function MeaningCheckPlay({
   challenge,
   story,
+  pageCount,
   grade,
   onFinish,
   onMiss,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  pageCount: number
   grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
   onMiss: (details: ChallengePlayDetails) => void
@@ -572,51 +840,92 @@ function MeaningCheckPlay({
   const [index, setIndex] = useState(0)
   const [answers, setAnswers] = useState<AnswerMap>({})
   const question = challenge.questions[index]
-
   const lookback = useMemo(() => story?.passageText ?? '', [story])
 
   if (!question) {
     return <p className="empty-note">This check has no questions yet.</p>
   }
 
+  function choose(choiceId: string) {
+    if (!question) {
+      return
+    }
+
+    const next = { ...answers, [question.id]: choiceId }
+    setAnswers(next)
+    if (index + 1 < challenge.questions.length) {
+      setIndex((current) => current + 1)
+      return
+    }
+
+    const score = scoreQuestions(challenge.questions, next)
+    const details: ChallengePlayDetails = {
+      minutesRead: elapsed(),
+      skillIds: challenge.skillIds,
+      comprehension: score,
+    }
+    if (allQuestionsCorrect(score)) {
+      onFinish(details)
+      return
+    }
+    onMiss(details)
+  }
+
+  function tapFindWord(word: string) {
+    if (!question) {
+      return
+    }
+
+    if (question.responseType === 'evidence-tap') {
+      const match = question.choices.find((choice) =>
+        choice.label.toLowerCase().includes(word.toLowerCase()),
+      )
+      if (match) {
+        choose(match.id)
+      }
+      return
+    }
+
+    if (
+      story?.id === 'story-2-p1-map-in-sand' &&
+      question.id === 'g2-p1-where-map' &&
+      word === 'sand'
+    ) {
+      choose('beach')
+    }
+  }
+
   return (
     <div data-testid="meaning-check">
-      <p className="lede">Show what the page said. You may look back.</p>
-      {lookback ? (
-        <PassageView
-          story={story}
-          text={lookback}
-          pairedText={story?.pairedText}
-          highlightWords={false}
-          tappableVocabulary={question.responseType === 'evidence-tap'}
-          listenAlong={earlyReader(grade)}
-          speakerLabel={earlyReader(grade) ? 'Listen to the page' : 'Listen'}
-        />
-      ) : null}
-      <SpokenQuestion
-        question={question}
-        grade={grade}
-        selectedId={answers[question.id] ?? null}
-        onChoose={(choiceId) => {
-          const next = { ...answers, [question.id]: choiceId }
-          setAnswers(next)
-          if (index + 1 < challenge.questions.length) {
-            setIndex((current) => current + 1)
-            return
-          }
-
-          const score = scoreQuestions(challenge.questions, next)
-          const details: ChallengePlayDetails = {
-            minutesRead: elapsed(),
-            skillIds: challenge.skillIds,
-            comprehension: score,
-          }
-          if (allQuestionsCorrect(score)) {
-            onFinish(details)
-            return
-          }
-          onMiss(details)
-        }}
+      <ReadingFrame
+        form="find-a-word"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            {lookback ? (
+              <PassageView
+                story={story}
+                text={featuredPassage(story, lookback)}
+                highlightWords={false}
+                tappableVocabulary
+                glowWords={story?.id === 'story-2-p1-map-in-sand' ? ['map'] : undefined}
+                tapAnyWord={question.responseType === 'evidence-tap'}
+                hideChrome
+                listenAlong={earlyReader(grade)}
+                onWordTap={tapFindWord}
+              />
+            ) : (
+              <p>{featuredPassage(story, '')}</p>
+            )}
+          </StoryPage>
+        }
+        right={
+          <SpokenQuestion
+            question={question}
+            grade={grade}
+            selectedId={answers[question.id] ?? null}
+            onChoose={choose}
+          />
+        }
       />
     </div>
   )
@@ -625,12 +934,14 @@ function MeaningCheckPlay({
 function ReviewGatePlay({
   challenge,
   story,
+  pageCount,
   grade,
   onFinish,
   onMiss,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  pageCount: number
   grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
   onMiss: (details: ChallengePlayDetails) => void
@@ -645,25 +956,38 @@ function ReviewGatePlay({
   if (!followed) {
     return (
       <div data-testid="review-gate">
-        <p className="lede">
-          {earlyReader(grade) ? 'Listen and follow the new page.' : 'Read this new page before the questions.'}
-        </p>
-        <PassageView
-          text={pageText}
-          highlightWords
-          tappableVocabulary={false}
-          listenAlong={earlyReader(grade)}
-          autoListen={grade === 'K'}
-          speakerLabel={earlyReader(grade) ? 'Listen to the page' : 'Listen'}
+        <ReadingFrame
+          form="find-a-word"
+          left={
+            <StoryPage story={story} pageCount={pageCount}>
+              <PassageView
+                text={pageText}
+                highlightWords
+                tappableVocabulary={false}
+                listenAlong={earlyReader(grade)}
+                autoListen={grade === 'K'}
+                hideChrome
+              />
+            </StoryPage>
+          }
+          right={
+            <>
+              <h2 className="reading-question">
+                {earlyReader(grade) ? 'Listen and follow the new page.' : 'Read this new page before the questions.'}
+              </h2>
+              <div className="reading-actions">
+                <button
+                  className="primary"
+                  type="button"
+                  data-testid="followed-gate-page"
+                  onClick={() => setFollowed(true)}
+                >
+                  {earlyReader(grade) ? 'I followed the page' : 'I read the new page'}
+                </button>
+              </div>
+            </>
+          }
         />
-        <button
-          className="primary"
-          type="button"
-          data-testid="followed-gate-page"
-          onClick={() => setFollowed(true)}
-        >
-          {earlyReader(grade) ? 'I followed the page' : 'I read the new page'}
-        </button>
       </div>
     )
   }
@@ -674,36 +998,45 @@ function ReviewGatePlay({
 
   return (
     <div data-testid="review-gate-questions">
-      <p className="book-page">{pageText}</p>
-      <SpokenQuestion
-        question={question}
-        grade={grade}
-        selectedId={answers[question.id] ?? null}
-        onChoose={(choiceId) => {
-          const next = { ...answers, [question.id]: choiceId }
-          setAnswers(next)
-          if (index + 1 < challenge.questions.length) {
-            setIndex((current) => current + 1)
-            return
-          }
+      <ReadingFrame
+        form="find-a-word"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            <p className="book-page">{pageText}</p>
+          </StoryPage>
+        }
+        right={
+          <SpokenQuestion
+            question={question}
+            grade={grade}
+            selectedId={answers[question.id] ?? null}
+            onChoose={(choiceId) => {
+              const next = { ...answers, [question.id]: choiceId }
+              setAnswers(next)
+              if (index + 1 < challenge.questions.length) {
+                setIndex((current) => current + 1)
+                return
+              }
 
-          const score = scoreQuestions(challenge.questions, next)
-          const recognized = challenge.questions
-            .filter((item) => item.kind === 'vocabulary' && isCorrectChoice(item.choices, next[item.id] ?? null))
-            .flatMap((item) => item.choices.filter((choice) => choice.correct).map((choice) => choice.label))
-          const details: ChallengePlayDetails = {
-            minutesRead: elapsed(),
-            skillIds: challenge.skillIds,
-            wordsRecognized: recognized,
-            comprehension: score,
-            creatureId: null,
-          }
-          if (allQuestionsCorrect(score)) {
-            onFinish(details)
-            return
-          }
-          onMiss(details)
-        }}
+              const score = scoreQuestions(challenge.questions, next)
+              const recognized = challenge.questions
+                .filter((item) => item.kind === 'vocabulary' && isCorrectChoice(item.choices, next[item.id] ?? null))
+                .flatMap((item) => item.choices.filter((choice) => choice.correct).map((choice) => choice.label))
+              const details: ChallengePlayDetails = {
+                minutesRead: elapsed(),
+                skillIds: challenge.skillIds,
+                wordsRecognized: recognized,
+                comprehension: score,
+                creatureId: null,
+              }
+              if (allQuestionsCorrect(score)) {
+                onFinish(details)
+                return
+              }
+              onMiss(details)
+            }}
+          />
+        }
       />
     </div>
   )
@@ -712,11 +1045,13 @@ function ReviewGatePlay({
 function LibraryPagePlay({
   challenge,
   story,
+  pageCount,
   grade,
   onFinish,
 }: {
   challenge: ChallengeRecord
   story?: StoryRecord
+  pageCount: number
   grade: Grade
   onFinish: (details: ChallengePlayDetails) => void
 }) {
@@ -725,32 +1060,45 @@ function LibraryPagePlay({
 
   return (
     <div data-testid="library-page">
-      <p className="lede">This free page is for pleasure. It does not skip a required lantern.</p>
-      <PassageView
-        story={story}
-        text={story?.passageText ?? ''}
-        highlightWords
-        tappableVocabulary
-        extraGlowWords={story?.vocabulary.map((item) => item.word)}
-        listenAlong={earlyReader(grade)}
-        autoListen={grade === 'K'}
-        speakerLabel={earlyReader(grade) ? 'Listen to the page' : 'Listen'}
-        onWordMet={(word) => setWordsMet((current) => [...current, word])}
-      />
-      <button
-        className="primary"
-        type="button"
-        data-testid="finish-library"
-        onClick={() =>
-          onFinish({
-            minutesRead: elapsed(),
-            skillIds: challenge.skillIds,
-            wordsMet: [...(story?.vocabulary.map((item) => item.word) ?? []), ...wordsMet],
-          })
+      <ReadingFrame
+        form="page-read"
+        left={
+          <StoryPage story={story} pageCount={pageCount}>
+            <PassageView
+              story={story}
+              text={story?.passageText ?? ''}
+              highlightWords
+              tappableVocabulary
+              extraGlowWords={story?.vocabulary.map((item) => item.word)}
+              listenAlong={earlyReader(grade)}
+              autoListen={grade === 'K'}
+              hideChrome
+              onWordMet={(word) => setWordsMet((current) => [...current, word])}
+            />
+          </StoryPage>
         }
-      >
-        I read this free page
-      </button>
+        right={
+          <>
+            <h2 className="reading-question">This free page is for pleasure.</h2>
+            <div className="reading-actions">
+              <button
+                className="primary"
+                type="button"
+                data-testid="finish-library"
+                onClick={() =>
+                  onFinish({
+                    minutesRead: elapsed(),
+                    skillIds: challenge.skillIds,
+                    wordsMet: [...(story?.vocabulary.map((item) => item.word) ?? []), ...wordsMet],
+                  })
+                }
+              >
+                I read this free page
+              </button>
+            </div>
+          </>
+        }
+      />
     </div>
   )
 }
