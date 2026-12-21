@@ -30,7 +30,8 @@ import { PaintedChoices } from './PaintedChoices.tsx'
 import { ReadingFrame } from './ReadingFrame.tsx'
 import { StoryPage } from './StoryPage.tsx'
 import { WordsFalling } from './WordsFalling.tsx'
-import { FORM_LABELS, islandPageCount } from './readingArt.ts'
+import { MockupStoryLine } from './MockupStoryLine.tsx'
+import { FORM_LABELS, isFoxMapStory, islandPageCount } from './readingArt.ts'
 import './reading-activity.css'
 
 function earlyReader(grade: Grade): boolean {
@@ -447,14 +448,18 @@ function PageReadPlay({
       <ReadingFrame
         form="page-read"
         left={
-          <StoryPage story={story} pageCount={pageCount}>
-            <PassageView
-              story={story}
-              text={featuredPassage(story, passage)}
-              highlightWords={false}
-              tappableVocabulary={false}
-              hideChrome
-            />
+            <StoryPage story={story} pageCount={pageCount}>
+              {isFoxMapStory(story) ? (
+                <MockupStoryLine story={story} />
+              ) : (
+                <PassageView
+                  story={story}
+                  text={featuredPassage(story, passage)}
+                  highlightWords={false}
+                  tappableVocabulary={false}
+                  hideChrome
+                />
+              )}
           </StoryPage>
         }
         right={
@@ -596,7 +601,11 @@ function GlowReadPlay({
           form="speed-reading"
           left={
             <StoryPage story={story} pageCount={pageCount}>
-              <p>{featuredPassage(story, displayPassage)}</p>
+              {isFoxMapStory(story) ? (
+                <MockupStoryLine story={story} />
+              ) : (
+                <p>{featuredPassage(story, displayPassage)}</p>
+              )}
             </StoryPage>
           }
           right={
@@ -768,14 +777,18 @@ function WordChestPlay({
         form="word-picking"
         left={
           <StoryPage story={story} pageCount={pageCount}>
-            <PassageView
-              story={story}
-              text={featuredPassage(story, story?.passageText ?? '')}
-              highlightWords={false}
-              tappableVocabulary
-              glowWords={glowWord ? [glowWord] : undefined}
-              hideChrome
-            />
+            {isFoxMapStory(story) ? (
+              <MockupStoryLine story={story} />
+            ) : (
+              <PassageView
+                story={story}
+                text={featuredPassage(story, story?.passageText ?? '')}
+                highlightWords={false}
+                tappableVocabulary
+                glowWords={glowWord ? [glowWord] : undefined}
+                hideChrome
+              />
+            )}
           </StoryPage>
         }
         right={
@@ -901,13 +914,14 @@ function MeaningCheckPlay({
         form="find-a-word"
         left={
           <StoryPage story={story} pageCount={pageCount}>
-            {lookback ? (
+            {isFoxMapStory(story) ? (
+              <MockupStoryLine story={story} onWordTap={tapFindWord} />
+            ) : lookback ? (
               <PassageView
                 story={story}
                 text={featuredPassage(story, lookback)}
                 highlightWords={false}
                 tappableVocabulary
-                glowWords={story?.id === 'story-2-p1-map-in-sand' ? ['map'] : undefined}
                 tapAnyWord={question.responseType === 'evidence-tap'}
                 hideChrome
                 listenAlong={earlyReader(grade)}

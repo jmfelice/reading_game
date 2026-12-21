@@ -27,8 +27,12 @@ const CARD_ART: Record<string, string> = {
   cave: cardCave,
 }
 
+export function isFoxMapStory(story?: StoryRecord): boolean {
+  return story?.id === 'story-2-p1-map-in-sand'
+}
+
 export function storyPageArt(story?: StoryRecord): string {
-  if (story?.id === 'story-2-p1-map-in-sand') {
+  if (isFoxMapStory(story)) {
     return foxMapPage
   }
 
