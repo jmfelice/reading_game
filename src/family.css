@@ -203,9 +203,18 @@ body:has(.family-shell) {
   place-items: center;
   width: 4.7rem;
   height: 4.7rem;
+  overflow: hidden;
   border-radius: 50%;
-  background: #f0c14d;
-  box-shadow: 0 0 0 3px #f7e3b0;
+  background: #2f8f96;
+  box-shadow: 0 0 0 3px #e0b15a;
+}
+
+.family-child-portrait {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
 }
 
 .family-card-head h2 {

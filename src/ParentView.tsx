@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import type { ContentPack } from './content.ts'
 import { exportFilename, childProgressExport, SAFETY_NOTE } from './familyExport.ts'
-import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
 import { AccessibilityBar } from './AccessibilityBar.tsx'
-import { avatarById, type ChildSave } from './profile.ts'
+import type { ChildSave } from './profile.ts'
+import { FamilyPortrait } from './family/FamilyPortrait.tsx'
 import {
   familyReports,
   PRACTICE_DISCLAIMER,
@@ -264,7 +264,6 @@ export function ParentView({ pack, childrenSaves, onSwitchChild, onDeleteChild }
         <div className="family-grid">
           {reports.map((report) => {
             const child = childrenSaves.find((item) => item.id === report.childId)
-            const avatar = child ? avatarById(child.avatar) : null
             return (
               <article
                 key={report.childId}
@@ -274,7 +273,7 @@ export function ParentView({ pack, childrenSaves, onSwitchChild, onDeleteChild }
                 <header className="family-card-head">
                   {child ? (
                     <span className="family-portrait">
-                      <AvatarPortrait avatar={child.avatar} size={72} title={avatar?.label} />
+                      <FamilyPortrait nickname={child.nickname} childId={child.id} size={76} />
                     </span>
                   ) : null}
                   <div>
