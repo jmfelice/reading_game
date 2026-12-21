@@ -19,22 +19,22 @@ export function CaptionStrip() {
   useEffect(() => subscribeSpeechSettings(setSettings), [])
   useEffect(() => subscribeCaptions(setCaption), [])
 
-  if (settings.captionsOn) {
+  if (!settings.captionsOn || !caption) {
     return (
-      <p
-        className="caption-bar"
-        data-testid="caption-bar"
-        role="status"
-        aria-live="polite"
-      >
-        {caption || 'Captions appear here when the game reads aloud.'}
+      <p className="caption-live" data-testid="caption-live" aria-live="polite">
+        {settings.captionsOn ? caption : ''}
       </p>
     )
   }
 
   return (
-    <p className="caption-bar caption-off" data-testid="caption-bar-off">
-      Captions are off.
+    <p
+      className="caption-bar"
+      data-testid="caption-bar"
+      role="status"
+      aria-live="polite"
+    >
+      {caption}
     </p>
   )
 }

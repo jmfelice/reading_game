@@ -1,3 +1,4 @@
+import { useReadingSpeak } from '../chrome/useReadingSpeak.ts'
 import type { ChoiceRecord } from '../content.ts'
 
 const PICTURE_GLYPHS: Record<string, string> = {
@@ -71,6 +72,10 @@ export function QuestionChoices({
   onSpeak,
   onChoose,
 }: QuestionChoicesProps) {
+  useReadingSpeak(() => {
+    onSpeak?.()
+  }, Boolean(onSpeak))
+
   return (
     <div className="question-block" data-testid="question-block">
       <h2>{prompt}</h2>

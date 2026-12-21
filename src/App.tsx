@@ -44,6 +44,7 @@ import {
   isLibraryOpen,
   withRecomputedUnlocks,
 } from './unlocks.ts'
+import { speakCurrentReading } from './chrome/readingSpeak.ts'
 import { replayLastSpoken, stopSpeaking } from './speech.ts'
 import { WorldMap } from './WorldMap.tsx'
 import './App.css'
@@ -482,7 +483,13 @@ function App() {
           title={chromeTitle}
           onHome={showChromeHome ? handleChromeHome : undefined}
           homeLabel={playView.kind === 'challenge' || playView.kind === 'result' ? 'Back to the map' : 'Home'}
-          onSpeak={() => replayLastSpoken(chromeTitle)}
+          onSpeak={() => {
+            if (screen === 'play' && playView.kind === 'challenge') {
+              speakCurrentReading()
+              return
+            }
+            replayLastSpoken(chromeTitle)
+          }}
         />
       )}
       {screen === 'loading' ? (

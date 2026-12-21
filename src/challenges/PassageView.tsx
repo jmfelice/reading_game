@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { glowingWords, kidMeaningForWord, type StoryRecord } from '../content.ts'
 import { tokenizePassage } from '../scoring.ts'
+import { useReadingSpeak } from '../chrome/useReadingSpeak.ts'
 import { clearCaption, speakPassage, speakText, stopSpeaking } from '../speech.ts'
 
 type PassageViewProps = {
@@ -57,6 +58,14 @@ export function PassageView({
       setActiveWord(wordIndex)
     })
   }
+
+  useReadingSpeak(() => {
+    if (listenAlong) {
+      startListenAlong()
+      return
+    }
+    speakText(spokenText)
+  }, Boolean(spokenText))
 
   useEffect(() => {
     if (autoListen) {

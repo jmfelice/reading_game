@@ -38,11 +38,7 @@ export function LanternMeter({ litCount, stars, compact = false }: LanternMeterP
               </span>
             ))}
           </span>
-        ) : (
-          <span className="lantern-meter-count">
-            {safeLit} of {LANTERN_ISLAND_COUNT} lanterns
-          </span>
-        )}
+        ) : null}
       </div>
     </div>
   )
