@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test src/unlocks.test.ts src/scoring.test.ts src/story.test.ts src/rewards.test.ts src/parent.test.ts src/safety.test.ts",
+    "test": "node --experimental-strip-types --test src/unlocks.test.ts src/scoring.test.ts src/story.test.ts src/rewards.test.ts src/parent.test.ts src/safety.test.ts src/rewardScreen.test.ts",
     "check:content": "node content/check-content.mjs",
     "build:content": "node content/build-foundations.mjs && node content/build-blend-bay.mjs && node content/build-grades-3-5.mjs"
   },

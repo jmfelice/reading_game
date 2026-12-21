@@ -66,6 +66,7 @@ type PlayView =
       kind: 'result'
       challengeId: string
       message: string
+      passed: boolean
       retryChallengeId: string | null
       returnTo: PlayView
     }
@@ -394,6 +395,7 @@ function App() {
       kind: 'result',
       challengeId: playView.challengeId,
       message: resultLine(challenge?.challengeType ?? '', applied.passed),
+      passed: applied.passed,
       retryChallengeId: applied.retryChallengeId,
       returnTo: playView.returnTo,
     })
@@ -450,7 +452,7 @@ function App() {
   const chromeLayout: ChromeLayout =
     screen === 'parent-gate' || screen === 'parent-view'
       ? 'family'
-      : screen === 'play' && (playView.kind === 'challenge' || playView.kind === 'result')
+      : screen === 'play' && playView.kind === 'challenge'
         ? 'story'
         : screen === 'play'
           ? 'map'
@@ -510,17 +512,18 @@ function App() {
         screen === 'play' || screen === 'parent-view' ? 'play-shell' : '',
         screen === 'play' && playView.kind === 'world' ? 'world-shell' : '',
         screen === 'play' && (playView.kind === 'island' || playView.kind === 'harbor') ? 'island-shell' : '',
+        screen === 'play' && playView.kind === 'result' ? 'reward-shell' : '',
       ]
         .filter(Boolean)
         .join(' ')}
     >
-      {screen === 'loading' ? null : (
+      {screen === 'loading' || (screen === 'play' && playView.kind === 'result') ? null : (
         <StoryChrome
           layout={chromeLayout}
           child={chromeChild}
           title={chromeTitle}
           onHome={showChromeHome ? handleChromeHome : undefined}
-          homeLabel={playView.kind === 'challenge' || playView.kind === 'result' ? 'Back to the map' : 'Home'}
+          homeLabel={playView.kind === 'challenge' ? 'Back to the map' : 'Home'}
           onSpeak={() => {
             if (screen === 'play' && playView.kind === 'challenge') {
               speakCurrentReading()
@@ -641,8 +644,10 @@ function App() {
         <SessionResult
           message={playView.message}
           pack={pack}
-          progress={activeChild?.progress ?? null}
+          child={activeChild}
           earned={earnedRewards}
+          challengeType={pack ? (challengeById(pack, playView.challengeId)?.challengeType ?? '') : ''}
+          passed={playView.passed}
           showGlowNote={
             pack ? challengeById(pack, playView.challengeId)?.challengeType === 'glow-read' : false
           }
@@ -657,6 +662,7 @@ function App() {
                 }
               : null
           }
+          onOpenParentView={() => openParentGate('play')}
         />
       ) : null}
 

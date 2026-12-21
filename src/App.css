@@ -8,6 +8,11 @@
   width: min(74rem, calc(100% - 2rem));
 }
 
+.reward-shell {
+  width: min(78rem, calc(100% - 1rem));
+  padding-top: 0.6rem;
+}
+
 .shell:not(.play-shell) .panel,
 .shell:not(.play-shell) .map-shell {
   width: min(44rem, 100%);
