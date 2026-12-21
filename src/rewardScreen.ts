@@ -107,10 +107,19 @@ export function vocabularyCard(progress: ChildProgress): {
   }
 }
 
+function understoodTheStory(challengeType: string): boolean {
+  return challengeType === 'meaning-check' || challengeType === 'review-gate'
+}
+
+function lanternWaitingLine(islandName?: string | null): string {
+  return islandName ? `The ${islandName} lantern is waiting.` : 'The island lantern is waiting.'
+}
+
 export function celebrationCopy(
   passed: boolean,
   challengeType: string,
   message: string,
+  islandName?: string | null,
 ): { title: string; storyLine: string } {
   if (!passed) {
     return {
@@ -119,16 +128,20 @@ export function celebrationCopy(
     }
   }
 
-  if (challengeType === 'meaning-check' || challengeType === 'review-gate') {
+  if (understoodTheStory(challengeType)) {
     return {
       title: 'Lantern Lit!',
       storyLine: 'You understood the story.',
     }
   }
 
+  const waitingLine = lanternWaitingLine(islandName)
+  const keepChallengeLine =
+    Boolean(message) && !/lantern is lit/i.test(message) && !/lantern is waiting/i.test(message)
+
   return {
-    title: 'Lantern Lit!',
-    storyLine: message,
+    title: 'Keep glowing',
+    storyLine: keepChallengeLine ? message : waitingLine,
   }
 }
 

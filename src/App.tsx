@@ -717,6 +717,11 @@ function App() {
           child={activeChild}
           earned={earnedRewards}
           challengeType={pack ? (challengeById(pack, playView.challengeId)?.challengeType ?? '') : ''}
+          islandName={
+            pack
+              ? (islandById(pack, challengeById(pack, playView.challengeId)?.island ?? '')?.name ?? null)
+              : null
+          }
           passed={playView.passed}
           showGlowNote={
             pack ? challengeById(pack, playView.challengeId)?.challengeType === 'glow-read' : false

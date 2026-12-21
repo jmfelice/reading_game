@@ -97,7 +97,7 @@ export function resultLine(challengeType: string, passed: boolean): string {
     return 'You read a free page. The required path stays the same.'
   }
 
-  return 'This lantern is lit. The map is waiting.'
+  return 'The island lantern is waiting.'
 }
 
 export function stopOfferLine(): string {

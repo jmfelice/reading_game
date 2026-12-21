@@ -53,6 +53,22 @@ test('a passed Meaning Check celebrates that the child understood the story', ()
   })
 })
 
+test('a passed Pick the Sound does not say the island lantern is lit', () => {
+  const copy = celebrationCopy(true, 'sound-trail', 'The island lantern is waiting.', 'Blend Bay')
+
+  assert.equal(copy.title, 'Keep glowing')
+  assert.equal(copy.storyLine, 'The Blend Bay lantern is waiting.')
+  assert.doesNotMatch(copy.title, /Lantern Lit/)
+  assert.doesNotMatch(copy.storyLine, /lantern is lit/i)
+})
+
+test('a passed sound match leaves the Blend Bay lantern waiting', () => {
+  assert.deepEqual(celebrationCopy(true, 'sound-trail', 'This lantern is lit. The map is waiting.', 'Blend Bay'), {
+    title: 'Keep glowing',
+    storyLine: 'The Blend Bay lantern is waiting.',
+  })
+})
+
 test('comprehension stars come from that child\'s saved accuracy', () => {
   const child = createChildSave({ nickname: 'Maya', avatar: 'fox', grade: '2' })
   child.progress.comprehension.recentAccuracy = 0.8

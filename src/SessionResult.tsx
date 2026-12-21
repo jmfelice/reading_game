@@ -40,6 +40,7 @@ type SessionResultProps = {
   child: ChildSave | null
   earned: EarnedRewards | null
   challengeType: string
+  islandName?: string | null
   passed: boolean
   showGlowNote?: boolean
   retryLabel: string | null
@@ -66,6 +67,7 @@ export function SessionResult({
   child,
   earned,
   challengeType,
+  islandName = null,
   passed,
   showGlowNote = false,
   retryLabel,
@@ -74,7 +76,7 @@ export function SessionResult({
   onOpenParentView,
 }: SessionResultProps) {
   const progress = child?.progress ?? null
-  const copy = celebrationCopy(passed, challengeType, message)
+  const copy = celebrationCopy(passed, challengeType, message, islandName)
   const pageTitle =
     pack && earned?.restoredPageId ? (storyById(pack, earned.restoredPageId)?.title ?? null) : null
   const lines = earned ? rewardLines(earned, pageTitle) : []
