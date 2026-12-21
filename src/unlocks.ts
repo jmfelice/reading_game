@@ -277,13 +277,24 @@ export function lockReasonTitle(
 }
 
 function withTodayPages(progress: ChildProgress, today: string): ChildProgress {
-  if (progress.pagesRestoredToday.date === today) {
+  const pagesAreToday = progress.pagesRestoredToday.date === today
+  const minutesAreToday = progress.habit.minutesReadToday?.date === today
+
+  if (pagesAreToday && minutesAreToday) {
     return progress
   }
 
   return {
     ...progress,
-    pagesRestoredToday: { date: today, storyIds: [] },
+    pagesRestoredToday: pagesAreToday
+      ? progress.pagesRestoredToday
+      : { date: today, storyIds: [] },
+    habit: {
+      ...progress.habit,
+      minutesReadToday: minutesAreToday
+        ? progress.habit.minutesReadToday
+        : { date: today, minutes: 0 },
+    },
   }
 }
 
@@ -358,11 +369,16 @@ function withRecordedDetails(
   let next = { ...progress }
 
   if (details.minutesRead && details.minutesRead > 0) {
+    const todayMinutes = next.habit.minutesReadToday ?? { date: '', minutes: 0 }
     next = {
       ...next,
       habit: {
         ...next.habit,
         minutesRead: Math.round((next.habit.minutesRead + details.minutesRead) * 100) / 100,
+        minutesReadToday: {
+          date: todayMinutes.date,
+          minutes: Math.round((todayMinutes.minutes + details.minutesRead) * 100) / 100,
+        },
       },
     }
   }

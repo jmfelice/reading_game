@@ -90,6 +90,10 @@ export type ChildProgress = {
   }
   habit: {
     minutesRead: number
+    minutesReadToday: {
+      date: string
+      minutes: number
+    }
     pagesRestored: number
     libraryPagesRead: number
     creaturesFound: string[]
@@ -160,6 +164,10 @@ export function emptyProgress(grade: Grade): ChildProgress {
     },
     habit: {
       minutesRead: 0,
+      minutesReadToday: {
+        date: '',
+        minutes: 0,
+      },
       pagesRestored: 0,
       libraryPagesRead: 0,
       creaturesFound: [],
@@ -272,6 +280,24 @@ function asNullableNumber(value: unknown): number | null {
   return typeof value === 'number' && Number.isFinite(value) ? value : null
 }
 
+function asTodayMinutes(
+  value: unknown,
+  empty: { date: string; minutes: number },
+): { date: string; minutes: number } {
+  if (!value || typeof value !== 'object') {
+    return empty
+  }
+
+  const record = value as { date?: unknown; minutes?: unknown }
+  return {
+    date: typeof record.date === 'string' ? record.date : empty.date,
+    minutes:
+      typeof record.minutes === 'number' && Number.isFinite(record.minutes)
+        ? record.minutes
+        : empty.minutes,
+  }
+}
+
 function asSkillPracticeDates(value: unknown): Record<string, string> {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
     return {}
@@ -343,6 +369,11 @@ export function hydrateProgress(grade: Grade, stored: unknown): ChildProgress {
     habit: {
       ...empty.habit,
       ...(progress.habit ?? {}),
+      minutesRead:
+        typeof progress.habit?.minutesRead === 'number' && Number.isFinite(progress.habit.minutesRead)
+          ? progress.habit.minutesRead
+          : empty.habit.minutesRead,
+      minutesReadToday: asTodayMinutes(progress.habit?.minutesReadToday, empty.habit.minutesReadToday),
       creaturesFound: asStringArray(progress.habit?.creaturesFound),
     },
     rewards: {
