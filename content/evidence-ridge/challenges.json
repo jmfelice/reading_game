@@ -2,92 +2,49 @@
   "solYear": 2024,
   "records": [
     {
-      "id": "challenge-4-p1-sound-trail",
+      "id": "challenge-4-p1-words-falling",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p1-two-notes-from-the-lookout",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 1,
       "cluster": 1,
-      "mapNodeId": "node-4-p1-sound-trail",
+      "mapNodeId": "node-4-p1-words-falling",
       "orderOnPath": 1,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [],
         "opensNodes": [
           "challenge-4-p1-page-read"
         ],
-        "notes": "First node on Evidence Ridge is open."
+        "notes": "First node on this island is Words Falling."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p1-trail-lookout",
-            "task": "Break lookout into syllables.",
-            "target": "lookout",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "look-out-0",
-                "label": "look-out",
-                "correct": true
-              },
-              {
-                "id": "loo-kout-1",
-                "label": "loo-kout",
-                "correct": false
-              },
-              {
-                "id": "lo-okout-2",
-                "label": "lo-okout",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p1-trail-accounts",
-            "task": "Split the prefix or ending.",
-            "target": "accounts",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ac-counts-0",
-                "label": "ac-counts",
-                "correct": true
-              },
-              {
-                "id": "acc-ounts-1",
-                "label": "acc-ounts",
-                "correct": false
-              },
-              {
-                "id": "account-s-2",
-                "label": "account-s",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "lookout",
+          "cracked",
+          "accounts",
+          "evidence"
         ]
       }
     },
@@ -131,7 +88,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p1-sound-trail"
+          "challenge-4-p1-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p1-word-chest",
@@ -232,6 +189,11 @@
               "id": "wrong",
               "label": "sleeps",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -255,6 +217,11 @@
             {
               "id": "wrong",
               "label": "song",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -280,6 +247,11 @@
               "id": "wrong",
               "label": "lanterns",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -303,6 +275,11 @@
             {
               "id": "wrong",
               "label": "hides",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -502,31 +479,126 @@
       }
     },
     {
-      "id": "challenge-4-p2-sound-trail",
+      "id": "challenge-4-p1-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p1-two-notes-from-the-lookout",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-4-p1-sound-trail",
+      "orderOnPath": 6,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p1-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "First node on Evidence Ridge is open."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p1-trail-lookout",
+            "task": "Break lookout into syllables.",
+            "target": "lookout",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "look-out-0",
+                "label": "look-out",
+                "correct": true
+              },
+              {
+                "id": "loo-kout-1",
+                "label": "loo-kout",
+                "correct": false
+              },
+              {
+                "id": "lo-okout-2",
+                "label": "lo-okout",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p1-trail-accounts",
+            "task": "Split the prefix or ending.",
+            "target": "accounts",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ac-counts-0",
+                "label": "ac-counts",
+                "correct": true
+              },
+              {
+                "id": "acc-ounts-1",
+                "label": "acc-ounts",
+                "correct": false
+              },
+              {
+                "id": "account-s-2",
+                "label": "account-s",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p2-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p2-the-keeper-who-compared",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 2,
       "cluster": 1,
-      "mapNodeId": "node-4-p2-sound-trail",
-      "orderOnPath": 6,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p2-words-falling",
+      "orderOnPath": 7,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -538,58 +610,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p2-trail-compared",
-            "task": "Split the suffix from the base word.",
-            "target": "compared",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "compar-ed-0",
-                "label": "compar-ed",
-                "correct": true
-              },
-              {
-                "id": "comp-ared-1",
-                "label": "comp-ared",
-                "correct": false
-              },
-              {
-                "id": "co-mpared-2",
-                "label": "co-mpared",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p2-trail-evidence",
-            "task": "Break evidence into syllables.",
-            "target": "evidence",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ev-i-dence-0",
-                "label": "ev-i-dence",
-                "correct": true
-              },
-              {
-                "id": "evid-ence-1",
-                "label": "evid-ence",
-                "correct": false
-              },
-              {
-                "id": "e-vidence-2",
-                "label": "e-vidence",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "quoted",
+          "evidence",
+          "compared",
+          "cause"
         ]
       }
     },
@@ -604,7 +629,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-4-p2-page-read",
-      "orderOnPath": 7,
+      "orderOnPath": 8,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -629,7 +654,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p2-sound-trail"
+          "challenge-4-p2-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p2-word-chest",
@@ -685,7 +710,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-4-p2-word-chest",
-      "orderOnPath": 8,
+      "orderOnPath": 9,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -730,6 +755,11 @@
               "id": "wrong",
               "label": "opposite",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -753,6 +783,11 @@
             {
               "id": "wrong",
               "label": "a guess",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -778,6 +813,11 @@
               "id": "wrong",
               "label": "harbor cake",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -801,6 +841,11 @@
             {
               "id": "wrong",
               "label": "when lunch started",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -827,7 +872,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-4-p2-meaning-check",
-      "orderOnPath": 9,
+      "orderOnPath": 10,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -964,7 +1009,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-4-p2-glow-read",
-      "orderOnPath": 10,
+      "orderOnPath": 11,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -995,31 +1040,126 @@
       }
     },
     {
-      "id": "challenge-4-p3-sound-trail",
+      "id": "challenge-4-p2-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p2-the-keeper-who-compared",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-4-p2-sound-trail",
+      "orderOnPath": 12,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p2-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p2-trail-compared",
+            "task": "Split the suffix from the base word.",
+            "target": "compared",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "compar-ed-0",
+                "label": "compar-ed",
+                "correct": true
+              },
+              {
+                "id": "comp-ared-1",
+                "label": "comp-ared",
+                "correct": false
+              },
+              {
+                "id": "co-mpared-2",
+                "label": "co-mpared",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p2-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p3-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p3-details-that-support-an-idea",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 3,
       "cluster": 1,
-      "mapNodeId": "node-4-p3-sound-trail",
-      "orderOnPath": 11,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p3-words-falling",
+      "orderOnPath": 13,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -1031,58 +1171,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p3-trail-supporting",
-            "task": "Split the suffix from the base word.",
-            "target": "supporting",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "support-ing-0",
-                "label": "support-ing",
-                "correct": true
-              },
-              {
-                "id": "sup-porting-1",
-                "label": "sup-porting",
-                "correct": false
-              },
-              {
-                "id": "su-pporting-2",
-                "label": "su-pporting",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p3-trail-paragraph",
-            "task": "Break paragraph into syllables.",
-            "target": "paragraph",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "par-a-graph-0",
-                "label": "par-a-graph",
-                "correct": true
-              },
-              {
-                "id": "para-graph-1",
-                "label": "para-graph",
-                "correct": false
-              },
-              {
-                "id": "p-aragraph-2",
-                "label": "p-aragraph",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "supporting",
+          "paragraph",
+          "connect",
+          "evidence"
         ]
       }
     },
@@ -1097,7 +1190,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-4-p3-page-read",
-      "orderOnPath": 12,
+      "orderOnPath": 14,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -1124,7 +1217,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p3-sound-trail"
+          "challenge-4-p3-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p3-word-chest",
@@ -1180,7 +1273,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-4-p3-word-chest",
-      "orderOnPath": 13,
+      "orderOnPath": 15,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -1225,6 +1318,11 @@
               "id": "wrong",
               "label": "hide",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1248,6 +1346,11 @@
             {
               "id": "wrong",
               "label": "snack",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1273,6 +1376,11 @@
               "id": "wrong",
               "label": "run away",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1296,6 +1404,11 @@
             {
               "id": "wrong",
               "label": "wish",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1322,7 +1435,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-4-p3-meaning-check",
-      "orderOnPath": 14,
+      "orderOnPath": 16,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -1458,7 +1571,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-4-p3-glow-read",
-      "orderOnPath": 15,
+      "orderOnPath": 17,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -1489,31 +1602,126 @@
       }
     },
     {
-      "id": "challenge-4-p4-sound-trail",
+      "id": "challenge-4-p3-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p3-details-that-support-an-idea",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-4-p3-sound-trail",
+      "orderOnPath": 18,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p3-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p3-trail-supporting",
+            "task": "Split the suffix from the base word.",
+            "target": "supporting",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "support-ing-0",
+                "label": "support-ing",
+                "correct": true
+              },
+              {
+                "id": "sup-porting-1",
+                "label": "sup-porting",
+                "correct": false
+              },
+              {
+                "id": "su-pporting-2",
+                "label": "su-pporting",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p3-trail-paragraph",
+            "task": "Break paragraph into syllables.",
+            "target": "paragraph",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "par-a-graph-0",
+                "label": "par-a-graph",
+                "correct": true
+              },
+              {
+                "id": "para-graph-1",
+                "label": "para-graph",
+                "correct": false
+              },
+              {
+                "id": "p-aragraph-2",
+                "label": "p-aragraph",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p4-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p4-words-in-a-ridge-report",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 4,
       "cluster": 1,
-      "mapNodeId": "node-4-p4-sound-trail",
-      "orderOnPath": 16,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p4-words-falling",
+      "orderOnPath": 19,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -1525,58 +1733,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p4-trail-repaired",
-            "task": "Split the prefix from the base word.",
-            "target": "repaired",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "re-paired-0",
-                "label": "re-paired",
-                "correct": true
-              },
-              {
-                "id": "rep-aired-1",
-                "label": "rep-aired",
-                "correct": false
-              },
-              {
-                "id": "r-epaired-2",
-                "label": "r-epaired",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p4-trail-disagree",
-            "task": "Split the prefix from the base word.",
-            "target": "disagree",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "dis-agree-0",
-                "label": "dis-agree",
-                "correct": true
-              },
-              {
-                "id": "di-sagree-1",
-                "label": "di-sagree",
-                "correct": false
-              },
-              {
-                "id": "d-isagree-2",
-                "label": "d-isagree",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "precise",
+          "fractured",
+          "synonyms",
+          "disagree"
         ]
       }
     },
@@ -1591,7 +1752,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-4-p4-page-read",
-      "orderOnPath": 17,
+      "orderOnPath": 20,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -1618,7 +1779,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p4-sound-trail"
+          "challenge-4-p4-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p4-word-chest",
@@ -1674,7 +1835,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-4-p4-word-chest",
-      "orderOnPath": 18,
+      "orderOnPath": 21,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -1719,6 +1880,11 @@
               "id": "wrong",
               "label": "guessed",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1742,6 +1908,11 @@
             {
               "id": "wrong",
               "label": "invisible",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1767,6 +1938,11 @@
               "id": "wrong",
               "label": "opposites",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1790,6 +1966,11 @@
             {
               "id": "wrong",
               "label": "always",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1816,7 +1997,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-4-p4-meaning-check",
-      "orderOnPath": 19,
+      "orderOnPath": 22,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -1958,7 +2139,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-4-p4-glow-read",
-      "orderOnPath": 20,
+      "orderOnPath": 23,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -1989,6 +2170,97 @@
       }
     },
     {
+      "id": "challenge-4-p4-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p4-words-in-a-ridge-report",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-4-p4-sound-trail",
+      "orderOnPath": 24,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p4-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p4-trail-repaired",
+            "task": "Split the prefix from the base word.",
+            "target": "repaired",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-paired-0",
+                "label": "re-paired",
+                "correct": true
+              },
+              {
+                "id": "rep-aired-1",
+                "label": "rep-aired",
+                "correct": false
+              },
+              {
+                "id": "r-epaired-2",
+                "label": "r-epaired",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p4-trail-disagree",
+            "task": "Split the prefix from the base word.",
+            "target": "disagree",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dis-agree-0",
+                "label": "dis-agree",
+                "correct": true
+              },
+              {
+                "id": "di-sagree-1",
+                "label": "di-sagree",
+                "correct": false
+              },
+              {
+                "id": "d-isagree-2",
+                "label": "d-isagree",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "challenge-4-cluster-1-review-gate",
       "kind": "challenge",
       "challengeType": "review-gate",
@@ -1999,7 +2271,7 @@
       "pageNumber": null,
       "cluster": 1,
       "mapNodeId": "node-4-cluster-1-review-gate",
-      "orderOnPath": 21,
+      "orderOnPath": 25,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",
@@ -2126,31 +2398,35 @@
       }
     },
     {
-      "id": "challenge-4-p5-sound-trail",
+      "id": "challenge-4-p5-words-falling",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p5-mira-and-the-second-account",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 5,
       "cluster": 2,
-      "mapNodeId": "node-4-p5-sound-trail",
-      "orderOnPath": 22,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p5-words-falling",
+      "orderOnPath": 26,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -2163,58 +2439,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p5-trail-trimmed",
-            "task": "Split the suffix from the base word.",
-            "target": "trimmed",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "trimm-ed-0",
-                "label": "trimm-ed",
-                "correct": true
-              },
-              {
-                "id": "trim-med-1",
-                "label": "trim-med",
-                "correct": false
-              },
-              {
-                "id": "tri-mmed-2",
-                "label": "tri-mmed",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p5-trail-quoted",
-            "task": "Split the suffix from the base word.",
-            "target": "quoted",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "quot-ed-0",
-                "label": "quot-ed",
-                "correct": true
-              },
-              {
-                "id": "quo-ted-1",
-                "label": "quo-ted",
-                "correct": false
-              },
-              {
-                "id": "q-uoted-2",
-                "label": "q-uoted",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "trimmed",
+          "log",
+          "proved",
+          "quoted"
         ]
       }
     },
@@ -2229,7 +2458,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-4-p5-page-read",
-      "orderOnPath": 23,
+      "orderOnPath": 27,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2254,7 +2483,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p5-sound-trail"
+          "challenge-4-p5-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p5-word-chest",
@@ -2310,7 +2539,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-4-p5-word-chest",
-      "orderOnPath": 24,
+      "orderOnPath": 28,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -2355,6 +2584,11 @@
               "id": "wrong",
               "label": "invisible",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2378,6 +2612,11 @@
             {
               "id": "wrong",
               "label": "song",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2403,6 +2642,11 @@
               "id": "wrong",
               "label": "hidden",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2426,6 +2670,11 @@
             {
               "id": "wrong",
               "label": "missing",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2452,7 +2701,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-4-p5-meaning-check",
-      "orderOnPath": 25,
+      "orderOnPath": 29,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -2594,7 +2843,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-4-p5-glow-read",
-      "orderOnPath": 26,
+      "orderOnPath": 30,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -2625,31 +2874,126 @@
       }
     },
     {
-      "id": "challenge-4-p6-sound-trail",
+      "id": "challenge-4-p5-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p5-mira-and-the-second-account",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-4-p5-sound-trail",
+      "orderOnPath": 31,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p5-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p5-trail-trimmed",
+            "task": "Split the suffix from the base word.",
+            "target": "trimmed",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "trimm-ed-0",
+                "label": "trimm-ed",
+                "correct": true
+              },
+              {
+                "id": "trim-med-1",
+                "label": "trim-med",
+                "correct": false
+              },
+              {
+                "id": "tri-mmed-2",
+                "label": "tri-mmed",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p5-trail-quoted",
+            "task": "Split the suffix from the base word.",
+            "target": "quoted",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "quot-ed-0",
+                "label": "quot-ed",
+                "correct": true
+              },
+              {
+                "id": "quo-ted-1",
+                "label": "quo-ted",
+                "correct": false
+              },
+              {
+                "id": "q-uoted-2",
+                "label": "q-uoted",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p6-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p6-two-accounts-of-the-same-wind",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 6,
       "cluster": 2,
-      "mapNodeId": "node-4-p6-sound-trail",
-      "orderOnPath": 27,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p6-words-falling",
+      "orderOnPath": 32,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -2661,58 +3005,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p6-trail-focuses",
-            "task": "Split the suffix from the base word.",
-            "target": "focuses",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "focus-es-0",
-                "label": "focus-es",
-                "correct": true
-              },
-              {
-                "id": "focu-ses-1",
-                "label": "focu-ses",
-                "correct": false
-              },
-              {
-                "id": "fo-cuses-2",
-                "label": "fo-cuses",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p6-trail-compares",
-            "task": "Split the suffix from the base word.",
-            "target": "compares",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "compar-es-0",
-                "label": "compar-es",
-                "correct": true
-              },
-              {
-                "id": "comp-ares-1",
-                "label": "comp-ares",
-                "correct": false
-              },
-              {
-                "id": "co-mpares-2",
-                "label": "co-mpares",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "gusts",
+          "focuses",
+          "slate",
+          "compares"
         ]
       }
     },
@@ -2727,7 +3024,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-4-p6-page-read",
-      "orderOnPath": 28,
+      "orderOnPath": 33,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2756,7 +3053,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p6-sound-trail"
+          "challenge-4-p6-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p6-word-chest",
@@ -2812,7 +3109,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-4-p6-word-chest",
-      "orderOnPath": 29,
+      "orderOnPath": 34,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -2857,6 +3154,11 @@
               "id": "wrong",
               "label": "oil",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2880,6 +3182,11 @@
             {
               "id": "wrong",
               "label": "harbor lunch",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2905,6 +3212,11 @@
               "id": "wrong",
               "label": "maps of cakes",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2928,6 +3240,11 @@
             {
               "id": "wrong",
               "label": "asleep",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2954,7 +3271,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-4-p6-meaning-check",
-      "orderOnPath": 30,
+      "orderOnPath": 35,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -3094,7 +3411,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-4-p6-glow-read",
-      "orderOnPath": 31,
+      "orderOnPath": 36,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -3125,31 +3442,126 @@
       }
     },
     {
-      "id": "challenge-4-p7-sound-trail",
+      "id": "challenge-4-p6-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p6-two-accounts-of-the-same-wind",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-4-p6-sound-trail",
+      "orderOnPath": 37,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p6-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p6-trail-focuses",
+            "task": "Split the suffix from the base word.",
+            "target": "focuses",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "focus-es-0",
+                "label": "focus-es",
+                "correct": true
+              },
+              {
+                "id": "focu-ses-1",
+                "label": "focu-ses",
+                "correct": false
+              },
+              {
+                "id": "fo-cuses-2",
+                "label": "fo-cuses",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p6-trail-compares",
+            "task": "Split the suffix from the base word.",
+            "target": "compares",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "compar-es-0",
+                "label": "compar-es",
+                "correct": true
+              },
+              {
+                "id": "comp-ares-1",
+                "label": "comp-ares",
+                "correct": false
+              },
+              {
+                "id": "co-mpares-2",
+                "label": "co-mpares",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p7-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p7-the-page-mira-almost-skipped",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 7,
       "cluster": 2,
-      "mapNodeId": "node-4-p7-sound-trail",
-      "orderOnPath": 32,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p7-words-falling",
+      "orderOnPath": 38,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -3161,58 +3573,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p7-trail-realized",
-            "task": "Split the suffix from the base word.",
-            "target": "realized",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "realiz-ed-0",
-                "label": "realiz-ed",
-                "correct": true
-              },
-              {
-                "id": "rea-lized-1",
-                "label": "rea-lized",
-                "correct": false
-              },
-              {
-                "id": "re-alized-2",
-                "label": "re-alized",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p7-trail-paragraph",
-            "task": "Break paragraph into syllables.",
-            "target": "paragraph",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "par-a-graph-0",
-                "label": "par-a-graph",
-                "correct": true
-              },
-              {
-                "id": "para-graph-1",
-                "label": "para-graph",
-                "correct": false
-              },
-              {
-                "id": "p-aragraph-2",
-                "label": "p-aragraph",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "rumor",
+          "claim",
+          "realized",
+          "evidence"
         ]
       }
     },
@@ -3227,7 +3592,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-4-p7-page-read",
-      "orderOnPath": 33,
+      "orderOnPath": 39,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -3252,7 +3617,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p7-sound-trail"
+          "challenge-4-p7-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p7-word-chest",
@@ -3308,7 +3673,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-4-p7-word-chest",
-      "orderOnPath": 34,
+      "orderOnPath": 40,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -3353,6 +3718,11 @@
               "id": "wrong",
               "label": "a log",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3376,6 +3746,11 @@
             {
               "id": "wrong",
               "label": "invisible",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3401,6 +3776,11 @@
               "id": "wrong",
               "label": "hid",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3424,6 +3804,11 @@
             {
               "id": "wrong",
               "label": "erases",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3450,7 +3835,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-4-p7-meaning-check",
-      "orderOnPath": 35,
+      "orderOnPath": 41,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -3586,7 +3971,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-4-p7-glow-read",
-      "orderOnPath": 36,
+      "orderOnPath": 42,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -3617,31 +4002,126 @@
       }
     },
     {
-      "id": "challenge-4-p8-sound-trail",
+      "id": "challenge-4-p7-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p7-the-page-mira-almost-skipped",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-4-p7-sound-trail",
+      "orderOnPath": 43,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p7-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p7-trail-realized",
+            "task": "Split the suffix from the base word.",
+            "target": "realized",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "realiz-ed-0",
+                "label": "realiz-ed",
+                "correct": true
+              },
+              {
+                "id": "rea-lized-1",
+                "label": "rea-lized",
+                "correct": false
+              },
+              {
+                "id": "re-alized-2",
+                "label": "re-alized",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p7-trail-paragraph",
+            "task": "Break paragraph into syllables.",
+            "target": "paragraph",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "par-a-graph-0",
+                "label": "par-a-graph",
+                "correct": true
+              },
+              {
+                "id": "para-graph-1",
+                "label": "para-graph",
+                "correct": false
+              },
+              {
+                "id": "p-aragraph-2",
+                "label": "p-aragraph",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p8-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p8-authors-purpose-on-the-ridge",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 8,
       "cluster": 2,
-      "mapNodeId": "node-4-p8-sound-trail",
-      "orderOnPath": 37,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p8-words-falling",
+      "orderOnPath": 44,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -3653,58 +4133,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p8-trail-inform",
-            "task": "Break inform into syllables.",
-            "target": "inform",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "in-form-0",
-                "label": "in-form",
-                "correct": true
-              },
-              {
-                "id": "inf-orm-1",
-                "label": "inf-orm",
-                "correct": false
-              },
-              {
-                "id": "i-nform-2",
-                "label": "i-nform",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p8-trail-persuade",
-            "task": "Break persuade into syllables.",
-            "target": "persuade",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "per-suade-0",
-                "label": "per-suade",
-                "correct": true
-              },
-              {
-                "id": "pers-uade-1",
-                "label": "pers-uade",
-                "correct": false
-              },
-              {
-                "id": "pe-rsuade-2",
-                "label": "pe-rsuade",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "purpose",
+          "inform",
+          "persuade",
+          "entertain"
         ]
       }
     },
@@ -3719,7 +4152,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-4-p8-page-read",
-      "orderOnPath": 38,
+      "orderOnPath": 45,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -3746,7 +4179,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p8-sound-trail"
+          "challenge-4-p8-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p8-word-chest",
@@ -3802,7 +4235,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-4-p8-word-chest",
-      "orderOnPath": 39,
+      "orderOnPath": 46,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -3847,6 +4280,11 @@
               "id": "wrong",
               "label": "cover",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3870,6 +4308,11 @@
             {
               "id": "wrong",
               "label": "only jokes",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3895,6 +4338,11 @@
               "id": "wrong",
               "label": "forget",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3918,6 +4366,11 @@
             {
               "id": "wrong",
               "label": "the oil bowl",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3944,7 +4397,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-4-p8-meaning-check",
-      "orderOnPath": 40,
+      "orderOnPath": 47,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -4083,7 +4536,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-4-p8-glow-read",
-      "orderOnPath": 41,
+      "orderOnPath": 48,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -4114,6 +4567,97 @@
       }
     },
     {
+      "id": "challenge-4-p8-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p8-authors-purpose-on-the-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-4-p8-sound-trail",
+      "orderOnPath": 49,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p8-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p8-trail-inform",
+            "task": "Break inform into syllables.",
+            "target": "inform",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "in-form-0",
+                "label": "in-form",
+                "correct": true
+              },
+              {
+                "id": "inf-orm-1",
+                "label": "inf-orm",
+                "correct": false
+              },
+              {
+                "id": "i-nform-2",
+                "label": "i-nform",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p8-trail-persuade",
+            "task": "Break persuade into syllables.",
+            "target": "persuade",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "per-suade-0",
+                "label": "per-suade",
+                "correct": true
+              },
+              {
+                "id": "pers-uade-1",
+                "label": "pers-uade",
+                "correct": false
+              },
+              {
+                "id": "pe-rsuade-2",
+                "label": "pe-rsuade",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "challenge-4-cluster-2-review-gate",
       "kind": "challenge",
       "challengeType": "review-gate",
@@ -4124,7 +4668,7 @@
       "pageNumber": null,
       "cluster": 2,
       "mapNodeId": "node-4-cluster-2-review-gate",
-      "orderOnPath": 42,
+      "orderOnPath": 50,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",
@@ -4251,31 +4795,35 @@
       }
     },
     {
-      "id": "challenge-4-p9-sound-trail",
+      "id": "challenge-4-p9-words-falling",
       "kind": "challenge",
-      "challengeType": "sound-trail",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p9-the-night-the-glass-was-replaced",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 9,
       "cluster": 3,
-      "mapNodeId": "node-4-p9-sound-trail",
-      "orderOnPath": 43,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p9-words-falling",
+      "orderOnPath": 51,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -4288,58 +4836,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p9-trail-replaced",
-            "task": "Split the prefix and suffix.",
-            "target": "replaced",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "re-plac-ed-0",
-                "label": "re-plac-ed",
-                "correct": true
-              },
-              {
-                "id": "rep-laced-1",
-                "label": "rep-laced",
-                "correct": false
-              },
-              {
-                "id": "r-eplaced-2",
-                "label": "r-eplaced",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p9-trail-admitted",
-            "task": "Split the suffix from the base word.",
-            "target": "admitted",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "admitt-ed-0",
-                "label": "admitt-ed",
-                "correct": true
-              },
-              {
-                "id": "admit-ted-1",
-                "label": "admit-ted",
-                "correct": false
-              },
-              {
-                "id": "ad-mitted-2",
-                "label": "ad-mitted",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "admitted",
+          "replaced",
+          "restored",
+          "evidence"
         ]
       }
     },
@@ -4354,7 +4855,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-4-p9-page-read",
-      "orderOnPath": 44,
+      "orderOnPath": 52,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -4379,7 +4880,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p9-sound-trail"
+          "challenge-4-p9-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p9-word-chest",
@@ -4435,7 +4936,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-4-p9-word-chest",
-      "orderOnPath": 45,
+      "orderOnPath": 53,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -4480,6 +4981,11 @@
               "id": "wrong",
               "label": "perfect proof",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4503,6 +5009,11 @@
             {
               "id": "wrong",
               "label": "paper",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4528,6 +5039,11 @@
               "id": "wrong",
               "label": "hidden",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4551,6 +5067,11 @@
             {
               "id": "wrong",
               "label": "rumor only",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4577,7 +5098,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-4-p9-meaning-check",
-      "orderOnPath": 46,
+      "orderOnPath": 54,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -4716,7 +5237,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-4-p9-glow-read",
-      "orderOnPath": 47,
+      "orderOnPath": 55,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -4747,31 +5268,126 @@
       }
     },
     {
-      "id": "challenge-4-p10-sound-trail",
+      "id": "challenge-4-p9-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p9-the-night-the-glass-was-replaced",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-4-p9-sound-trail",
+      "orderOnPath": 56,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p9-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p9-trail-replaced",
+            "task": "Split the prefix and suffix.",
+            "target": "replaced",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "re-plac-ed-0",
+                "label": "re-plac-ed",
+                "correct": true
+              },
+              {
+                "id": "rep-laced-1",
+                "label": "rep-laced",
+                "correct": false
+              },
+              {
+                "id": "r-eplaced-2",
+                "label": "r-eplaced",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p9-trail-admitted",
+            "task": "Split the suffix from the base word.",
+            "target": "admitted",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "admitt-ed-0",
+                "label": "admitt-ed",
+                "correct": true
+              },
+              {
+                "id": "admit-ted-1",
+                "label": "admit-ted",
+                "correct": false
+              },
+              {
+                "id": "ad-mitted-2",
+                "label": "ad-mitted",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p10-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p10-how-to-quote-evidence",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 10,
       "cluster": 3,
-      "mapNodeId": "node-4-p10-sound-trail",
-      "orderOnPath": 48,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p10-words-falling",
+      "orderOnPath": 57,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -4783,58 +5399,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p10-trail-paraphrase",
-            "task": "Break paraphrase into syllables.",
-            "target": "paraphrase",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "par-a-phrase-0",
-                "label": "par-a-phrase",
-                "correct": true
-              },
-              {
-                "id": "para-phrase-1",
-                "label": "para-phrase",
-                "correct": false
-              },
-              {
-                "id": "p-araphrase-2",
-                "label": "p-araphrase",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p10-trail-located",
-            "task": "Split the suffix from the base word.",
-            "target": "located",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "locat-ed-0",
-                "label": "locat-ed",
-                "correct": true
-              },
-              {
-                "id": "loca-ted-1",
-                "label": "loca-ted",
-                "correct": false
-              },
-              {
-                "id": "lo-cated-2",
-                "label": "lo-cated",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "quote",
+          "paraphrase",
+          "located",
+          "evidence"
         ]
       }
     },
@@ -4849,7 +5418,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-4-p10-page-read",
-      "orderOnPath": 49,
+      "orderOnPath": 58,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -4876,7 +5445,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p10-sound-trail"
+          "challenge-4-p10-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p10-word-chest",
@@ -4932,7 +5501,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-4-p10-word-chest",
-      "orderOnPath": 50,
+      "orderOnPath": 59,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -4977,6 +5546,11 @@
               "id": "wrong",
               "label": "opposite",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5000,6 +5574,11 @@
             {
               "id": "wrong",
               "label": "hidden",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5025,6 +5604,11 @@
               "id": "wrong",
               "label": "erased",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5048,6 +5632,11 @@
             {
               "id": "wrong",
               "label": "ignore",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5074,7 +5663,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-4-p10-meaning-check",
-      "orderOnPath": 51,
+      "orderOnPath": 60,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -5212,7 +5801,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-4-p10-glow-read",
-      "orderOnPath": 52,
+      "orderOnPath": 61,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -5243,31 +5832,126 @@
       }
     },
     {
-      "id": "challenge-4-p11-sound-trail",
+      "id": "challenge-4-p10-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p10-how-to-quote-evidence",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-4-p10-sound-trail",
+      "orderOnPath": 62,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p10-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p10-trail-paraphrase",
+            "task": "Break paraphrase into syllables.",
+            "target": "paraphrase",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "par-a-phrase-0",
+                "label": "par-a-phrase",
+                "correct": true
+              },
+              {
+                "id": "para-phrase-1",
+                "label": "para-phrase",
+                "correct": false
+              },
+              {
+                "id": "p-araphrase-2",
+                "label": "p-araphrase",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p10-trail-located",
+            "task": "Split the suffix from the base word.",
+            "target": "located",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "locat-ed-0",
+                "label": "locat-ed",
+                "correct": true
+              },
+              {
+                "id": "loca-ted-1",
+                "label": "loca-ted",
+                "correct": false
+              },
+              {
+                "id": "lo-cated-2",
+                "label": "lo-cated",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p11-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p11-comparing-a-tale-and-a-log",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 11,
       "cluster": 3,
-      "mapNodeId": "node-4-p11-sound-trail",
-      "orderOnPath": 53,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p11-words-falling",
+      "orderOnPath": 63,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -5279,58 +5963,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p11-trail-literary",
-            "task": "Break literary into syllables.",
-            "target": "literary",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "lit-er-ar-y-0",
-                "label": "lit-er-ar-y",
-                "correct": true
-              },
-              {
-                "id": "lite-rary-1",
-                "label": "lite-rary",
-                "correct": false
-              },
-              {
-                "id": "li-terary-2",
-                "label": "li-terary",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p11-trail-informational",
-            "task": "Break informational into parts.",
-            "target": "informational",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "in-for-ma-tion-al-0",
-                "label": "in-for-ma-tion-al",
-                "correct": true
-              },
-              {
-                "id": "inform-ational-1",
-                "label": "inform-ational",
-                "correct": false
-              },
-              {
-                "id": "infor-mational-2",
-                "label": "infor-mational",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "literary",
+          "informational",
+          "compared",
+          "account"
         ]
       }
     },
@@ -5345,7 +5982,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-4-p11-page-read",
-      "orderOnPath": 54,
+      "orderOnPath": 64,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -5372,7 +6009,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p11-sound-trail"
+          "challenge-4-p11-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p11-word-chest",
@@ -5428,7 +6065,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-4-p11-word-chest",
-      "orderOnPath": 55,
+      "orderOnPath": 65,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -5473,6 +6110,11 @@
               "id": "wrong",
               "label": "parts list only",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5496,6 +6138,11 @@
             {
               "id": "wrong",
               "label": "only feelings",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5521,6 +6168,11 @@
               "id": "wrong",
               "label": "empty bowl",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5544,6 +6196,11 @@
             {
               "id": "wrong",
               "label": "secret",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5570,7 +6227,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-4-p11-meaning-check",
-      "orderOnPath": 56,
+      "orderOnPath": 66,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -5712,7 +6369,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-4-p11-glow-read",
-      "orderOnPath": 57,
+      "orderOnPath": 67,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -5743,31 +6400,126 @@
       }
     },
     {
-      "id": "challenge-4-p12-sound-trail",
+      "id": "challenge-4-p11-sound-trail",
       "kind": "challenge",
       "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p11-comparing-a-tale-and-a-log",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-4-p11-sound-trail",
+      "orderOnPath": 68,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p11-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p11-trail-literary",
+            "task": "Break literary into syllables.",
+            "target": "literary",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "lit-er-ar-y-0",
+                "label": "lit-er-ar-y",
+                "correct": true
+              },
+              {
+                "id": "lite-rary-1",
+                "label": "lite-rary",
+                "correct": false
+              },
+              {
+                "id": "li-terary-2",
+                "label": "li-terary",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p11-trail-informational",
+            "task": "Break informational into parts.",
+            "target": "informational",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "in-for-ma-tion-al-0",
+                "label": "in-for-ma-tion-al",
+                "correct": true
+              },
+              {
+                "id": "inform-ational-1",
+                "label": "inform-ational",
+                "correct": false
+              },
+              {
+                "id": "infor-mational-2",
+                "label": "infor-mational",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge-4-p12-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
       "grade": "4",
       "island": "evidence-ridge",
       "storyId": "story-4-p12-lighting-evidence-ridge",
       "storyBeat": "evidence-ridge-two-accounts",
       "pageNumber": 12,
       "cluster": 3,
-      "mapNodeId": "node-4-p12-sound-trail",
-      "orderOnPath": 58,
-      "prompt": "Use a root, prefix, or suffix to read the word.",
+      "mapNodeId": "node-4-p12-words-falling",
+      "orderOnPath": 69,
+      "prompt": "Read the falling word, then tap what it means.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
-        "foundations"
+        "foundations",
+        "vocabulary"
       ],
       "solCodes": [
-        "4.FFR.3"
+        "4.FFR.3",
+        "4.RV.1"
       ],
       "skillIds": [
-        "skill-4-ffr-3"
+        "skill-4-ffr-3",
+        "skill-4-rv-1"
       ],
       "records": [
-        "foundations-accuracy"
+        "foundations-accuracy",
+        "words-met"
       ],
       "unlock": {
         "opensAfter": [
@@ -5779,58 +6531,11 @@
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
       "payload": {
-        "trailKind": "word-part",
-        "items": [
-          {
-            "id": "g4-p12-trail-disagreement",
-            "task": "Split the prefix and suffix.",
-            "target": "disagreement",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "dis-agree-ment-0",
-                "label": "dis-agree-ment",
-                "correct": true
-              },
-              {
-                "id": "disag-reement-1",
-                "label": "disag-reement",
-                "correct": false
-              },
-              {
-                "id": "di-sagreement-2",
-                "label": "di-sagreement",
-                "correct": false
-              }
-            ]
-          },
-          {
-            "id": "g4-p12-trail-evidence",
-            "task": "Break evidence into syllables.",
-            "target": "evidence",
-            "solCodes": [
-              "4.FFR.3"
-            ],
-            "choices": [
-              {
-                "id": "ev-i-dence-0",
-                "label": "ev-i-dence",
-                "correct": true
-              },
-              {
-                "id": "evid-ence-1",
-                "label": "evid-ence",
-                "correct": false
-              },
-              {
-                "id": "e-vidence-2",
-                "label": "e-vidence",
-                "correct": false
-              }
-            ]
-          }
+        "words": [
+          "compare",
+          "theme",
+          "disagreement",
+          "evidence"
         ]
       }
     },
@@ -5845,7 +6550,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-4-p12-page-read",
-      "orderOnPath": 59,
+      "orderOnPath": 70,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -5872,7 +6577,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-4-p12-sound-trail"
+          "challenge-4-p12-words-falling"
         ],
         "opensNodes": [
           "challenge-4-p12-word-chest",
@@ -5928,7 +6633,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-4-p12-word-chest",
-      "orderOnPath": 60,
+      "orderOnPath": 71,
       "prompt": "Use the word in context.",
       "required": true,
       "passCondition": "completion",
@@ -5973,6 +6678,11 @@
               "id": "wrong",
               "label": "invisible",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5996,6 +6706,11 @@
             {
               "id": "wrong",
               "label": "lunch",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -6021,6 +6736,11 @@
               "id": "wrong",
               "label": "song",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -6044,6 +6764,11 @@
             {
               "id": "wrong",
               "label": "hid",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -6070,7 +6795,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-4-p12-meaning-check",
-      "orderOnPath": 61,
+      "orderOnPath": 72,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -6212,7 +6937,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-4-p12-glow-read",
-      "orderOnPath": 62,
+      "orderOnPath": 73,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -6243,6 +6968,97 @@
       }
     },
     {
+      "id": "challenge-4-p12-sound-trail",
+      "kind": "challenge",
+      "challengeType": "sound-trail",
+      "grade": "4",
+      "island": "evidence-ridge",
+      "storyId": "story-4-p12-lighting-evidence-ridge",
+      "storyBeat": "evidence-ridge-two-accounts",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-4-p12-sound-trail",
+      "orderOnPath": 74,
+      "prompt": "Read the hard sentence another way.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "comprehension",
+        "fluency"
+      ],
+      "solCodes": [
+        "4.DSR"
+      ],
+      "skillIds": [
+        "skill-4-dsr"
+      ],
+      "records": [
+        "foundations-accuracy"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-4-p12-page-read"
+        ],
+        "opensNodes": [],
+        "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
+      },
+      "payload": {
+        "trailKind": "word-part",
+        "items": [
+          {
+            "id": "g4-p12-trail-disagreement",
+            "task": "Split the prefix and suffix.",
+            "target": "disagreement",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "dis-agree-ment-0",
+                "label": "dis-agree-ment",
+                "correct": true
+              },
+              {
+                "id": "disag-reement-1",
+                "label": "disag-reement",
+                "correct": false
+              },
+              {
+                "id": "di-sagreement-2",
+                "label": "di-sagreement",
+                "correct": false
+              }
+            ]
+          },
+          {
+            "id": "g4-p12-trail-evidence",
+            "task": "Break evidence into syllables.",
+            "target": "evidence",
+            "solCodes": [
+              "4.FFR.3"
+            ],
+            "choices": [
+              {
+                "id": "ev-i-dence-0",
+                "label": "ev-i-dence",
+                "correct": true
+              },
+              {
+                "id": "evid-ence-1",
+                "label": "evid-ence",
+                "correct": false
+              },
+              {
+                "id": "e-vidence-2",
+                "label": "e-vidence",
+                "correct": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "challenge-4-cluster-3-review-gate",
       "kind": "challenge",
       "challengeType": "review-gate",
@@ -6253,7 +7069,7 @@
       "pageNumber": null,
       "cluster": 3,
       "mapNodeId": "node-4-cluster-3-review-gate",
-      "orderOnPath": 63,
+      "orderOnPath": 75,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",

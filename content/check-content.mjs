@@ -36,6 +36,7 @@ const ISLAND_BEATS = {
 };
 const CHALLENGE_TYPES = [
   "sound-trail",
+  "words-falling",
   "page-read",
   "glow-read",
   "word-chest",
@@ -423,7 +424,7 @@ if (blendBayGates.length !== 3) {
   fail(`Blend Bay chapter must have a Review Gate after every fourth page, found ${blendBayGates.length}`);
 }
 for (const page of blendBayPages) {
-  for (const type of ["sound-trail", "page-read", "word-chest", "meaning-check", "glow-read"]) {
+  for (const type of ["sound-trail", "words-falling", "page-read", "word-chest", "meaning-check", "glow-read"]) {
     if (!challenges.some((challenge) => challenge.storyId === page.id && challenge.challengeType === type)) {
       fail(`Blend Bay page ${page.id} is missing ${type}`);
     }
@@ -465,7 +466,7 @@ function checkFullChapter(island, grade, label) {
     fail(`${label} chapter must have a Review Gate after every fourth page, found ${gates.length}`);
   }
   for (const page of pages) {
-    for (const type of ["sound-trail", "page-read", "word-chest", "meaning-check", "glow-read"]) {
+    for (const type of ["sound-trail", "words-falling", "page-read", "word-chest", "meaning-check", "glow-read"]) {
       if (!challenges.some((challenge) => challenge.storyId === page.id && challenge.challengeType === type)) {
         fail(`${label} page ${page.id} is missing ${type}`);
       }

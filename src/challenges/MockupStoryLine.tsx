@@ -7,9 +7,10 @@ const LINE = 'The fox finds a map in the sand.'
 type MockupStoryLineProps = {
   story?: StoryRecord
   onWordTap?: (word: string) => void
+  glowMap?: boolean
 }
 
-export function MockupStoryLine({ story, onWordTap }: MockupStoryLineProps) {
+export function MockupStoryLine({ story, onWordTap, glowMap = true }: MockupStoryLineProps) {
   useReadingSpeak(() => {
     speakText(LINE)
   }, true)
@@ -38,7 +39,7 @@ export function MockupStoryLine({ story, onWordTap }: MockupStoryLineProps) {
           a
         </button>
         <button
-          className="passage-word glow mockup-map-word"
+          className={glowMap ? 'passage-word glow mockup-map-word' : 'passage-word mockup-map-word'}
           type="button"
           data-testid="vocab-map"
           onClick={() => tap('map')}

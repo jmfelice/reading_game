@@ -74,7 +74,7 @@
   font-size: inherit;
 }
 
-.mockup-story-line .passage-word.mockup-map-word {
+.mockup-story-line .passage-word.mockup-map-word.glow {
   font-size: 2.35em;
   line-height: 0.8;
   letter-spacing: 0.01em;
@@ -368,7 +368,7 @@
   font-weight: 800;
 }
 
-.reading-page .mockup-story-line .passage-word.mockup-map-word {
+.reading-page .mockup-story-line .passage-word.mockup-map-word.glow {
   color: #d49212;
   font-size: 2.35em;
   font-weight: 800;

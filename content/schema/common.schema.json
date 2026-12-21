@@ -48,6 +48,7 @@
       "description": "Map challenge types from the plan, including the optional Library Page.",
       "enum": [
         "sound-trail",
+        "words-falling",
         "page-read",
         "glow-read",
         "word-chest",
@@ -59,6 +60,7 @@
     "requiredChallengeType": {
       "enum": [
         "sound-trail",
+        "words-falling",
         "page-read",
         "glow-read",
         "word-chest",

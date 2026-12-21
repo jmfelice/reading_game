@@ -82,6 +82,7 @@
   ],
   "challengeTypes": [
     "sound-trail",
+    "words-falling",
     "page-read",
     "glow-read",
     "word-chest",

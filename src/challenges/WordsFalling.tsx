@@ -34,6 +34,27 @@ export function WordsFalling({ story, pageCount, gradeSpeak, onCaught }: WordsFa
   const target = words[index] ?? words[0] ?? 'map'
   const meaning = story?.vocabulary.find((item) => item.word === target)?.kidMeaning
     ?? `${target} is a story word.`
+  const meaningChoices = useMemo(() => {
+    const others = (story?.vocabulary ?? [])
+      .filter((item) => item.word !== target)
+      .map((item) => item.kidMeaning)
+    const fallback = [
+      'A path is a way to walk from one place to another.',
+      'Sand is the tiny grains on a beach.',
+      'Finds means to see something and pick it up or notice it.',
+    ].filter((text) => text !== meaning)
+    const wrong = [...others, ...fallback].filter((text, index, list) => list.indexOf(text) === index).slice(0, 2)
+    while (wrong.length < 2) {
+      wrong.push(wrong.length === 0 ? 'A lantern is a lamp that gives light.' : 'A shell is a hard cover from the sea.')
+    }
+    const choices = [
+      { id: 'meaning-right', label: meaning, correct: true },
+      { id: 'meaning-wrong-a', label: wrong[0] ?? '', correct: false },
+      { id: 'meaning-wrong-b', label: wrong[1] ?? '', correct: false },
+    ]
+    const shift = index % choices.length
+    return [...choices.slice(shift), ...choices.slice(0, shift)]
+  }, [index, meaning, story, target])
   const reduced =
     typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -133,25 +154,19 @@ export function WordsFalling({ story, pageCount, gradeSpeak, onCaught }: WordsFa
               {meaningReady ? `What is ${target}?` : `Tap the word ${target}.`}
             </h2>
             {meaningReady ? (
-              <div className="painted-choices two-up">
-                <button
-                  className="painted-card tone-plain"
-                  type="button"
-                  data-testid="falling-meaning-right"
-                  onClick={() => chooseMeaning(true)}
-                >
-                  <span className="painted-card-banner">{target}</span>
-                  <span className="painted-card-word">{meaning}</span>
-                </button>
-                <button
-                  className="painted-card tone-plain"
-                  type="button"
-                  data-testid="falling-meaning-wrong"
-                  onClick={() => chooseMeaning(false)}
-                >
-                  <span className="painted-card-banner">another word</span>
-                  <span className="painted-card-word">A different story word.</span>
-                </button>
+              <div className="painted-choices">
+                {meaningChoices.map((choice) => (
+                  <button
+                    key={choice.id}
+                    className="painted-card tone-plain"
+                    type="button"
+                    data-testid={choice.correct ? 'falling-meaning-right' : `falling-${choice.id}`}
+                    onClick={() => chooseMeaning(choice.correct)}
+                  >
+                    <span className="painted-card-banner">meaning</span>
+                    <span className="painted-card-word">{choice.label}</span>
+                  </button>
+                ))}
               </div>
             ) : (
               <p className="reading-status">Read the slow falling word, then tap it.</p>

@@ -15,6 +15,7 @@ export type IslandId = GradeIslandId | 'home-harbor'
 
 export const CHALLENGE_TYPES = [
   'sound-trail',
+  'words-falling',
   'page-read',
   'glow-read',
   'word-chest',
@@ -26,11 +27,12 @@ export const CHALLENGE_TYPES = [
 export type ChallengeType = (typeof CHALLENGE_TYPES)[number]
 
 export const CHALLENGE_TYPE_LABELS: Record<ChallengeType, string> = {
-  'sound-trail': 'Sound Trail',
+  'sound-trail': 'Pick the Sound',
+  'words-falling': 'Words Falling',
   'page-read': 'Page Read',
-  'glow-read': 'Glow Read',
-  'word-chest': 'Word Chest',
-  'meaning-check': 'Meaning Check',
+  'glow-read': 'Speed Reading',
+  'word-chest': 'Word Picking Game',
+  'meaning-check': 'Find a Word',
   'review-gate': 'Review Gate',
   'library-page': 'Library Page',
 }

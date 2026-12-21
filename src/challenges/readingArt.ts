@@ -50,6 +50,7 @@ export function islandPageCount(stories: StoryRecord[], island: string): number 
 
 export const FORM_LABELS = {
   'sound-trail': 'Pick the Sound',
+  'words-falling': 'Words Falling',
   'page-read': 'Page Read',
   'word-chest': 'Word Picking Game',
   'meaning-check': 'Find a Word',

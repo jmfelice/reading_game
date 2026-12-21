@@ -30,6 +30,7 @@ import { PaintedChoices } from './PaintedChoices.tsx'
 import { ReadingFrame } from './ReadingFrame.tsx'
 import { StoryPage } from './StoryPage.tsx'
 import { WordsFalling } from './WordsFalling.tsx'
+import { ReadAnotherWay } from './ReadAnotherWay.tsx'
 import { MockupStoryLine } from './MockupStoryLine.tsx'
 import { FORM_LABELS, isFoxMapStory, islandPageCount } from './readingArt.ts'
 import './reading-activity.css'
@@ -143,8 +144,12 @@ export function ChallengeScreen({
 
   const formName =
     challenge.challengeType === 'sound-trail'
-      ? 'pick-the-sound'
-      : challenge.challengeType === 'word-chest'
+      ? child.grade === '3' || child.grade === '4' || child.grade === '5'
+        ? 'read-another-way'
+        : 'pick-the-sound'
+      : challenge.challengeType === 'words-falling'
+        ? 'words-falling'
+        : challenge.challengeType === 'word-chest'
         ? 'word-picking'
         : challenge.challengeType === 'meaning-check'
           ? 'find-a-word'
@@ -164,16 +169,46 @@ export function ChallengeScreen({
       data-form={formName}
     >
       <h1 id="challenge-heading" className="caption-live">
-        {FORM_LABELS[challenge.challengeType]}
+        {challenge.challengeType === 'sound-trail' &&
+        (child.grade === '3' || child.grade === '4' || child.grade === '5')
+          ? 'Read It Another Way'
+          : FORM_LABELS[challenge.challengeType]}
       </h1>
 
-      {challenge.challengeType === 'sound-trail' ? (
+      {challenge.challengeType === 'sound-trail' &&
+      (child.grade === '3' || child.grade === '4' || child.grade === '5') ? (
+        <ReadAnotherWay
+          challenge={challenge}
+          story={story}
+          pageCount={pageCount}
+          meaning={meaningCheckForStory(pack, challenge.storyId)?.questions[0]}
+          onFinish={onFinish}
+        />
+      ) : null}
+      {challenge.challengeType === 'sound-trail' &&
+      child.grade !== '3' &&
+      child.grade !== '4' &&
+      child.grade !== '5' ? (
         <SoundTrailPlay
           challenge={challenge}
           story={story}
           pageCount={pageCount}
           grade={child.grade}
           onFinish={onFinish}
+        />
+      ) : null}
+      {challenge.challengeType === 'words-falling' ? (
+        <WordsFalling
+          story={story}
+          pageCount={pageCount}
+          gradeSpeak={earlyReader(child.grade)}
+          onCaught={() =>
+            onFinish({
+              minutesRead: 1,
+              skillIds: challenge.skillIds,
+              wordsMet: storyWordsOnPage(story),
+            })
+          }
         />
       ) : null}
       {challenge.challengeType === 'page-read' ? (
@@ -263,8 +298,8 @@ function SoundTrailPlay({
   const item = items[index]
 
   useEffect(() => {
-    if (item && earlyReader(grade)) {
-      speakText(`${item.task} ${item.target}`)
+    if (item) {
+      speakText(item.target, 'Listen, then tap the matching word.')
     }
   }, [grade, item])
 
@@ -310,7 +345,7 @@ function SoundTrailPlay({
         form="pick-the-sound"
         left={
           <StoryPage story={story} pageCount={pageCount}>
-            <p data-testid="pick-sound-target">{item.target}</p>
+            <p data-testid="pick-sound-target">Listen, then tap the matching word.</p>
           </StoryPage>
         }
         right={
@@ -319,7 +354,7 @@ function SoundTrailPlay({
               prompt={item.task}
               choices={item.choices}
               selectedId={selectedId}
-              onSpeak={() => speakText(`${item.task} ${item.target}`)}
+              onSpeak={() => speakText(item.target, 'Listen, then tap the matching word.')}
               onChoose={choose}
             />
             {feedback ? (
@@ -360,7 +395,6 @@ function PageReadPlay({
   onMiss: (details: ChallengePlayDetails) => void
 }) {
   const elapsed = useElapsed()
-  const [caughtWords, setCaughtWords] = useState(false)
   const [followed, setFollowed] = useState(false)
   const [wordsMet, setWordsMet] = useState<string[]>([])
   const [answers, setAnswers] = useState<AnswerMap>({})
@@ -381,17 +415,6 @@ function PageReadPlay({
       return
     }
     onMiss(details)
-  }
-
-  if (!caughtWords) {
-    return (
-      <WordsFalling
-        story={story}
-        pageCount={pageCount}
-        gradeSpeak={earlyReader(grade)}
-        onCaught={() => setCaughtWords(true)}
-      />
-    )
   }
 
   if (!followed) {
@@ -501,13 +524,17 @@ function chunkPassage(text: string, grade: Grade, sentences: string[] = []): str
 
   const lines = sentences.length > 0 ? sentences : [text]
   if (grade === '2') {
-    const first = wordsIn(lines[0] ?? text)
-    const mid = Math.max(1, Math.ceil(first.length / 2))
+    const firstLine = lines[0] ?? text
+    const first = wordsIn(firstLine)
+    const sandSplit =
+      first.length >= 7 && first.slice(-3).join(' ').toLowerCase() === 'in the sand'
+        ? first.length - 3
+        : Math.max(1, Math.ceil(first.length / 2))
     return [
-      first.slice(0, mid).join(' '),
-      first.slice(mid).join(' '),
+      first.slice(0, sandSplit).join(' '),
+      first.slice(sandSplit).join(' '),
       ...lines.slice(1),
-      lines[0] ?? text,
+      firstLine,
     ].filter(Boolean)
   }
 
@@ -558,7 +585,12 @@ function GlowReadPlay({
   const [chunkIndex, setChunkIndex] = useState(0)
   const [askingMeaning, setAskingMeaning] = useState(false)
   const [missed, setMissed] = useState<number[]>([])
-  const meaning = meaningCheckForStory(pack, challenge.storyId)?.questions[0]
+  const meaning =
+    story?.id === 'story-2-p1-map-in-sand'
+      ? pack.challenges.find(
+          (item) => item.storyId === story.id && item.challengeType === 'page-read',
+        )?.questions[0]
+      : meaningCheckForStory(pack, challenge.storyId)?.questions[0]
   const tokens = tokenizePassage(displayPassage)
   const wordTokenIndexes = tokens
     .map((token, index) => (token.isWord ? index : -1))
@@ -578,6 +610,9 @@ function GlowReadPlay({
       start += wordsIn(chunks[index] ?? '').length
     }
     const length = wordsIn(chunks[safeIndex] ?? '').length
+    if (askingMeaning) {
+      return []
+    }
     if (grade === '2' && safeIndex === chunks.length - 1) {
       return wordTokenIndexes.slice(0, wordsIn(story?.sentences[0] ?? displayPassage).length)
     }
@@ -646,7 +681,7 @@ function GlowReadPlay({
             <PassageView
               story={story}
               text={displayPassage}
-              highlightWords
+              highlightWords={false}
               tappableVocabulary={false}
               listenAlong={earlyReader(grade)}
               autoListen={grade === 'K'}
@@ -915,7 +950,7 @@ function MeaningCheckPlay({
         left={
           <StoryPage story={story} pageCount={pageCount}>
             {isFoxMapStory(story) ? (
-              <MockupStoryLine story={story} onWordTap={tapFindWord} />
+              <MockupStoryLine story={story} glowMap={false} onWordTap={tapFindWord} />
             ) : lookback ? (
               <PassageView
                 story={story}
