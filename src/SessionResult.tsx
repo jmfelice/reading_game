@@ -6,7 +6,7 @@ import { CreaturePortrait } from './reward/CreaturePortrait.tsx'
 import {
   BookMark,
   ClockMark,
-  ConfettiBurst,
+  FooterLeaf,
   GlowingLantern,
   IslesLogo,
   LockMark,
@@ -130,7 +130,6 @@ export function SessionResult({
         <CaptionStrip />
 
         <div className={passed ? 'reward-hero' : 'reward-hero dim'}>
-          {passed ? <ConfettiBurst /> : null}
           <GlowingLantern />
           <h1 id="result-heading">{copy.title}</h1>
           <p className="reward-story-line" data-testid="reward-story-line">
@@ -225,6 +224,7 @@ export function SessionResult({
         ) : null}
 
         <footer className="reward-footer">
+          <FooterLeaf side="left" />
           <button
             className="reward-parent"
             type="button"
@@ -262,6 +262,7 @@ export function SessionResult({
             <LockMark />
             Parent
           </button>
+          <FooterLeaf side="right" />
         </footer>
       </div>
     </section>

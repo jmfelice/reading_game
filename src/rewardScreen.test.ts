@@ -10,10 +10,12 @@ import {
   comprehensionCard,
   creatureRowIds,
   fluencyCard,
+  formatTodayMinutes,
   minutesReadToday,
   newWordsCount,
   storiesCount,
 } from './rewardScreen.ts'
+import { minutesFromMs } from './scoring.ts'
 import { applyChallengeOutcome, unlockedChallengeIds } from './unlocks.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -131,6 +133,50 @@ test('stars still do not skip a lantern after the reward screen numbers are save
   assert.ok(child.progress.rewards.stars > 0)
   assert.equal(child.progress.lanternsLit.includes('blend-bay'), false)
   assert.equal(unlockedChallengeIds(pack, child, today).includes('challenge-3-p1-sound-trail'), false)
+})
+
+test('a played check that lasts a moment still saves minutes', () => {
+  assert.equal(minutesFromMs(0), 0)
+  assert.equal(minutesFromMs(180), 0.01)
+  assert.equal(formatTodayMinutes(minutesFromMs(180)), 'less than 1 minute')
+})
+
+test('a missed Meaning Check still shows that child\'s saved minutes', () => {
+  const pack = loadPack()
+  let child = createChildSave({ nickname: 'Leo', avatar: 'fox', grade: '2' })
+  const today = '2026-12-20'
+
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-sound-trail', 'complete', today, {
+    minutesRead: minutesFromMs(180),
+  }).child
+  child = applyChallengeOutcome(pack, child, 'challenge-2-p1-page-read', 'complete', today, {
+    minutesRead: minutesFromMs(240),
+  }).child
+  const missed = applyChallengeOutcome(
+    pack,
+    child,
+    'challenge-2-p1-meaning-check',
+    'miss',
+    today,
+    {
+      minutesRead: minutesFromMs(120),
+      comprehension: {
+        correct: 0,
+        total: 1,
+        accuracy: 0,
+        literalCorrect: 0,
+        literalTotal: 1,
+        inferentialCorrect: 0,
+        inferentialTotal: 0,
+        answers: [],
+      },
+    },
+  )
+
+  assert.equal(missed.passed, false)
+  assert.equal(minutesReadToday(missed.child.progress, today), 0.03)
+  assert.equal(formatTodayMinutes(minutesReadToday(missed.child.progress, today)), 'less than 1 minute')
+  assert.equal(missed.child.progress.pagesRestored.includes('story-2-p1-map-in-sand'), false)
 })
 
 test('an older save without today\'s minutes still loads', () => {
