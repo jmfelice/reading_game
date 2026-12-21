@@ -1,9 +1,9 @@
 import { useEffect, useRef, type CSSProperties } from 'react'
 import {
-  CHALLENGE_TYPE_LABELS,
   islandById,
   islandChallenges,
   libraryChallengeForGrade,
+  pathChallengeLabel,
   storyById,
   type ChallengeRecord,
   type ContentPack,
@@ -176,7 +176,9 @@ export function IslandMap({
                           <span className="path-stone-lantern" />
                         </span>
                         <span className="path-stone-copy">
-                          <span className="node-type">{CHALLENGE_TYPE_LABELS[challenge.challengeType]}</span>
+                          <span className="node-type">
+                            {pathChallengeLabel(challenge.challengeType, island?.grade ?? child.grade)}
+                          </span>
                           <strong>{story?.title ?? challenge.prompt}</strong>
                           <span className="node-status">
                             {status === 'lit' ? 'Lit' : status === 'open' ? 'Glowing' : 'Dim'}

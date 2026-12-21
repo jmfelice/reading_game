@@ -268,7 +268,7 @@ main.shell.play-shell.island-shell {
 
 .island-trail-nodes li {
   position: absolute;
-  width: min(8.2rem, 24%);
+  width: min(9.4rem, 28%);
   transform: translate(-50%, -50%);
 }
 
@@ -350,6 +350,10 @@ main.shell.play-shell.island-shell {
   color: #3d6d74;
 }
 
+.path-stone .node-type {
+  line-height: 1.15;
+}
+
 .path-stone strong {
   font-size: 0.82rem;
   line-height: 1.2;
@@ -418,7 +422,7 @@ main.shell.play-shell.island-shell {
   }
 
   .island-trail-nodes li {
-    width: min(7.2rem, 30%);
+    width: min(8.2rem, 34%);
   }
 
   .path-stone.path-node {
