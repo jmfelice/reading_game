@@ -1,42 +1,55 @@
 import { useState } from 'react'
 import type { ContentPack } from './content.ts'
 import { exportFilename, childProgressExport, SAFETY_NOTE } from './familyExport.ts'
-import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
-import { avatarById, type ChildSave } from './profile.ts'
+import { AccessibilityBar } from './AccessibilityBar.tsx'
+import type { ChildSave } from './profile.ts'
+import { FamilyPortrait } from './family/FamilyPortrait.tsx'
 import {
   familyReports,
   PRACTICE_DISCLAIMER,
   type PracticeBar,
 } from './parentProgress.ts'
+import {
+  BookBadgeIcon,
+  FamilyIslandScene,
+  FamilyLanternLogo,
+  FamilyWaveFooter,
+  GearIcon,
+  RefreshIcon,
+  TinyLanternIcon,
+  UploadIcon,
+} from './family/FamilyArt.tsx'
+import './family.css'
 
 type ParentViewProps = {
   pack: ContentPack
   childrenSaves: ChildSave[]
-  onClose: () => void
+  onSwitchChild: () => void
   onDeleteChild: (childId: string) => Promise<void>
 }
 
 function PracticeMeter({
   bar,
   testId,
-  emptyLabel = 'Not yet',
+  tone,
 }: {
   bar: PracticeBar
   testId: string
-  emptyLabel?: string
+  tone: 'teal' | 'gold'
 }) {
   const width = bar.percent === null ? 0 : Math.round(bar.percent * 100)
+  const valueLabel = bar.percent === null ? 'Not yet' : `${width}%`
 
   return (
-    <div className="practice-meter" data-testid={testId}>
-      <div className="practice-meter-label">
-        <strong>{bar.label}</strong>
-        <span>{bar.percent === null ? emptyLabel : `${width}% practice strength`}</span>
+    <div className={`family-meter family-meter-${tone}`} data-testid={testId}>
+      <div className="family-meter-row">
+        <span className="family-meter-label">{bar.label}</span>
+        <span className="family-meter-track" aria-hidden="true">
+          <span style={{ width: `${width}%` }} />
+        </span>
+        <span className="family-meter-value">{valueLabel}</span>
       </div>
-      <div className="practice-track" aria-hidden="true">
-        <span style={{ width: `${width}%` }} />
-      </div>
-      <p>{bar.note}</p>
+      <p className="visually-hidden">{bar.note}</p>
     </div>
   )
 }
@@ -55,35 +68,82 @@ function downloadChildProgress(child: ChildSave) {
   URL.revokeObjectURL(url)
 }
 
-export function ParentView({ pack, childrenSaves, onClose, onDeleteChild }: ParentViewProps) {
+export function ParentView({ pack, childrenSaves, onSwitchChild, onDeleteChild }: ParentViewProps) {
   const reports = familyReports(pack, childrenSaves)
   const [pendingDeleteId, setPendingDeleteId] = useState<string | null>(null)
   const [exportNote, setExportNote] = useState<string | null>(null)
   const [deleteError, setDeleteError] = useState<string | null>(null)
+  const [exportOpen, setExportOpen] = useState(false)
+  const [settingsOpen, setSettingsOpen] = useState(false)
+
+  function exportChild(child: ChildSave) {
+    downloadChildProgress(child)
+    setExportNote(`Saved ${child.nickname}'s progress as a file on this device.`)
+    setExportOpen(false)
+  }
 
   return (
-    <section className="map-shell parent-view" aria-labelledby="parent-heading" data-testid="parent-view">
-      <header className="map-header">
-        <div>
-          <p className="eyebrow">Grown-up view</p>
-          <h1 id="parent-heading">Family reading</h1>
-          <p className="lede map-lede">
-            Each child keeps a separate save on this device.
-          </p>
+    <section className="family-page" aria-labelledby="parent-heading" data-testid="parent-view">
+      <header className="family-header">
+        <div className="family-brand">
+          <FamilyLanternLogo />
+          <div>
+            <p className="family-brand-name">Lantern Isles</p>
+            <p className="family-brand-tag">Read · Explore · Grow</p>
+          </div>
         </div>
-        <button className="secondary" type="button" data-testid="close-parent-view" onClick={onClose}>
-          Back
-        </button>
+
+        <div className="family-heading-block">
+          <h1 id="parent-heading">Family reading</h1>
+          <span className="family-heading-rule" aria-hidden="true" />
+        </div>
+
+        <div className="family-header-art">
+          <FamilyIslandScene />
+          <div className="family-header-actions">
+            <button
+              className="family-ghost-button"
+              type="button"
+              data-testid="switch-child"
+              onClick={onSwitchChild}
+            >
+              <RefreshIcon />
+              Switch child
+            </button>
+            <button
+              className="family-ghost-button"
+              type="button"
+              data-testid="export-progress"
+              onClick={() => {
+                setSettingsOpen(false)
+                setExportOpen(true)
+              }}
+              disabled={childrenSaves.length === 0}
+            >
+              <UploadIcon />
+              Export progress
+            </button>
+            <button
+              className="family-settings-button"
+              type="button"
+              data-testid="family-settings"
+              onClick={() => {
+                setExportOpen(false)
+                setSettingsOpen((open) => !open)
+              }}
+            >
+              <GearIcon />
+              Settings
+            </button>
+          </div>
+        </div>
       </header>
 
-      <p className="pip-line" data-testid="parent-disclaimer">
+      <p className="family-disclaimer" data-testid="parent-disclaimer">
         {PRACTICE_DISCLAIMER}
       </p>
-      <p className="safety-note" data-testid="safety-note">
-        {SAFETY_NOTE}
-      </p>
       {exportNote ? (
-        <p className="status" role="status" data-testid="export-note">
+        <p className="status family-status" role="status" data-testid="export-note">
           {exportNote}
         </p>
       ) : null}
@@ -93,142 +153,213 @@ export function ParentView({ pack, childrenSaves, onClose, onDeleteChild }: Pare
         </p>
       ) : null}
 
+      {exportOpen ? (
+        <div className="family-dialog" role="dialog" aria-labelledby="export-heading" data-testid="export-dialog">
+          <h2 id="export-heading">Export one child's progress</h2>
+          <p>Each file holds one child's save from this device.</p>
+          <div className="family-dialog-actions">
+            {childrenSaves.map((child) => (
+              <button
+                key={child.id}
+                className="family-ghost-button"
+                type="button"
+                data-testid={`export-child-${child.nickname}`}
+                onClick={() => exportChild(child)}
+              >
+                Export {child.nickname}
+              </button>
+            ))}
+            <button className="family-ghost-button" type="button" onClick={() => setExportOpen(false)}>
+              Cancel
+            </button>
+          </div>
+        </div>
+      ) : null}
+
+      {settingsOpen ? (
+        <div className="family-dialog" role="dialog" aria-labelledby="settings-heading" data-testid="settings-dialog">
+          <h2 id="settings-heading">Settings</h2>
+          <p className="safety-note" data-testid="safety-note">
+            {SAFETY_NOTE}
+          </p>
+          <AccessibilityBar />
+          <div className="family-settings-children">
+            {childrenSaves.map((child) => {
+              const confirming = pendingDeleteId === child.id
+              return (
+                <div key={child.id} className="family-settings-child">
+                  <strong>{child.nickname}</strong>
+                  <button
+                    className="family-ghost-button"
+                    type="button"
+                    data-testid={`export-child-${child.nickname}`}
+                    onClick={() => exportChild(child)}
+                  >
+                    Export {child.nickname}
+                  </button>
+                  {confirming ? (
+                    <div className="delete-confirm" data-testid={`delete-confirm-${child.nickname}`}>
+                      <p>
+                        Delete {child.nickname}'s save from this device? The other children will stay.
+                      </p>
+                      <div className="actions">
+                        <button
+                          className="primary"
+                          type="button"
+                          data-testid={`confirm-delete-${child.nickname}`}
+                          onClick={() => {
+                            setDeleteError(null)
+                            void onDeleteChild(child.id)
+                              .then(() => {
+                                setPendingDeleteId(null)
+                                setExportNote(null)
+                              })
+                              .catch((error: unknown) => {
+                                setDeleteError(
+                                  error instanceof Error
+                                    ? error.message
+                                    : `Could not delete ${child.nickname}.`,
+                                )
+                              })
+                          }}
+                        >
+                          Yes, delete {child.nickname}
+                        </button>
+                        <button
+                          className="secondary"
+                          type="button"
+                          data-testid={`cancel-delete-${child.nickname}`}
+                          onClick={() => setPendingDeleteId(null)}
+                        >
+                          Keep {child.nickname}
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <button
+                      className="secondary parent-delete"
+                      type="button"
+                      data-testid={`delete-child-${child.nickname}`}
+                      onClick={() => {
+                        setPendingDeleteId(child.id)
+                        setDeleteError(null)
+                      }}
+                    >
+                      Delete {child.nickname}
+                    </button>
+                  )}
+                </div>
+              )
+            })}
+          </div>
+          <button className="family-ghost-button" type="button" onClick={() => setSettingsOpen(false)}>
+            Close settings
+          </button>
+        </div>
+      ) : null}
+
       {reports.length === 0 ? (
         <p className="empty-note">Add a child to see family reading notes.</p>
       ) : (
-        <div className="parent-grid">
+        <div className="family-grid">
           {reports.map((report) => {
             const child = childrenSaves.find((item) => item.id === report.childId)
-            const avatar = child ? avatarById(child.avatar) : null
-            const confirming = pendingDeleteId === report.childId
             return (
               <article
                 key={report.childId}
-                className="parent-card"
+                className="family-card"
                 data-testid={`parent-child-${report.nickname}`}
               >
-                <header>
-                  <h2>
-                    {child ? (
-                      <span className="portrait-inline">
-                        <AvatarPortrait avatar={child.avatar} size={36} title={avatar?.label} />
-                      </span>
-                    ) : null}
-                    {report.nickname}
-                  </h2>
-                  <p>
-                    {report.gradeLabel} · {report.chapterLabel}
-                  </p>
-                  <p>
-                    {report.pagesRestored} {report.pagesRestored === 1 ? 'page' : 'pages'} restored ·{' '}
-                    {report.lanternsLit} {report.lanternsLit === 1 ? 'lantern' : 'lanterns'} ·{' '}
-                    {report.stars} {report.stars === 1 ? 'star' : 'stars'}
-                  </p>
-                </header>
-                <PracticeMeter bar={report.comprehension} testId={`parent-comprehension-${report.nickname}`} />
-                <PracticeMeter bar={report.readingSpeed} testId={`parent-speed-${report.nickname}`} />
-                <PracticeMeter
-                  bar={report.vocabulary}
-                  testId={`parent-vocabulary-${report.nickname}`}
-                  emptyLabel={report.wordsMet.length > 0 ? 'Words met' : 'Not yet'}
-                />
-                {report.wordsMet.length > 0 ? (
-                  <p data-testid={`parent-words-${report.nickname}`}>
-                    Story words met: {report.wordsMet.join(', ')}
-                  </p>
-                ) : null}
-                <section>
-                  <h3>Virginia skills practiced this week</h3>
-                  {report.skillsThisWeek.length === 0 ? (
-                    <p data-testid={`parent-skills-${report.nickname}`}>
-                      No Virginia reading skills are recorded for {report.nickname} this week.
-                    </p>
-                  ) : (
-                    <ul data-testid={`parent-skills-${report.nickname}`}>
-                      {report.skillsThisWeek.map((skill) => (
-                        <li key={skill.skillId}>
-                          {skill.title}
-                          <span>
-                            {' '}
-                            · {skill.solCode} · {skill.statusLabel}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </section>
-                {child ? (
-                  <div className="parent-card-actions">
-                    <button
-                      className="primary"
-                      type="button"
-                      data-testid={`export-child-${report.nickname}`}
-                      onClick={() => {
-                        downloadChildProgress(child)
-                        setExportNote(`Saved ${report.nickname}'s progress as a file on this device.`)
-                      }}
-                    >
-                      Export {report.nickname}
-                    </button>
-                    {confirming ? (
-                      <div className="delete-confirm" data-testid={`delete-confirm-${report.nickname}`}>
-                        <p>
-                          Delete {report.nickname}'s save from this device? The other children will
-                          stay.
-                        </p>
-                        <div className="actions">
-                          <button
-                            className="primary"
-                            type="button"
-                            data-testid={`confirm-delete-${report.nickname}`}
-                            onClick={() => {
-                              setDeleteError(null)
-                              void onDeleteChild(child.id)
-                                .then(() => {
-                                  setPendingDeleteId(null)
-                                  setExportNote(null)
-                                })
-                                .catch((error: unknown) => {
-                                  setDeleteError(
-                                    error instanceof Error
-                                      ? error.message
-                                      : `Could not delete ${report.nickname}.`,
-                                  )
-                                })
-                            }}
-                          >
-                            Yes, delete {report.nickname}
-                          </button>
-                          <button
-                            className="secondary"
-                            type="button"
-                            data-testid={`cancel-delete-${report.nickname}`}
-                            onClick={() => setPendingDeleteId(null)}
-                          >
-                            Keep {report.nickname}
-                          </button>
-                        </div>
-                      </div>
-                    ) : (
-                      <button
-                        className="secondary parent-delete"
-                        type="button"
-                        data-testid={`delete-child-${report.nickname}`}
-                        onClick={() => {
-                          setPendingDeleteId(report.childId)
-                          setDeleteError(null)
-                        }}
-                      >
-                        Delete {report.nickname}
-                      </button>
-                    )}
+                <header className="family-card-head">
+                  {child ? (
+                    <span className="family-portrait">
+                      <FamilyPortrait nickname={child.nickname} childId={child.id} size={76} />
+                    </span>
+                  ) : null}
+                  <div>
+                    <h2>{report.nickname}</h2>
+                    <p>{report.gradeLabel}</p>
                   </div>
-                ) : null}
+                  <span
+                    className="family-card-star"
+                    aria-label={`${report.stars} ${report.stars === 1 ? 'star' : 'stars'}`}
+                  >
+                    ★
+                  </span>
+                </header>
+
+                <section className="family-progress">
+                  <div className="family-progress-head">
+                    <div>
+                      <h3>Reading progress</h3>
+                      <p>{report.progressHeadline}</p>
+                    </div>
+                    <span className="family-spark" aria-hidden="true">
+                      ✦
+                    </span>
+                  </div>
+                  <PracticeMeter
+                    bar={report.comprehension}
+                    testId={`parent-comprehension-${report.nickname}`}
+                    tone="teal"
+                  />
+                  <PracticeMeter
+                    bar={report.readingSpeed}
+                    testId={`parent-speed-${report.nickname}`}
+                    tone="gold"
+                  />
+                  <PracticeMeter
+                    bar={report.vocabulary}
+                    testId={`parent-vocabulary-${report.nickname}`}
+                    tone="teal"
+                  />
+                  <PracticeMeter
+                    bar={report.funTime}
+                    testId={`parent-fun-${report.nickname}`}
+                    tone="gold"
+                  />
+                </section>
+
+                <section className="family-skills">
+                  <h3>
+                    <span className="family-skill-badge">
+                      <BookBadgeIcon />
+                    </span>
+                    Virginia reading skills practiced this week
+                  </h3>
+                  <ul data-testid={`parent-skills-${report.nickname}`}>
+                    {(report.gradeSkills.some((skill) => skill.practicedThisWeek)
+                      ? report.gradeSkills.filter((skill) => skill.practicedThisWeek)
+                      : report.gradeSkills
+                    ).map((skill) => (
+                      <li
+                        key={skill.skillId}
+                        className={skill.practicedThisWeek ? 'is-practiced' : 'is-waiting'}
+                      >
+                        <span className="family-skill-check" aria-hidden="true">
+                          {skill.practicedThisWeek ? '✓' : ''}
+                        </span>
+                        <span>{skill.displayTitle}</span>
+                        <span className="visually-hidden">
+                          {skill.practicedThisWeek
+                            ? `${skill.statusLabel}`
+                            : 'not practiced this week'}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+
+                <p className="family-encourage">
+                  {report.encouragement} <TinyLanternIcon />
+                </p>
               </article>
             )
           })}
         </div>
       )}
+
+      <FamilyWaveFooter />
     </section>
   )
 }
