@@ -3,6 +3,8 @@ import { LANTERN_ISLAND_COUNT } from './islands.ts'
 
 type ReadingLanternBarProps = {
   litCount: number
+  total?: number
+  label?: string
 }
 
 function LighthouseMark() {
@@ -26,9 +28,14 @@ function LighthouseMark() {
   )
 }
 
-export function ReadingLanternBar({ litCount }: ReadingLanternBarProps) {
-  const safeLit = Math.max(0, Math.min(litCount, LANTERN_ISLAND_COUNT))
-  const percent = Math.round((safeLit / LANTERN_ISLAND_COUNT) * 100)
+export function ReadingLanternBar({
+  litCount,
+  total = LANTERN_ISLAND_COUNT,
+  label = 'Lantern progress',
+}: ReadingLanternBarProps) {
+  const safeTotal = Math.max(1, total)
+  const safeLit = Math.max(0, Math.min(litCount, safeTotal))
+  const percent = Math.round((safeLit / safeTotal) * 100)
 
   return (
     <div
@@ -36,16 +43,18 @@ export function ReadingLanternBar({ litCount }: ReadingLanternBarProps) {
       data-testid="lantern-meter"
       data-lit={String(safeLit)}
     >
-      <LanternIcon className="lantern-meter-icon" glowing={safeLit > 0} />
+      <span className="reading-lantern-medallion">
+        <LanternIcon className="lantern-meter-icon" glowing />
+      </span>
       <div
         className="lantern-meter-track reading-lantern-track"
         role="meter"
-        aria-label="Lantern progress"
+        aria-label={label}
         aria-valuemin={0}
-        aria-valuemax={LANTERN_ISLAND_COUNT}
+        aria-valuemax={safeTotal}
         aria-valuenow={safeLit}
       >
-        <span style={{ width: `${percent}%` }} />
+        <span style={{ width: `${percent}%`, minWidth: percent > 0 ? '2.4rem' : 0 }} />
       </div>
       <LighthouseMark />
     </div>

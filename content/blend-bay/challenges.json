@@ -13,17 +13,17 @@
       "cluster": 1,
       "mapNodeId": "node-2-p1-sound-trail",
       "orderOnPath": 1,
-      "prompt": "Read the word with the pattern just taught.",
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -31,7 +31,7 @@
       "unlock": {
         "opensAfter": [],
         "opensNodes": [
-          "challenge-2-p1-page-read"
+          "challenge-2-p1-words-falling"
         ],
         "notes": "First node on Blend Bay is open."
       },
@@ -40,10 +40,10 @@
         "items": [
           {
             "id": "g2-p1-trail-sand",
-            "task": "Blend and read the word.",
+            "task": "Hear the word, then tap the match.",
             "target": "sand",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -65,10 +65,10 @@
           },
           {
             "id": "g2-p1-trail-path",
-            "task": "Read the word with the ending blend.",
+            "task": "Hear the word, then tap the match.",
             "target": "path",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -92,6 +92,54 @@
       }
     },
     {
+      "id": "challenge-2-p1-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p1-map-in-sand",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 1,
+      "cluster": 1,
+      "mapNodeId": "node-2-p1-words-falling",
+      "orderOnPath": 2,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p1-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p1-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "map",
+          "sand",
+          "path",
+          "finds"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p1-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -102,7 +150,7 @@
       "pageNumber": 1,
       "cluster": 1,
       "mapNodeId": "node-2-p1-page-read",
-      "orderOnPath": 2,
+      "orderOnPath": 3,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -127,7 +175,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p1-sound-trail"
+          "challenge-2-p1-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p1-word-chest",
@@ -183,7 +231,7 @@
       "pageNumber": 1,
       "cluster": 1,
       "mapNodeId": "node-2-p1-word-chest",
-      "orderOnPath": 3,
+      "orderOnPath": 4,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -228,6 +276,11 @@
               "id": "wrong",
               "label": "snack",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -251,6 +304,11 @@
             {
               "id": "wrong",
               "label": "cloud",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "tree",
               "correct": false
             }
           ]
@@ -276,6 +334,11 @@
               "id": "wrong",
               "label": "sleep",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "cake",
+              "correct": false
             }
           ]
         },
@@ -299,6 +362,11 @@
             {
               "id": "wrong",
               "label": "hide",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "drop",
               "correct": false
             }
           ]
@@ -325,7 +393,7 @@
       "pageNumber": 1,
       "cluster": 1,
       "mapNodeId": "node-2-p1-meaning-check",
-      "orderOnPath": 4,
+      "orderOnPath": 5,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -403,7 +471,7 @@
       "pageNumber": 1,
       "cluster": 1,
       "mapNodeId": "node-2-p1-glow-read",
-      "orderOnPath": 5,
+      "orderOnPath": 6,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -444,18 +512,18 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-2-p2-sound-trail",
-      "orderOnPath": 6,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 7,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -465,7 +533,7 @@
           "challenge-2-p1-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p2-page-read"
+          "challenge-2-p2-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -474,10 +542,10 @@
         "items": [
           {
             "id": "g2-p2-trail-drawing",
-            "task": "Read the word with the ending.",
+            "task": "Hear the word, then tap the match.",
             "target": "drawing",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -499,10 +567,10 @@
           },
           {
             "id": "g2-p2-trail-lines",
-            "task": "Read the long-vowel word.",
+            "task": "Hear the word, then tap the match.",
             "target": "lines",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -526,6 +594,53 @@
       }
     },
     {
+      "id": "challenge-2-p2-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p2-how-a-map-helps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 2,
+      "cluster": 1,
+      "mapNodeId": "node-2-p2-words-falling",
+      "orderOnPath": 8,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p2-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p2-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "drawing",
+          "lines",
+          "keeper"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p2-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -536,7 +651,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-2-p2-page-read",
-      "orderOnPath": 7,
+      "orderOnPath": 9,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -563,7 +678,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p2-sound-trail"
+          "challenge-2-p2-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p2-word-chest",
@@ -619,7 +734,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-2-p2-word-chest",
-      "orderOnPath": 8,
+      "orderOnPath": 10,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -664,6 +779,11 @@
               "id": "wrong",
               "label": "lunch",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -687,6 +807,11 @@
             {
               "id": "wrong",
               "label": "cake",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -712,6 +837,11 @@
               "id": "wrong",
               "label": "pillow",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -736,7 +866,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-2-p2-meaning-check",
-      "orderOnPath": 9,
+      "orderOnPath": 11,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -844,7 +974,7 @@
       "pageNumber": 2,
       "cluster": 1,
       "mapNodeId": "node-2-p2-glow-read",
-      "orderOnPath": 10,
+      "orderOnPath": 12,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -885,18 +1015,18 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-2-p3-sound-trail",
-      "orderOnPath": 11,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 13,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -906,7 +1036,7 @@
           "challenge-2-p2-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p3-page-read"
+          "challenge-2-p3-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -915,10 +1045,10 @@
         "items": [
           {
             "id": "g2-p3-trail-fog",
-            "task": "Read the short word.",
+            "task": "Hear the word, then tap the match.",
             "target": "fog",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -940,10 +1070,10 @@
           },
           {
             "id": "g2-p3-trail-mark",
-            "task": "Read the r-controlled word.",
+            "task": "Hear the word, then tap the match.",
             "target": "mark",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -967,6 +1097,53 @@
       }
     },
     {
+      "id": "challenge-2-p3-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p3-fog-on-the-path",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 3,
+      "cluster": 1,
+      "mapNodeId": "node-2-p3-words-falling",
+      "orderOnPath": 14,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p3-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p3-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "fog",
+          "mark",
+          "cannot"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p3-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -977,7 +1154,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-2-p3-page-read",
-      "orderOnPath": 12,
+      "orderOnPath": 15,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -1002,7 +1179,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p3-sound-trail"
+          "challenge-2-p3-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p3-word-chest",
@@ -1058,7 +1235,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-2-p3-word-chest",
-      "orderOnPath": 13,
+      "orderOnPath": 16,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -1103,6 +1280,11 @@
               "id": "wrong",
               "label": "song",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1126,6 +1308,11 @@
             {
               "id": "wrong",
               "label": "snack",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1151,6 +1338,11 @@
               "id": "wrong",
               "label": "very",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -1175,7 +1367,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-2-p3-meaning-check",
-      "orderOnPath": 14,
+      "orderOnPath": 17,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -1281,7 +1473,7 @@
       "pageNumber": 3,
       "cluster": 1,
       "mapNodeId": "node-2-p3-glow-read",
-      "orderOnPath": 15,
+      "orderOnPath": 18,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -1322,18 +1514,18 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-2-p4-sound-trail",
-      "orderOnPath": 16,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 19,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -1343,7 +1535,7 @@
           "challenge-2-p3-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p4-page-read"
+          "challenge-2-p4-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -1352,10 +1544,10 @@
         "items": [
           {
             "id": "g2-p4-trail-wick",
-            "task": "Read the word with ck.",
+            "task": "Hear the word, then tap the match.",
             "target": "wick",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -1377,10 +1569,10 @@
           },
           {
             "id": "g2-p4-trail-oil",
-            "task": "Read the vowel-team word.",
+            "task": "Hear the word, then tap the match.",
             "target": "oil",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -1404,6 +1596,54 @@
       }
     },
     {
+      "id": "challenge-2-p4-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p4-bay-lanterns",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 4,
+      "cluster": 1,
+      "mapNodeId": "node-2-p4-words-falling",
+      "orderOnPath": 20,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p4-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p4-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "wick",
+          "lanterns",
+          "oil",
+          "hut"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p4-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -1414,7 +1654,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-2-p4-page-read",
-      "orderOnPath": 17,
+      "orderOnPath": 21,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -1441,7 +1681,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p4-sound-trail"
+          "challenge-2-p4-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p4-word-chest",
@@ -1497,7 +1737,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-2-p4-word-chest",
-      "orderOnPath": 18,
+      "orderOnPath": 22,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -1542,6 +1782,11 @@
               "id": "wrong",
               "label": "sleeps",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1565,6 +1810,11 @@
             {
               "id": "wrong",
               "label": "hide",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1590,6 +1840,11 @@
               "id": "wrong",
               "label": "cloud",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -1613,6 +1868,11 @@
             {
               "id": "wrong",
               "label": "snack",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -1639,7 +1899,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-2-p4-meaning-check",
-      "orderOnPath": 19,
+      "orderOnPath": 23,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -1747,7 +2007,7 @@
       "pageNumber": 4,
       "cluster": 1,
       "mapNodeId": "node-2-p4-glow-read",
-      "orderOnPath": 20,
+      "orderOnPath": 24,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -1788,7 +2048,7 @@
       "pageNumber": null,
       "cluster": 1,
       "mapNodeId": "node-2-cluster-1-review-gate",
-      "orderOnPath": 21,
+      "orderOnPath": 25,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",
@@ -1923,18 +2183,18 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-2-p5-sound-trail",
-      "orderOnPath": 22,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 26,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -1945,7 +2205,7 @@
           "challenge-2-cluster-1-review-gate"
         ],
         "opensNodes": [
-          "challenge-2-p5-page-read"
+          "challenge-2-p5-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -1954,10 +2214,10 @@
         "items": [
           {
             "id": "g2-p5-trail-hides",
-            "task": "Read the silent-e word with the ending.",
+            "task": "Hear the word, then tap the match.",
             "target": "hides",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -1979,10 +2239,10 @@
           },
           {
             "id": "g2-p5-trail-again",
-            "task": "Read the vowel-team word.",
+            "task": "Hear the word, then tap the match.",
             "target": "again",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -2006,6 +2266,53 @@
       }
     },
     {
+      "id": "challenge-2-p5-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p5-hush-hides-a-mark",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 5,
+      "cluster": 2,
+      "mapNodeId": "node-2-p5-words-falling",
+      "orderOnPath": 27,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p5-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p5-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "hides",
+          "wet",
+          "again"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p5-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -2016,7 +2323,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-2-p5-page-read",
-      "orderOnPath": 23,
+      "orderOnPath": 28,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2041,7 +2348,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p5-sound-trail"
+          "challenge-2-p5-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p5-word-chest",
@@ -2097,7 +2404,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-2-p5-word-chest",
-      "orderOnPath": 24,
+      "orderOnPath": 29,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -2142,6 +2449,11 @@
               "id": "wrong",
               "label": "eaten",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2165,6 +2477,11 @@
             {
               "id": "wrong",
               "label": "dust",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2190,6 +2507,11 @@
               "id": "wrong",
               "label": "cake",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -2214,7 +2536,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-2-p5-meaning-check",
-      "orderOnPath": 25,
+      "orderOnPath": 30,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -2290,7 +2612,7 @@
       "pageNumber": 5,
       "cluster": 2,
       "mapNodeId": "node-2-p5-glow-read",
-      "orderOnPath": 26,
+      "orderOnPath": 31,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -2332,18 +2654,18 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-2-p6-sound-trail",
-      "orderOnPath": 27,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 32,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -2353,7 +2675,7 @@
           "challenge-2-p5-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p6-page-read"
+          "challenge-2-p6-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -2362,10 +2684,10 @@
         "items": [
           {
             "id": "g2-p6-trail-sign",
-            "task": "Read the vowel-team word.",
+            "task": "Hear the word, then tap the match.",
             "target": "sign",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -2387,10 +2709,10 @@
           },
           {
             "id": "g2-p6-trail-gold",
-            "task": "Read the word with the ending blend.",
+            "task": "Hear the word, then tap the match.",
             "target": "gold",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -2414,6 +2736,53 @@
       }
     },
     {
+      "id": "challenge-2-p6-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p6-map-marks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 6,
+      "cluster": 2,
+      "mapNodeId": "node-2-p6-words-falling",
+      "orderOnPath": 33,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p6-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p6-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "sign",
+          "blue",
+          "gold"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p6-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -2424,7 +2793,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-2-p6-page-read",
-      "orderOnPath": 28,
+      "orderOnPath": 34,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2451,7 +2820,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p6-sound-trail"
+          "challenge-2-p6-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p6-word-chest",
@@ -2507,7 +2876,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-2-p6-word-chest",
-      "orderOnPath": 29,
+      "orderOnPath": 35,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -2552,6 +2921,11 @@
               "id": "wrong",
               "label": "hides",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -2575,6 +2949,11 @@
             {
               "id": "wrong",
               "label": "sand",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -2600,6 +2979,11 @@
               "id": "wrong",
               "label": "pillow",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -2624,7 +3008,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-2-p6-meaning-check",
-      "orderOnPath": 30,
+      "orderOnPath": 36,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -2732,7 +3116,7 @@
       "pageNumber": 6,
       "cluster": 2,
       "mapNodeId": "node-2-p6-glow-read",
-      "orderOnPath": 31,
+      "orderOnPath": 37,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -2773,18 +3157,18 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-2-p7-sound-trail",
-      "orderOnPath": 32,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 38,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -2794,7 +3178,7 @@
           "challenge-2-p6-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p7-page-read"
+          "challenge-2-p7-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -2803,10 +3187,10 @@
         "items": [
           {
             "id": "g2-p7-trail-dim",
-            "task": "Read the short word.",
+            "task": "Hear the word, then tap the match.",
             "target": "dim",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -2828,10 +3212,10 @@
           },
           {
             "id": "g2-p7-trail-needs",
-            "task": "Read the long-vowel word with the ending.",
+            "task": "Hear the word, then tap the match.",
             "target": "needs",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -2855,6 +3239,53 @@
       }
     },
     {
+      "id": "challenge-2-p7-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p7-dim-path-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 7,
+      "cluster": 2,
+      "mapNodeId": "node-2-p7-words-falling",
+      "orderOnPath": 39,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p7-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p7-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "dim",
+          "needs",
+          "shows"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p7-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -2865,7 +3296,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-2-p7-page-read",
-      "orderOnPath": 33,
+      "orderOnPath": 40,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -2890,7 +3321,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p7-sound-trail"
+          "challenge-2-p7-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p7-word-chest",
@@ -2946,7 +3377,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-2-p7-word-chest",
-      "orderOnPath": 34,
+      "orderOnPath": 41,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -2991,6 +3422,11 @@
               "id": "wrong",
               "label": "wet",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3014,6 +3450,11 @@
             {
               "id": "wrong",
               "label": "hide",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3039,6 +3480,11 @@
               "id": "wrong",
               "label": "sleep",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -3063,7 +3509,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-2-p7-meaning-check",
-      "orderOnPath": 35,
+      "orderOnPath": 42,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -3169,7 +3615,7 @@
       "pageNumber": 7,
       "cluster": 2,
       "mapNodeId": "node-2-p7-glow-read",
-      "orderOnPath": 36,
+      "orderOnPath": 43,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -3210,18 +3656,18 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-2-p8-sound-trail",
-      "orderOnPath": 37,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 44,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -3231,7 +3677,7 @@
           "challenge-2-p7-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p8-page-read"
+          "challenge-2-p8-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -3240,10 +3686,10 @@
         "items": [
           {
             "id": "g2-p8-trail-fills",
-            "task": "Read the word with the ending.",
+            "task": "Hear the word, then tap the match.",
             "target": "fills",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -3265,10 +3711,10 @@
           },
           {
             "id": "g2-p8-trail-burn",
-            "task": "Read the r-controlled word.",
+            "task": "Hear the word, then tap the match.",
             "target": "burn",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -3292,6 +3738,53 @@
       }
     },
     {
+      "id": "challenge-2-p8-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p8-the-oil-hut",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 8,
+      "cluster": 2,
+      "mapNodeId": "node-2-p8-words-falling",
+      "orderOnPath": 45,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p8-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p8-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "fills",
+          "lamp",
+          "burn"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p8-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -3302,7 +3795,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-2-p8-page-read",
-      "orderOnPath": 38,
+      "orderOnPath": 46,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -3329,7 +3822,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p8-sound-trail"
+          "challenge-2-p8-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p8-word-chest",
@@ -3385,7 +3878,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-2-p8-word-chest",
-      "orderOnPath": 39,
+      "orderOnPath": 47,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -3430,6 +3923,11 @@
               "id": "wrong",
               "label": "sand",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -3453,6 +3951,11 @@
             {
               "id": "wrong",
               "label": "rock",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -3478,6 +3981,11 @@
               "id": "wrong",
               "label": "sleep",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -3502,7 +4010,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-2-p8-meaning-check",
-      "orderOnPath": 40,
+      "orderOnPath": 48,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -3610,7 +4118,7 @@
       "pageNumber": 8,
       "cluster": 2,
       "mapNodeId": "node-2-p8-glow-read",
-      "orderOnPath": 41,
+      "orderOnPath": 49,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -3651,7 +4159,7 @@
       "pageNumber": null,
       "cluster": 2,
       "mapNodeId": "node-2-cluster-2-review-gate",
-      "orderOnPath": 42,
+      "orderOnPath": 50,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",
@@ -3786,18 +4294,18 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-2-p9-sound-trail",
-      "orderOnPath": 43,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 51,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -3808,7 +4316,7 @@
           "challenge-2-cluster-2-review-gate"
         ],
         "opensNodes": [
-          "challenge-2-p9-page-read"
+          "challenge-2-p9-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -3817,10 +4325,10 @@
         "items": [
           {
             "id": "g2-p9-trail-slips",
-            "task": "Read the blend with the ending.",
+            "task": "Hear the word, then tap the match.",
             "target": "slips",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -3842,10 +4350,10 @@
           },
           {
             "id": "g2-p9-trail-care",
-            "task": "Read the silent-e word.",
+            "task": "Hear the word, then tap the match.",
             "target": "care",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -3869,6 +4377,53 @@
       }
     },
     {
+      "id": "challenge-2-p9-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p9-wet-rocks",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 9,
+      "cluster": 3,
+      "mapNodeId": "node-2-p9-words-falling",
+      "orderOnPath": 52,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p9-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p9-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "rocks",
+          "slips",
+          "care"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p9-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -3879,7 +4434,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-2-p9-page-read",
-      "orderOnPath": 44,
+      "orderOnPath": 53,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -3904,7 +4459,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p9-sound-trail"
+          "challenge-2-p9-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p9-word-chest",
@@ -3960,7 +4515,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-2-p9-word-chest",
-      "orderOnPath": 45,
+      "orderOnPath": 54,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -4005,6 +4560,11 @@
               "id": "wrong",
               "label": "clouds",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4028,6 +4588,11 @@
             {
               "id": "wrong",
               "label": "plan",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4053,6 +4618,11 @@
               "id": "wrong",
               "label": "wild",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -4077,7 +4647,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-2-p9-meaning-check",
-      "orderOnPath": 46,
+      "orderOnPath": 55,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -4184,7 +4754,7 @@
       "pageNumber": 9,
       "cluster": 3,
       "mapNodeId": "node-2-p9-glow-read",
-      "orderOnPath": 47,
+      "orderOnPath": 56,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -4225,18 +4795,18 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-2-p10-sound-trail",
-      "orderOnPath": 48,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 57,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -4246,7 +4816,7 @@
           "challenge-2-p9-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p10-page-read"
+          "challenge-2-p10-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -4255,10 +4825,10 @@
         "items": [
           {
             "id": "g2-p10-trail-reading",
-            "task": "Read the word with the ending.",
+            "task": "Hear the word, then tap the match.",
             "target": "reading",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -4280,10 +4850,10 @@
           },
           {
             "id": "g2-p10-trail-safe",
-            "task": "Read the silent-e word.",
+            "task": "Hear the word, then tap the match.",
             "target": "safe",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -4307,6 +4877,53 @@
       }
     },
     {
+      "id": "challenge-2-p10-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p10-why-keepers-read-maps",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 10,
+      "cluster": 3,
+      "mapNodeId": "node-2-p10-words-falling",
+      "orderOnPath": 58,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p10-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p10-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "reading",
+          "safe",
+          "rocks"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p10-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -4317,7 +4934,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-2-p10-page-read",
-      "orderOnPath": 49,
+      "orderOnPath": 59,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -4344,7 +4961,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p10-sound-trail"
+          "challenge-2-p10-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p10-word-chest",
@@ -4400,7 +5017,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-2-p10-word-chest",
-      "orderOnPath": 50,
+      "orderOnPath": 60,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -4445,6 +5062,11 @@
               "id": "wrong",
               "label": "snack",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4468,6 +5090,11 @@
             {
               "id": "wrong",
               "label": "a nap",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4493,6 +5120,11 @@
               "id": "wrong",
               "label": "dreams",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -4517,7 +5149,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-2-p10-meaning-check",
-      "orderOnPath": 51,
+      "orderOnPath": 61,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -4625,7 +5257,7 @@
       "pageNumber": 10,
       "cluster": 3,
       "mapNodeId": "node-2-p10-glow-read",
-      "orderOnPath": 52,
+      "orderOnPath": 62,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -4666,18 +5298,18 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-2-p11-sound-trail",
-      "orderOnPath": 53,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 63,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -4687,7 +5319,7 @@
           "challenge-2-p10-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p11-page-read"
+          "challenge-2-p11-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -4696,10 +5328,10 @@
         "items": [
           {
             "id": "g2-p11-trail-stand",
-            "task": "Read the blend word.",
+            "task": "Hear the word, then tap the match.",
             "target": "stand",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -4721,10 +5353,10 @@
           },
           {
             "id": "g2-p11-trail-light",
-            "task": "Read the vowel-team word.",
+            "task": "Hear the word, then tap the match.",
             "target": "light",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -4748,6 +5380,53 @@
       }
     },
     {
+      "id": "challenge-2-p11-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p11-dim-bay-lantern",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 11,
+      "cluster": 3,
+      "mapNodeId": "node-2-p11-words-falling",
+      "orderOnPath": 64,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p11-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p11-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "stand",
+          "last",
+          "light"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p11-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -4758,7 +5437,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-2-p11-page-read",
-      "orderOnPath": 54,
+      "orderOnPath": 65,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -4783,7 +5462,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p11-sound-trail"
+          "challenge-2-p11-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p11-word-chest",
@@ -4839,7 +5518,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-2-p11-word-chest",
-      "orderOnPath": 55,
+      "orderOnPath": 66,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -4884,6 +5563,11 @@
               "id": "wrong",
               "label": "bed",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -4907,6 +5591,11 @@
             {
               "id": "wrong",
               "label": "start",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -4932,6 +5621,11 @@
               "id": "wrong",
               "label": "hide",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -4956,7 +5650,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-2-p11-meaning-check",
-      "orderOnPath": 56,
+      "orderOnPath": 67,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -5062,7 +5756,7 @@
       "pageNumber": 11,
       "cluster": 3,
       "mapNodeId": "node-2-p11-glow-read",
-      "orderOnPath": 57,
+      "orderOnPath": 68,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -5103,18 +5797,18 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-2-p12-sound-trail",
-      "orderOnPath": 58,
-      "prompt": "Read the word with the pattern just taught.",
+      "orderOnPath": 69,
+      "prompt": "Hear the word, then tap the matching word.",
       "required": true,
       "passCondition": "completion",
       "learningGoals": [
         "foundations"
       ],
       "solCodes": [
-        "2.FFR.3"
+        "2.FFR.2"
       ],
       "skillIds": [
-        "skill-2-ffr-3"
+        "skill-2-ffr-2"
       ],
       "records": [
         "foundations-accuracy"
@@ -5124,7 +5818,7 @@
           "challenge-2-p11-meaning-check"
         ],
         "opensNodes": [
-          "challenge-2-p12-page-read"
+          "challenge-2-p12-words-falling"
         ],
         "notes": "Opens after the last page Meaning Check, and after a Review Gate when a cluster ends."
       },
@@ -5133,10 +5827,10 @@
         "items": [
           {
             "id": "g2-p12-trail-chapter",
-            "task": "Read the two-part word.",
+            "task": "Hear the word, then tap the match.",
             "target": "chapter",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -5158,10 +5852,10 @@
           },
           {
             "id": "g2-p12-trail-glow",
-            "task": "Read the vowel-team word.",
+            "task": "Hear the word, then tap the match.",
             "target": "glow",
             "solCodes": [
-              "2.FFR.3"
+              "2.FFR.2"
             ],
             "choices": [
               {
@@ -5185,6 +5879,53 @@
       }
     },
     {
+      "id": "challenge-2-p12-words-falling",
+      "kind": "challenge",
+      "challengeType": "words-falling",
+      "grade": "2",
+      "island": "blend-bay",
+      "storyId": "story-2-p12-lighting-blend-bay",
+      "storyBeat": "blend-bay-washed-up-map",
+      "pageNumber": 12,
+      "cluster": 3,
+      "mapNodeId": "node-2-p12-words-falling",
+      "orderOnPath": 70,
+      "prompt": "Read the falling word, then tap what it means.",
+      "required": true,
+      "passCondition": "completion",
+      "learningGoals": [
+        "foundations",
+        "vocabulary"
+      ],
+      "solCodes": [
+        "2.FFR.3",
+        "2.RV.1"
+      ],
+      "skillIds": [
+        "skill-2-ffr-3",
+        "skill-2-rv-1"
+      ],
+      "records": [
+        "foundations-accuracy",
+        "words-met"
+      ],
+      "unlock": {
+        "opensAfter": [
+          "challenge-2-p12-sound-trail"
+        ],
+        "opensNodes": [
+          "challenge-2-p12-page-read"
+        ]
+      },
+      "payload": {
+        "words": [
+          "chapter",
+          "glow",
+          "book"
+        ]
+      }
+    },
+    {
       "id": "challenge-2-p12-page-read",
       "kind": "challenge",
       "challengeType": "page-read",
@@ -5195,7 +5936,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-2-p12-page-read",
-      "orderOnPath": 59,
+      "orderOnPath": 71,
       "prompt": "Read this page.",
       "required": true,
       "passCondition": "comprehension",
@@ -5222,7 +5963,7 @@
       ],
       "unlock": {
         "opensAfter": [
-          "challenge-2-p12-sound-trail"
+          "challenge-2-p12-words-falling"
         ],
         "opensNodes": [
           "challenge-2-p12-word-chest",
@@ -5278,7 +6019,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-2-p12-word-chest",
-      "orderOnPath": 60,
+      "orderOnPath": 72,
       "prompt": "Find the word that fits.",
       "required": true,
       "passCondition": "completion",
@@ -5323,6 +6064,11 @@
               "id": "wrong",
               "label": "rock",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         },
@@ -5346,6 +6092,11 @@
             {
               "id": "wrong",
               "label": "hide",
+              "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
               "correct": false
             }
           ]
@@ -5371,6 +6122,11 @@
               "id": "wrong",
               "label": "rocks",
               "correct": false
+            },
+            {
+              "id": "wrong-b",
+              "label": "shell",
+              "correct": false
             }
           ]
         }
@@ -5395,7 +6151,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-2-p12-meaning-check",
-      "orderOnPath": 61,
+      "orderOnPath": 73,
       "prompt": "Show what the page said.",
       "required": true,
       "passCondition": "comprehension",
@@ -5503,7 +6259,7 @@
       "pageNumber": 12,
       "cluster": 3,
       "mapNodeId": "node-2-p12-glow-read",
-      "orderOnPath": 62,
+      "orderOnPath": 74,
       "prompt": "Read this page again with a smooth voice.",
       "required": true,
       "passCondition": "fluency-practice",
@@ -5544,7 +6300,7 @@
       "pageNumber": null,
       "cluster": 3,
       "mapNodeId": "node-2-cluster-3-review-gate",
-      "orderOnPath": 63,
+      "orderOnPath": 75,
       "prompt": "Read the new short page and answer the mixed questions.",
       "required": true,
       "passCondition": "comprehension",

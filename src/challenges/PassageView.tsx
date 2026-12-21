@@ -11,13 +11,18 @@ type PassageViewProps = {
   highlightWords: boolean
   tappableVocabulary: boolean
   extraGlowWords?: string[]
+  glowWords?: string[]
   missedWordIndexes?: number[]
   markMisses?: boolean
   onToggleMiss?: (index: number) => void
   onWordMet?: (word: string) => void
+  onWordTap?: (word: string) => void
   speakerLabel?: string
   listenAlong?: boolean
   autoListen?: boolean
+  hideChrome?: boolean
+  tapAnyWord?: boolean
+  litWordIndexes?: number[]
 }
 
 export function PassageView({
@@ -27,13 +32,18 @@ export function PassageView({
   highlightWords,
   tappableVocabulary,
   extraGlowWords = [],
+  glowWords,
   missedWordIndexes = [],
   markMisses = false,
   onToggleMiss,
   onWordMet,
+  onWordTap,
   speakerLabel = 'Listen',
   listenAlong = false,
   autoListen = false,
+  hideChrome = false,
+  tapAnyWord = false,
+  litWordIndexes,
 }: PassageViewProps) {
   const bodyText =
     story?.heading && text.startsWith(story.heading) ? text.slice(story.heading.length).trim() : text
@@ -41,7 +51,9 @@ export function PassageView({
   const wordIndexes = tokens
     .map((token, index) => (token.isWord ? index : -1))
     .filter((index) => index >= 0)
-  const glow = glowingWords(story, extraGlowWords)
+  const glow = glowWords
+    ? new Set(glowWords.map((word) => word.toLowerCase()))
+    : glowingWords(story, extraGlowWords)
   const firstGlowIndex = new Map<string, number>()
   tokens.forEach((token, index) => {
     if (token.isWord && glow.has(token.word) && !firstGlowIndex.has(token.word)) {
@@ -85,7 +97,9 @@ export function PassageView({
       return
     }
 
-    if (!tappableVocabulary || !glow.has(word)) {
+    onWordTap?.(word)
+
+    if (!tappableVocabulary || (!tapAnyWord && !glow.has(word))) {
       return
     }
 
@@ -96,8 +110,8 @@ export function PassageView({
   }
 
   return (
-    <div className="book-page passage-page">
-      {story ? (
+    <div className={hideChrome ? 'passage-page' : 'book-page passage-page'}>
+      {!hideChrome && story ? (
         <p>
           <strong>{story.title}</strong>
         </p>
@@ -116,7 +130,9 @@ export function PassageView({
           }
 
           const glowing = tappableVocabulary && glow.has(token.word)
-          const highlighted = highlightWords && index === currentTokenIndex
+          const highlighted =
+            (highlightWords && index === currentTokenIndex) ||
+            (litWordIndexes?.includes(index) ?? false)
           const missed = missedWordIndexes.includes(index)
           const className = [
             'passage-word',
@@ -151,32 +167,34 @@ export function PassageView({
         </p>
       ) : null}
 
-      <div className="actions passage-actions">
-        <button
-          className="secondary"
-          type="button"
-          data-testid="speak-passage"
-          onClick={() => {
-            if (listenAlong) {
-              startListenAlong()
-              return
-            }
-            speakText(spokenText)
-          }}
-        >
-          {speakerLabel}
-        </button>
-        {highlightWords && wordIndexes.length > 0 && !listenAlong ? (
+      {hideChrome ? null : (
+        <div className="actions passage-actions">
           <button
             className="secondary"
             type="button"
-            data-testid="next-word"
-            onClick={() => setActiveWord((current) => Math.min(current + 1, wordIndexes.length - 1))}
+            data-testid="speak-passage"
+            onClick={() => {
+              if (listenAlong) {
+                startListenAlong()
+                return
+              }
+              speakText(spokenText)
+            }}
           >
-            Next word
+            {speakerLabel}
           </button>
-        ) : null}
-      </div>
+          {highlightWords && wordIndexes.length > 0 && !listenAlong ? (
+            <button
+              className="secondary"
+              type="button"
+              data-testid="next-word"
+              onClick={() => setActiveWord((current) => Math.min(current + 1, wordIndexes.length - 1))}
+            >
+              Next word
+            </button>
+          ) : null}
+        </div>
+      )}
     </div>
   )
 }

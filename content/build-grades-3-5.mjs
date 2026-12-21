@@ -268,9 +268,9 @@ function writeChapter(chapter) {
     challenges.push(
       challengeBase(chapter, page, "sound-trail", start, chapter.soundPrompt, {
         passCondition: "completion",
-        learningGoals: ["foundations"],
-        solCodes: [ffr],
-        skillIds: [skillId(grade, ffr)],
+        learningGoals: ["comprehension", "fluency"],
+        solCodes: [`${grade}.DSR.E`],
+        skillIds: [`skill-${grade}-dsr-e`],
         records: ["foundations-accuracy"],
         unlock: {
           opensAfter: previousMeaning,

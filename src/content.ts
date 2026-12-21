@@ -15,6 +15,7 @@ export type IslandId = GradeIslandId | 'home-harbor'
 
 export const CHALLENGE_TYPES = [
   'sound-trail',
+  'words-falling',
   'page-read',
   'glow-read',
   'word-chest',
@@ -26,30 +27,19 @@ export const CHALLENGE_TYPES = [
 export type ChallengeType = (typeof CHALLENGE_TYPES)[number]
 
 export const CHALLENGE_TYPE_LABELS: Record<ChallengeType, string> = {
-  'sound-trail': 'Sound Trail',
+  'sound-trail': 'Pick the Sound',
+  'words-falling': 'Words Falling',
   'page-read': 'Page Read',
-  'glow-read': 'Glow Read',
-  'word-chest': 'Word Chest',
-  'meaning-check': 'Meaning Check',
+  'glow-read': 'Speed Reading',
+  'word-chest': 'Word Picking Game',
+  'meaning-check': 'Find a Word',
   'review-gate': 'Review Gate',
   'library-page': 'Library Page',
 }
 
 export function pathChallengeLabel(challengeType: ChallengeType, grade: Grade): string {
-  if (challengeType === 'sound-trail') {
-    return grade === '3' || grade === '4' || grade === '5' ? 'Read It Another Way' : 'Pick the Sound'
-  }
-  if (challengeType === 'page-read') {
-    return 'Words Falling'
-  }
-  if (challengeType === 'word-chest') {
-    return 'Word Picking Game'
-  }
-  if (challengeType === 'meaning-check') {
-    return 'Find a Word'
-  }
-  if (challengeType === 'glow-read') {
-    return 'Speed Reading'
+  if (challengeType === 'sound-trail' && (grade === '3' || grade === '4' || grade === '5')) {
+    return 'Read It Another Way'
   }
   return CHALLENGE_TYPE_LABELS[challengeType]
 }

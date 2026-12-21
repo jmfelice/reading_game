@@ -9,8 +9,10 @@ import { KeepersBookPages } from './KeepersBookPages.tsx'
 import {
   challengeById,
   islandById,
+  storyById,
   type ContentPack,
 } from './content.ts'
+import { islandPageCount } from './challenges/readingArt.ts'
 import { loadContentPack } from './loadContent.ts'
 import { makeGateChallenge, type GateChallenge } from './parentGate.ts'
 import { ParentGate } from './ParentGate.tsx'
@@ -49,8 +51,10 @@ import {
 import { speakCurrentReading } from './chrome/readingSpeak.ts'
 import { replayLastSpoken, stopSpeaking } from './speech.ts'
 import { WorldMap } from './WorldMap.tsx'
+import seaBackdrop from './assets/art/sea-backdrop.jpg'
 import './App.css'
 import './map/map.css'
+import './challenges/reading-activity.css'
 
 type Screen = 'loading' | 'pick' | 'create' | 'play' | 'parent-gate' | 'parent-view'
 type ParentReturn = 'pick' | 'play'
@@ -99,6 +103,7 @@ function App() {
   const [playView, setPlayView] = useState<PlayView>({ kind: 'world' })
   const [pipLine, setPipLine] = useState<string | null>(null)
   const [sessionPageIds, setSessionPageIds] = useState<string[]>([])
+  const [sessionStars, setSessionStars] = useState(0)
   const [earnedRewards, setEarnedRewards] = useState<EarnedRewards>(emptyEarnedRewards())
   const [gateChallenge, setGateChallenge] = useState<GateChallenge | null>(null)
   const [parentReturn, setParentReturn] = useState<ParentReturn>('pick')
@@ -183,6 +188,7 @@ function App() {
     const saved = await persistChild(ready)
     setPipLine(null)
     setSessionPageIds([])
+    setSessionStars(0)
     setPlayView(initialPlayView(saved))
     setScreen('play')
   }
@@ -194,6 +200,7 @@ function App() {
     setActiveChild(null)
     setPipLine(null)
     setSessionPageIds([])
+    setSessionStars(0)
     setScreen('pick')
   }
 
@@ -366,6 +373,7 @@ function App() {
       return
     }
 
+    const alreadyDone = child.progress.challengesCompleted.includes(playView.challengeId)
     const applied = applyChallengeOutcome(
       pack,
       child,
@@ -376,6 +384,9 @@ function App() {
     )
     await persistChild(applied.child)
     setEarnedRewards(applied.earned)
+    if (outcome === 'complete' && applied.passed && !alreadyDone) {
+      setSessionStars((current) => Math.min(current + 1, 3))
+    }
 
     if (applied.restoredPageId) {
       const restoredPageId = applied.restoredPageId
@@ -465,6 +476,38 @@ function App() {
         ? 'Home Harbor'
         : 'Lantern Isles'
 
+  const readingChallengeId =
+    playView.kind === 'challenge' || playView.kind === 'result' ? playView.challengeId : null
+  const readingStoryId =
+    pack && readingChallengeId ? challengeById(pack, readingChallengeId)?.storyId : null
+  const pageStars =
+    pack && activeChild && readingStoryId
+      ? pack.challenges.filter(
+          (challenge) =>
+            challenge.storyId === readingStoryId &&
+            challenge.challengeType !== 'library-page' &&
+            activeChild.progress.challengesCompleted.includes(challenge.id),
+        ).length
+      : 0
+  const readingStars = Math.min(3, Math.max(sessionStars, pageStars))
+  const readingStory = pack && readingStoryId ? storyById(pack, readingStoryId) : undefined
+  const readingPageTotal =
+    pack && readingStory ? islandPageCount(pack.stories, readingStory.island) : 0
+  const restoredIslandPages =
+    pack && activeChild && readingStory
+      ? pack.stories.filter(
+          (story) =>
+            story.island === readingStory.island &&
+            !story.libraryPage &&
+            activeChild.progress.pagesRestored.includes(story.id),
+        ).length
+      : 0
+  const readingFillMax = readingPageTotal > 0 ? readingPageTotal : undefined
+  const readingFill =
+    readingFillMax === undefined
+      ? undefined
+      : Math.max(readingStory?.pageNumber ?? 0, restoredIslandPages)
+
   function handleChromeHome() {
     if (screen !== 'play') {
       return
@@ -514,9 +557,15 @@ function App() {
         screen === 'play' && playView.kind === 'world' ? 'world-shell' : '',
         screen === 'play' && (playView.kind === 'island' || playView.kind === 'harbor') ? 'island-shell' : '',
         screen === 'play' && playView.kind === 'result' ? 'reward-shell' : '',
+        screen === 'play' && playView.kind === 'challenge' ? 'reading-shell' : '',
       ]
         .filter(Boolean)
         .join(' ')}
+      style={
+        screen === 'play' && playView.kind === 'challenge'
+          ? { backgroundImage: `url(${seaBackdrop})` }
+          : undefined
+      }
     >
       {screen === 'loading' || screen === 'parent-view' || (screen === 'play' && playView.kind === 'result') ? null : (
         <StoryChrome
@@ -525,6 +574,9 @@ function App() {
           title={chromeTitle}
           onHome={showChromeHome ? handleChromeHome : undefined}
           homeLabel={playView.kind === 'challenge' ? 'Back to the map' : 'Home'}
+          readingStars={readingStars}
+          readingFill={readingFill}
+          readingFillMax={readingFillMax}
           onSpeak={() => {
             if (screen === 'play' && playView.kind === 'challenge') {
               speakCurrentReading()
