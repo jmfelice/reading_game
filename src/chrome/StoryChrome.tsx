@@ -101,7 +101,7 @@ export function StoryChrome({
           {onSpeak ? <SpeakerButton onSpeak={onSpeak} /> : null}
           {layout === 'story' ? (
             <div className="shell-count-chip" data-testid="chrome-shells" aria-label={`${shells} shells`}>
-              <svg className="shell-count-mark" viewBox="0 0 48 40" width="40" height="32" aria-hidden="true" focusable="false">
+              <svg className="shell-count-mark" viewBox="0 0 48 40" width="46" height="38" aria-hidden="true" focusable="false">
                 <path d="M24 35c-12 0-20-8-20-16C4 10 13 4 24 4s20 6 20 15c0 8-8 16-20 16z" fill="#c9b6e4" stroke="#8d74b5" strokeWidth="1.6" />
                 <path d="M24 34V8" stroke="#8d74b5" strokeWidth="1.4" />
                 <path d="M24 34 12 12" stroke="#8d74b5" strokeWidth="1.3" />
