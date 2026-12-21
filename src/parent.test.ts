@@ -5,7 +5,12 @@ import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { packFromLoadedFiles, type ContentPack } from './content.ts'
 import { createChildSave } from './profile.ts'
-import { familyReports, PRACTICE_DISCLAIMER } from './parentProgress.ts'
+import {
+  familyReports,
+  funTimePercent,
+  FUN_TIME_GOAL_MINUTES,
+  PRACTICE_DISCLAIMER,
+} from './parentProgress.ts'
 import { gateAnswerMatches, makeGateChallenge } from './parentGate.ts'
 import { applyChallengeOutcome } from './unlocks.ts'
 
@@ -59,6 +64,7 @@ test('two children keep separate family progress notes', () => {
   ]) {
     maya = applyChallengeOutcome(pack, maya, id, 'complete', today, {
       skillIds: pack.challenges.find((item) => item.id === id)?.skillIds,
+      minutesRead: 2,
       comprehension:
         id === 'challenge-2-p1-meaning-check'
           ? {
@@ -97,6 +103,22 @@ test('two children keep separate family progress notes', () => {
   assert.match(leoReport?.vocabulary.note ?? '', /has not met a story word yet/)
   assert.match(PRACTICE_DISCLAIMER, /not an official Virginia SOL score/)
   assert.doesNotMatch(PRACTICE_DISCLAIMER, /SOL score of/)
+  assert.equal(maya.progress.habit.minutesRead, 6)
+  assert.equal(mayaReport?.funTime.percent, funTimePercent(6))
+  assert.equal(leoReport?.funTime.percent, null)
+  assert.equal(mayaReport?.minutesRead, 6)
+  assert.equal(mayaReport?.gradeSkills.length, pack.skills.filter((skill) => skill.grade === '2').length)
+  assert.equal(leoReport?.gradeSkills.length, pack.skills.filter((skill) => skill.grade === 'K').length)
+  assert.ok(mayaReport?.gradeSkills.some((skill) => skill.practicedThisWeek))
+  assert.equal(leoReport?.gradeSkills.every((skill) => !skill.practicedThisWeek), true)
+  assert.match(mayaReport?.funTime.note ?? '', /practice time/)
+})
+
+test('fun time fills from saved reading minutes', () => {
+  assert.equal(funTimePercent(0), null)
+  assert.equal(funTimePercent(FUN_TIME_GOAL_MINUTES / 2), 0.5)
+  assert.equal(funTimePercent(FUN_TIME_GOAL_MINUTES), 1)
+  assert.equal(funTimePercent(FUN_TIME_GOAL_MINUTES + 8), 1)
 })
 
 test('finishing a page records story words even if the child never taps them', () => {

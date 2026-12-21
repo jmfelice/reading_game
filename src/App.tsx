@@ -450,7 +450,7 @@ function App() {
 
   const chromeChild = screen === 'play' ? activeChild : null
   const chromeLayout: ChromeLayout =
-    screen === 'parent-gate' || screen === 'parent-view'
+    screen === 'parent-gate'
       ? 'family'
       : screen === 'play' && playView.kind === 'challenge'
         ? 'story'
@@ -509,7 +509,8 @@ function App() {
     <main
       className={[
         'shell',
-        screen === 'play' || screen === 'parent-view' ? 'play-shell' : '',
+        screen === 'play' ? 'play-shell' : '',
+        screen === 'parent-view' ? 'family-shell' : '',
         screen === 'play' && playView.kind === 'world' ? 'world-shell' : '',
         screen === 'play' && (playView.kind === 'island' || playView.kind === 'harbor') ? 'island-shell' : '',
         screen === 'play' && playView.kind === 'result' ? 'reward-shell' : '',
@@ -517,7 +518,7 @@ function App() {
         .filter(Boolean)
         .join(' ')}
     >
-      {screen === 'loading' || (screen === 'play' && playView.kind === 'result') ? null : (
+      {screen === 'loading' || screen === 'parent-view' || (screen === 'play' && playView.kind === 'result') ? null : (
         <StoryChrome
           layout={chromeLayout}
           child={chromeChild}
@@ -688,7 +689,10 @@ function App() {
         <ParentView
           pack={pack}
           childrenSaves={childrenSaves}
-          onClose={closeParentFlow}
+          onSwitchChild={() => {
+            setGateChallenge(null)
+            handleSwitchChild()
+          }}
           onDeleteChild={handleDeleteChild}
         />
       ) : null}

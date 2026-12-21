@@ -24,9 +24,9 @@ A grown-up can add each child with a nickname, an avatar, and a grade. Several c
 
 Each child's save stays in the browser: nickname, avatar, grade, map position, unlocked challenges, restored pages, lanterns, stars, story creatures, comprehension, vocabulary, and the latest Glow Read words correct per minute.
 
-A grown-up can open **Family reading** from the child picker or the world map. The parent gate asks for a number written as a word, such as typing `7` for `seven`. The family view shows each child's comprehension, reading speed, vocabulary, and Virginia skills practiced this week, in plain language. Those notes are practice in the game. They are not an official SOL score.
+A grown-up can open **Family reading** from the child picker or the world map. The parent gate asks for a number written as a word, such as typing `7` for `seven`. The family view shows each child's comprehension, reading speed, vocabulary, fun time from saved reading minutes, and Virginia skills practiced this week. Those notes are practice in the game. They are not an official SOL score.
 
-After the parent gate, a grown-up can export one child's progress as a file and delete that child's save. Deleting one child leaves the other children on the device.
+After the parent gate, a grown-up can export one child's progress as a file and delete that child's save. Deleting one child leaves the other children on the device. Switch child returns to the picker. Settings, export, and delete stay behind the parent gate.
 
 Lantern Isles has no ads and no child accounts. A child uses a nickname, a picture, and a grade. Mute and captions sit with the story chrome on every screen. Read-aloud still works for kindergarten listen-along, and captions can show the spoken words when sound is muted.
 
