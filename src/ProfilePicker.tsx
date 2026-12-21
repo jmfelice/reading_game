@@ -1,5 +1,7 @@
 import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
+import { ChildPortrait } from './chrome/ChildPortrait.tsx'
 import { LanternLogo } from './chrome/LanternLogo.tsx'
+import { PipWelcome } from './chrome/PipWelcome.tsx'
 import { SAFETY_NOTE } from './familyExport.ts'
 import { avatarById, GRADE_LABELS, type ChildSave } from './profile.ts'
 import './supporting.css'
@@ -31,6 +33,10 @@ export function ProfilePicker({
         Tap your picture. Each child keeps a separate save on this device.
       </p>
 
+      <div className="picker-pip">
+        <PipWelcome caption="Pip is waiting by the water." />
+      </div>
+
       {childrenSaves.length === 0 ? (
         <div className="picker-empty">
           <LanternLogo size={64} />
@@ -49,7 +55,7 @@ export function ProfilePicker({
                   data-testid={`pick-child-${child.nickname}`}
                   onClick={() => onPickChild(child.id)}
                 >
-                  <AvatarPortrait avatar={child.avatar} size={64} title={avatar.label} />
+                  <ChildPortrait child={child} size={78} />
                   <span className="profile-copy">
                     <strong>{child.nickname}</strong>
                     <span>{GRADE_LABELS[child.grade]}</span>
@@ -57,6 +63,7 @@ export function ProfilePicker({
                       ★ {stars} {stars === 1 ? 'star' : 'stars'}
                     </span>
                   </span>
+                  <AvatarPortrait avatar={child.avatar} size={44} title={avatar.label} />
                 </button>
               </li>
             )

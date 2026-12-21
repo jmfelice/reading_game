@@ -1,5 +1,5 @@
 import { storyById, type ContentPack } from './content.ts'
-import { LanternIcon } from './chrome/LanternIcon.tsx'
+import { PaintedLantern } from './chrome/PaintedLantern.tsx'
 import { PipWelcome } from './chrome/PipWelcome.tsx'
 import type { ChildSave } from './profile.ts'
 import { restoredStoryPages } from './rewards.ts'
@@ -41,7 +41,7 @@ export function KeepersBookPages({ pack, child, onBack }: KeepersBookPagesProps)
         <ul className="restored-cards" data-testid="restored-page-list">
           {pageIds.map((storyId) => (
             <li key={storyId}>
-              <LanternIcon className="restored-lantern" />
+              <PaintedLantern className="restored-lantern" />
               {storyById(pack, storyId)?.title ?? storyId}
             </li>
           ))}

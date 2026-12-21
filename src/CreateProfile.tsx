@@ -90,7 +90,7 @@ export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
                 aria-pressed={option.id === avatar}
                 onClick={() => setAvatar(option.id)}
               >
-                <AvatarPortrait avatar={option.id} size={48} title={option.label} />
+                <AvatarPortrait avatar={option.id} size={88} title={option.label} />
                 <span>{option.label}</span>
               </button>
             ))}

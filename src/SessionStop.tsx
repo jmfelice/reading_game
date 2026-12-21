@@ -1,8 +1,10 @@
 import { storyById, type ContentPack } from './content.ts'
-import { LanternIcon } from './chrome/LanternIcon.tsx'
+import { PaintedLantern } from './chrome/PaintedLantern.tsx'
 import { PipWelcome } from './chrome/PipWelcome.tsx'
+import { creaturePaintSrc } from './chrome/paint.ts'
 import { ReadingGrowth } from './ReadingGrowth.tsx'
 import { RewardShelf } from './RewardShelf.tsx'
+import { creatureById } from './rewards.ts'
 import { stopOfferLine } from './story.ts'
 import type { ChildSave } from './profile.ts'
 import './supporting.css'
@@ -42,12 +44,28 @@ export function SessionStop({
         <ul className="restored-cards">
           {sessionPageIds.map((storyId) => (
             <li key={storyId}>
-              <LanternIcon className="restored-lantern" />
+              <PaintedLantern className="restored-lantern" />
               {storyById(pack, storyId)?.title ?? storyId}
             </li>
           ))}
         </ul>
       )}
+      {child.progress.rewards.creatures.length > 0 ? (
+        <ul className="painted-creatures" data-testid="painted-creatures">
+          {child.progress.rewards.creatures.map((creatureId) => {
+            const creature = creatureById(creatureId)
+            const paint = creaturePaintSrc(creatureId)
+            return (
+              <li key={creatureId}>
+                {paint ? (
+                  <img src={paint} alt={creature?.name ?? 'A story creature'} />
+                ) : null}
+                <span>{creature?.name ?? 'A story creature'}</span>
+              </li>
+            )
+          })}
+        </ul>
+      ) : null}
       <ReadingGrowth progress={child.progress} />
       <RewardShelf progress={child.progress} />
       <div className="actions supporting-actions">

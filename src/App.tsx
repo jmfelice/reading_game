@@ -474,8 +474,31 @@ function App() {
       playView.kind === 'book-pages' ||
       playView.kind === 'keepers-book')
 
+  const supportingLook =
+    screen === 'pick' ||
+    screen === 'create' ||
+    screen === 'parent-gate' ||
+    (screen === 'play' &&
+      (playView.kind === 'keepers-book' || playView.kind === 'book-pages' || playView.kind === 'stop'))
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('supporting-look', supportingLook)
+    document.body.classList.toggle('supporting-look', supportingLook)
+    return () => {
+      document.documentElement.classList.remove('supporting-look')
+      document.body.classList.remove('supporting-look')
+    }
+  }, [supportingLook])
+
   return (
-    <main className={screen === 'play' || screen === 'parent-view' ? 'shell play-shell' : 'shell'}>
+    <main
+      className={[
+        screen === 'play' || screen === 'parent-view' ? 'shell play-shell' : 'shell',
+        supportingLook ? 'supporting-shell' : '',
+      ]
+        .filter(Boolean)
+        .join(' ')}
+    >
       {screen === 'loading' ? null : (
         <StoryChrome
           layout={chromeLayout}

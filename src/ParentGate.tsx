@@ -37,6 +37,7 @@ export function ParentGate({ challenge, onCancel, onPassed }: ParentGateProps) {
         This view is for a grown-up. Type the number that matches this word.
       </p>
       <div className="gate-plaque">
+        <LanternLogo size={84} />
         <p className="gate-lock">Lantern locked</p>
         <p className="gate-word" data-testid="parent-gate-word">
           {challenge.word}
