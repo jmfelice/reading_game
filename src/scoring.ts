@@ -147,7 +147,13 @@ export function smootherRereadNote(
 }
 
 export function minutesFromMs(elapsedMs: number): number {
-  return Math.round((Math.max(elapsedMs, 0) / 60000) * 100) / 100
+  const elapsed = Math.max(elapsedMs, 0)
+  if (elapsed <= 0) {
+    return 0
+  }
+
+  const minutes = Math.round((elapsed / 60000) * 100) / 100
+  return minutes > 0 ? minutes : 0.01
 }
 
 export function choiceById(choices: { id: string; correct: boolean }[], choiceId: string) {
