@@ -1,20 +1,19 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type CSSProperties } from 'react'
 import {
-  CHALLENGE_TYPE_LABELS,
   islandById,
   islandChallenges,
   libraryChallengeForGrade,
+  pathChallengeLabel,
   storyById,
   type ChallengeRecord,
   type ContentPack,
 } from './content.ts'
-import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
-import { avatarById, type ChildSave } from './profile.ts'
+import { type ChildSave } from './profile.ts'
 import { lockReasonTitle, nextOpenChallenge, nodeStatus } from './unlocks.ts'
 import { pipIslandLine } from './story.ts'
-import { ReadingGrowth } from './ReadingGrowth.tsx'
-import { RewardShelf } from './RewardShelf.tsx'
 import { speakText, stopSpeaking } from './speech.ts'
+import { ISLAND_PATH_ART, ISLAND_PATH_WAYPOINTS, PIP_FOX } from './map/mapArt.ts'
+import './map/map.css'
 
 type IslandMapProps = {
   pack: ContentPack
@@ -53,6 +52,16 @@ function groupPathNodes(nodes: ChallengeRecord[]): { key: string; title: string 
   return groups
 }
 
+function waypointFor(islandId: string, index: number, count: number): [number, number] {
+  const points = ISLAND_PATH_WAYPOINTS[islandId] ?? ISLAND_PATH_WAYPOINTS['blend-bay']
+  if (count <= 1) {
+    return points[Math.floor(points.length / 2)] ?? [50, 55]
+  }
+
+  const slot = Math.round((index / (count - 1)) * (points.length - 1))
+  return points[slot] ?? [50, 55]
+}
+
 export function IslandMap({
   pack,
   child,
@@ -62,7 +71,6 @@ export function IslandMap({
   onOpenChallenge,
   onLockedNode,
 }: IslandMapProps) {
-  const avatar = avatarById(child.avatar)
   const island = islandById(pack, islandId)
   const nodes =
     islandId === 'home-harbor'
@@ -84,6 +92,7 @@ export function IslandMap({
     nodes.find((challenge) => challenge.id === child.progress.currentMapNode)?.id ??
     nodes.find((challenge) => nodeStatus(pack, child, challenge) === 'open')?.id ??
     null
+  const pathArt = ISLAND_PATH_ART[islandId] ?? ISLAND_PATH_ART['home-harbor']
 
   useEffect(() => {
     currentNodeRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' })
@@ -99,52 +108,54 @@ export function IslandMap({
   }, [early, spokenPip])
 
   return (
-    <section className="map-shell" aria-labelledby="island-heading" data-testid="island-map">
-      <header className="map-header">
-        <div>
-          <p className="eyebrow">{islandId === 'home-harbor' ? 'Harbor' : 'Island path'}</p>
-          <h1 id="island-heading">{heading}</h1>
-          <p className="lede map-lede">
-            <span className="portrait-inline">
-              <AvatarPortrait avatar={child.avatar} size={28} title={avatar.label} />
-            </span>
-            {child.nickname}
-          </p>
-        </div>
-        <button className="secondary" type="button" onClick={onBackToWorld}>
+    <section className="island-path-scene" aria-labelledby="island-heading" data-testid="island-map">
+      <h1 id="island-heading">{heading}</h1>
+
+      <div className="island-path-tools">
+        <button className="island-back" type="button" onClick={onBackToWorld}>
           World map
         </button>
-      </header>
+        {early ? (
+          <button className="island-back" type="button" data-testid="speak-pip" onClick={() => speakText(spokenPip)}>
+            Hear Pip
+          </button>
+        ) : null}
+      </div>
 
-      <p className="pip-line" data-testid="pip-line" role="status">
+      <p className="island-pip-line" data-testid="pip-line" role="status">
         Pip: {spokenPip}
       </p>
-      {early ? (
-        <button className="secondary" type="button" data-testid="speak-pip" onClick={() => speakText(spokenPip)}>
-          Hear Pip
-        </button>
-      ) : null}
-
-      <ReadingGrowth progress={child.progress} />
-      <RewardShelf progress={child.progress} />
 
       {nodes.length === 0 ? (
         <p className="empty-note">This path has no sample challenges yet.</p>
       ) : (
-        <div className="path-list" data-testid="challenge-path">
-          {groups.map((group) => (
-            <section className="path-group" key={group.key}>
+        <div className="island-trail" data-testid="challenge-path">
+          {groups.map((group, groupIndex) => (
+            <section
+              className="island-path-tile island-trail-group path-group"
+              key={group.key}
+              style={{ backgroundImage: `url(${pathArt})` }}
+            >
+              {groupIndex === 0 ? (
+                <img className="island-pip-figure" src={PIP_FOX} alt="Pip holding a lantern" />
+              ) : null}
               {group.title ? <h2>{group.title}</h2> : null}
-              <ol className="path-list">
-                {group.nodes.map((challenge) => {
+              <ol className="island-trail-nodes">
+                {group.nodes.map((challenge, nodeIndex) => {
                   const status = nodeStatus(pack, child, challenge)
                   const story = storyById(pack, challenge.storyId)
                   const current = child.progress.currentMapNode === challenge.id
+                  const [left, top] = waypointFor(islandId, nodeIndex, group.nodes.length)
                   return (
-                    <li key={challenge.id}>
+                    <li
+                      key={challenge.id}
+                      style={{ left: `${left}%`, top: `${top}%` } as CSSProperties}
+                    >
                       <button
                         ref={challenge.id === focusId ? currentNodeRef : undefined}
-                        className={['path-node', status, current ? 'current' : ''].filter(Boolean).join(' ')}
+                        className={['path-stone', 'path-node', status, current ? 'current' : '']
+                          .filter(Boolean)
+                          .join(' ')}
                         type="button"
                         data-testid={`node-${challenge.id}`}
                         data-status={status}
@@ -161,11 +172,17 @@ export function IslandMap({
                           onOpenChallenge(challenge.id)
                         }}
                       >
-                        <span className="node-type">{CHALLENGE_TYPE_LABELS[challenge.challengeType]}</span>
-                        <strong>{story?.title ?? challenge.prompt}</strong>
-                        <span>{challenge.prompt}</span>
-                        <span className="node-status">
-                          {status === 'lit' ? 'Lit' : status === 'open' ? 'Glowing' : 'Dim'}
+                        <span className="path-stone-disk" aria-hidden="true">
+                          <span className="path-stone-lantern" />
+                        </span>
+                        <span className="path-stone-copy">
+                          <span className="node-type">
+                            {pathChallengeLabel(challenge.challengeType, island?.grade ?? child.grade)}
+                          </span>
+                          <strong>{story?.title ?? challenge.prompt}</strong>
+                          <span className="node-status">
+                            {status === 'lit' ? 'Lit' : status === 'open' ? 'Glowing' : 'Dim'}
+                          </span>
                         </span>
                       </button>
                     </li>

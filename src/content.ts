@@ -35,6 +35,25 @@ export const CHALLENGE_TYPE_LABELS: Record<ChallengeType, string> = {
   'library-page': 'Library Page',
 }
 
+export function pathChallengeLabel(challengeType: ChallengeType, grade: Grade): string {
+  if (challengeType === 'sound-trail') {
+    return grade === '3' || grade === '4' || grade === '5' ? 'Read It Another Way' : 'Pick the Sound'
+  }
+  if (challengeType === 'page-read') {
+    return 'Words Falling'
+  }
+  if (challengeType === 'word-chest') {
+    return 'Word Picking Game'
+  }
+  if (challengeType === 'meaning-check') {
+    return 'Find a Word'
+  }
+  if (challengeType === 'glow-read') {
+    return 'Speed Reading'
+  }
+  return CHALLENGE_TYPE_LABELS[challengeType]
+}
+
 export type IslandRecord = {
   id: GradeIslandId
   name: string
