@@ -548,6 +548,22 @@ function App() {
       playView.kind === 'book-pages' ||
       playView.kind === 'keepers-book')
 
+  const supportingLook =
+    screen === 'pick' ||
+    screen === 'create' ||
+    screen === 'parent-gate' ||
+    (screen === 'play' &&
+      (playView.kind === 'keepers-book' || playView.kind === 'book-pages' || playView.kind === 'stop'))
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('supporting-look', supportingLook)
+    document.body.classList.toggle('supporting-look', supportingLook)
+    return () => {
+      document.documentElement.classList.remove('supporting-look')
+      document.body.classList.remove('supporting-look')
+    }
+  }, [supportingLook])
+
   return (
     <main
       className={[
@@ -558,6 +574,7 @@ function App() {
         screen === 'play' && (playView.kind === 'island' || playView.kind === 'harbor') ? 'island-shell' : '',
         screen === 'play' && playView.kind === 'result' ? 'reward-shell' : '',
         screen === 'play' && playView.kind === 'challenge' ? 'reading-shell' : '',
+        supportingLook ? 'supporting-shell' : '',
       ]
         .filter(Boolean)
         .join(' ')}

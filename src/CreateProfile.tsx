@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { AvatarPortrait } from './chrome/AvatarPortrait.tsx'
+import { LanternLogo } from './chrome/LanternLogo.tsx'
 import {
   AVATARS,
   GRADES,
@@ -9,6 +10,7 @@ import {
   type AvatarId,
   type Grade,
 } from './profile.ts'
+import './supporting.css'
 
 type CreateProfileProps = {
   onCancel: () => void
@@ -48,8 +50,14 @@ export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
   }
 
   return (
-    <section className="panel" aria-labelledby="create-heading">
-      <p className="eyebrow">Grown-up setup</p>
+    <section className="panel supporting-page create-page" aria-labelledby="create-heading">
+      <header className="supporting-brand">
+        <LanternLogo />
+        <div className="supporting-brand-copy">
+          <p className="supporting-tagline">Read · Explore · Grow</p>
+          <p className="supporting-kicker">Grown-up setup</p>
+        </div>
+      </header>
       <h1 id="create-heading">Add a child</h1>
       <p className="lede">
         Use a nickname, a picture, and a grade. No email, child account, ads,
@@ -82,7 +90,7 @@ export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
                 aria-pressed={option.id === avatar}
                 onClick={() => setAvatar(option.id)}
               >
-                <AvatarPortrait avatar={option.id} size={48} title={option.label} />
+                <AvatarPortrait avatar={option.id} size={88} title={option.label} />
                 <span>{option.label}</span>
               </button>
             ))}
@@ -112,7 +120,7 @@ export function CreateProfile({ onCancel, onCreate }: CreateProfileProps) {
           </p>
         ) : null}
 
-        <div className="actions">
+        <div className="actions supporting-actions">
           <button className="primary" type="submit" disabled={saving}>
             {saving ? 'Saving…' : 'Save child'}
           </button>
