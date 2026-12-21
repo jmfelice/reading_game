@@ -20,6 +20,7 @@ import { SessionResult } from './SessionResult.tsx'
 import { SessionStop } from './SessionStop.tsx'
 import {
   createChildSave,
+  STARTING_ISLAND,
   type AvatarId,
   type ChildSave,
   type Grade,
@@ -42,12 +43,14 @@ import {
   applyChallengeOutcome,
   isIslandOpen,
   isLibraryOpen,
+  nextOpenChallenge,
   withRecomputedUnlocks,
 } from './unlocks.ts'
 import { speakCurrentReading } from './chrome/readingSpeak.ts'
 import { replayLastSpoken, stopSpeaking } from './speech.ts'
 import { WorldMap } from './WorldMap.tsx'
 import './App.css'
+import './map/map.css'
 
 type Screen = 'loading' | 'pick' | 'create' | 'play' | 'parent-gate' | 'parent-view'
 type ParentReturn = 'pick' | 'play'
@@ -258,6 +261,32 @@ function App() {
     const nextView: PlayView = { kind: 'island', islandId }
     setPlayView(nextView)
     await saveMapPlace(child, nextView, islandId, child.progress.currentMapNode)
+  }
+
+  async function handlePlay() {
+    const child = currentChild()
+    if (!pack || !child) {
+      return
+    }
+
+    const currentIsland = child.progress.currentIsland
+    const islandId =
+      currentIsland && isIslandOpen(pack, child.grade, child.progress.lanternsLit, currentIsland)
+        ? currentIsland
+        : STARTING_ISLAND[child.grade]
+
+    if (islandId === 'home-harbor') {
+      await handleOpenHarbor()
+      return
+    }
+
+    const next = nextOpenChallenge(pack, child, islandId)
+    if (next) {
+      await handleOpenChallenge(next.id, { kind: 'island', islandId })
+      return
+    }
+
+    await handleOpenIsland(islandId)
   }
 
   async function handleOpenHarbor() {
@@ -475,7 +504,16 @@ function App() {
       playView.kind === 'keepers-book')
 
   return (
-    <main className={screen === 'play' || screen === 'parent-view' ? 'shell play-shell' : 'shell'}>
+    <main
+      className={[
+        'shell',
+        screen === 'play' || screen === 'parent-view' ? 'play-shell' : '',
+        screen === 'play' && playView.kind === 'world' ? 'world-shell' : '',
+        screen === 'play' && (playView.kind === 'island' || playView.kind === 'harbor') ? 'island-shell' : '',
+      ]
+        .filter(Boolean)
+        .join(' ')}
+    >
       {screen === 'loading' ? null : (
         <StoryChrome
           layout={chromeLayout}
@@ -544,6 +582,9 @@ function App() {
           }}
           onOpenParentView={() => openParentGate('play')}
           onSwitchChild={handleSwitchChild}
+          onPlay={() => {
+            void handlePlay()
+          }}
         />
       ) : null}
 
